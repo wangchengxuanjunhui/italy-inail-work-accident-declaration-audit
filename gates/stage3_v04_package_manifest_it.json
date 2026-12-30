@@ -1,0 +1,141 @@
+{
+  "generated_at": "2026-12-30 16:23:37",
+  "package_dir": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-意大利INAIL月度申报测量审计\\投稿包_EH_v0.4",
+  "file_count": 26,
+  "total_bytes": 9272845,
+  "errors": [],
+  "mismatches": [],
+  "all_match": true,
+  "files": [
+    {
+      "path": "Cover_Letter_EH_v0.4.docx",
+      "bytes": 39546,
+      "sha256": "4c757349b1069d07d3992a54d1775240ebe2eaff8667be644cddb5aa487581c6"
+    },
+    {
+      "path": "Cover_Letter_EH_v0.4.pdf",
+      "bytes": 107298,
+      "sha256": "d9f908fce93b558de5e1049e67a158546e47c6c96fcb929ba2deb1d32fbe5537"
+    },
+    {
+      "path": "Figures/Figure1_Italy_revisions_lags_truncation.png",
+      "bytes": 1268301,
+      "sha256": "0707b75430d2a75dfbe2ddde79028ebf014183590b37fa7b14675965f5bfb343"
+    },
+    {
+      "path": "Figures/Figure1_Italy_revisions_lags_truncation.tif",
+      "bytes": 2035216,
+      "sha256": "496eec2646bccf96640b02c41a46b1a29ff2c4982383066937258d92a413cc68"
+    },
+    {
+      "path": "Figures/Figure1_source.csv",
+      "bytes": 7501,
+      "sha256": "f5a623627a65aa40000e51d6f2351161463df402eee24e256565899c32776cf9"
+    },
+    {
+      "path": "Figures/Figure2_Italy_nd_funnel_esaw.png",
+      "bytes": 1531566,
+      "sha256": "ac1f4dc73a21ca58a5647e2cf2dbdbf453b48fddde6f4522986ea6b5f47686ee"
+    },
+    {
+      "path": "Figures/Figure2_Italy_nd_funnel_esaw.tif",
+      "bytes": 2363752,
+      "sha256": "cd1a16858186d88ccc3cbbf18da9a2c99d558c0985610d7e6aaa691020d3453b"
+    },
+    {
+      "path": "Figures/Figure2_source.csv",
+      "bytes": 7390,
+      "sha256": "c6079f74bd8f92dc9ecca678d6118579d151a7181931b01f868db78b2e79f54f"
+    },
+    {
+      "path": "Figures/figure_captions.md",
+      "bytes": 1983,
+      "sha256": "3526573e213fdcfa2d0360bb45596a0c218d42e2ada1f8cb718bc1ca4920dec2"
+    },
+    {
+      "path": "Main_Manuscript_EH_v0.4.docx",
+      "bytes": 50409,
+      "sha256": "3574598fbfacfc7268751eacd936d61abb6591a1dd42f2e98ee1ac3a574d0f06"
+    },
+    {
+      "path": "Main_Manuscript_EH_v0.4.pdf",
+      "bytes": 169725,
+      "sha256": "b7b0a6489340450f404b4c80b95c93e4b24429539162b0af4d30a268e0d9774c"
+    },
+    {
+      "path": "STROBE_Checklist_EH_v4.docx",
+      "bytes": 40756,
+      "sha256": "8a326e8e26517abd5bbd72338d4a94f64bf953cd4b53ae92a30ddf708965d003"
+    },
+    {
+      "path": "STROBE_Checklist_EH_v4.pdf",
+      "bytes": 128195,
+      "sha256": "0910229f4b8215bb1f0042d879820e6564afa8841eb6dc9309d04724b9630b37"
+    },
+    {
+      "path": "Supplementary_Tables_S1_S7_EH_v0.4.docx",
+      "bytes": 75236,
+      "sha256": "3db301f4562d7adcf574c3e4ab5fefe5dc46420860543405675fb684268bb024"
+    },
+    {
+      "path": "Supplementary_Tables_S1_S7_EH_v0.4.pdf",
+      "bytes": 747757,
+      "sha256": "bb9db0562c428f372d09355b28cd4182ceaa10201beb4700d0cce10639271c31"
+    },
+    {
+      "path": "Table_1_EH_v0.4.docx",
+      "bytes": 37937,
+      "sha256": "b689d7e42300d56f10e947e5437e311463a3ea1a5d2e3ad20ad9adc1eb0d9877"
+    },
+    {
+      "path": "Table_1_EH_v0.4.pdf",
+      "bytes": 99400,
+      "sha256": "48b66d38501f5aad39b602a853e2ba4d0cfc73baa015f67dc3a1375cbddd981c"
+    },
+    {
+      "path": "Table_2_EH_v0.4.docx",
+      "bytes": 37773,
+      "sha256": "b0eb0795dbe81e7f13c763413c2d546c10a08990cec50b7505984720c42c01a8"
+    },
+    {
+      "path": "Table_2_EH_v0.4.pdf",
+      "bytes": 95290,
+      "sha256": "7cf04290129fcd1139a929cd2b970eaf2909941f1811b8c7e4d5a4d0c60e4418"
+    },
+    {
+      "path": "Table_3_EH_v0.4.docx",
+      "bytes": 38086,
+      "sha256": "9c39eede208aaf992deec20b625986045f041b907c22385031159d35e2a8d09e"
+    },
+    {
+      "path": "Table_3_EH_v0.4.pdf",
+      "bytes": 105243,
+      "sha256": "5e6ff47dac1b61d1b299295b9bc91f9058d16679cde6bcf3fd93ee0598918334"
+    },
+    {
+      "path": "Table_4_EH_v0.4.docx",
+      "bytes": 38566,
+      "sha256": "d0f4b404757bd8804f6c8f150c0b3fe1fcd5cc25cdb71e0b9af87845363a46b2"
+    },
+    {
+      "path": "Table_4_EH_v0.4.pdf",
+      "bytes": 106747,
+      "sha256": "d5807c0659139d530c65f3ba81ecdaa66c70ff53c9f76b985907a197b33e6baf"
+    },
+    {
+      "path": "Title_Page_EH_v0.5.docx",
+      "bytes": 37776,
+      "sha256": "93eb68f8de8607da2699cd3b896f4fae647a295033bcb3b88679989b3ca88b85"
+    },
+    {
+      "path": "Title_Page_EH_v0.5.pdf",
+      "bytes": 97547,
+      "sha256": "487e1c56ba2f0b6fa0a505011019050776cf49ebdb9b8f314edf674f076c059c"
+    },
+    {
+      "path": "UPLOAD_MANIFEST.json",
+      "bytes": 3849,
+      "sha256": "cd023c7b5c37fedefbe54f5a6142496e2a78eea05507b763512b7a3bb9436246"
+    }
+  ]
+}
