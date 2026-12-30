@@ -1,0 +1,129 @@
+# Numeric traceability: Italy stage-3 v0.1 manuscript
+
+- Manuscript: `Manuscript_draft_v0.1.md` (SHA-256 `fb6b1634093c1f1a…`)
+- Date: 2026-12-30
+- Checks: 82/82 passed, 0 failed
+- Machine-readable record: `stage3_v01_numbers_reconciliation.json`
+
+## A_structure
+
+| Check | Result | Detail |
+|---|---|---|
+| title present | PASS |  |
+| abstract has 4 headings in order | PASS | ['Objectives', 'Methods', 'Results', 'Conclusions'] |
+| abstract <= 250 words | PASS | 235 words |
+| keywords 3-6 MeSH terms | PASS | 5 |
+| key message <= 100 words | PASS | 80 words |
+| main text Introduction-Discussion <= 3500 words (incl headings) | PASS | 3402 |
+| main text <= 3500 words (excl headings) | PASS | 3349 |
+| tables 4 (<=7 with 2 planned figures) | PASS | ['1', '2', '3', '4'] |
+| blind main file (no author identifiers) | PASS | forbidden identifier scan |
+| STROBE sentence present | PASS |  |
+| supplementary table S7 referenced | PASS |  |
+| references <= 50 | PASS | 23 |
+| E&H self-citations >= 3 | PASS | [12, 13, 14, 15, 16] |
+| E&H self-cites present [12,13,14,15,16] | PASS | [12, 13, 14, 15, 16] |
+| citations first appear in order 1..23 | PASS | [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23] |
+| every reference 1..23 cited | PASS | 23 cited |
+| all bracketed digit groups are valid citations | PASS |  |
+
+## B_abstract
+
+| Check | Result | Detail |
+|---|---|---|
+| all abstract numbers found verbatim in main body | PASS | [] |
+
+## C_table1
+
+| Check | Result | Detail |
+|---|---|---|
+| 11 data rows (10 months + total) | PASS | 11 |
+| monthly rows match panel (cases, change, late, deaths, ND) | PASS |  |
+| total row matches national B1/B2/lag/ND | PASS | got ['497,341', '518,886', '4.33', '9.18', '9.34', '896', '951', '37.84'] exp ['497,341', '518,886', '4.33', '9.18', '9.34', '896', '951', '37.84'] |
+
+## D_table2
+
+| Check | Result | Detail |
+|---|---|---|
+| panel A snapshot rows match stage2 results | PASS |  |
+| snapshot identity 2026: 457879+55130+5877=518886 | PASS |  |
+| snapshot identity 2025: 435883+56161+5297=497341 | PASS |  |
+| residual decomposition 187=97+90, 167=91+76 | PASS |  |
+| zip minus snapshot = archive - snapshot backfill | PASS |  |
+| panel B lag rows match stage2 results | PASS |  |
+| cleaned 0-365 lag sensitivity unchanged (median 2, p90 6, late 9.18/9.34) | PASS |  |
+| monthly max lag 2026 296->28 and 2025 293->30 | PASS | ([296, 258, 231, 200, 173, 147, 118, 86, 56, 28], [293, 261, 226, 207, 173, 136, 122, 84, 60, 30]) |
+| late share Jan-Sep 2026 range 8.12-11.79 | PASS | (8.12, 11.79) |
+| August 2025 lowest cases 34587 late 13.16; 2026 36780 late 11.16 | PASS |  |
+
+## E_table3
+
+| Check | Result | Detail |
+|---|---|---|
+| panel A national/gestione rows match stage2 results | PASS |  |
+| B1.1.1 Non determinata 2025=79519 (20.27) and 2026=87465 (21.34) | PASS |  |
+| gestione sums: 196414=87465+87569+21380 and 184465=79519+83310+21636 | PASS |  |
+| gestione I restricted tariff share equals table share (21.34 / 20.27) | PASS |  |
+| regional sector ND min 25.34 VdA max 48.25 Basilicata | PASS |  |
+| regional tariff ND min 31.70 Campania max 49.37 Trentino | PASS |  |
+| regional medians 37.71 / 37.33 / 9.22 | PASS | (37.71, 37.33, 9.22) |
+| 2025 regional sector median 37.03 | PASS | 37.03 |
+| excl Lombardia 38.12 and excl top3 38.51 (2026) | PASS |  |
+| 2025 pooled 37.09 / 37.39 / 38.32 | PASS |  |
+| region ND direction 13 up 7 down | PASS |  |
+| API sector ND 45.65-57.49 and group ND 63.98-68.45 | PASS | (45.65, 57.49, 63.98, 68.45) |
+| October sector ND 58.34 (2026) and 55.43 (2025); July 24.40 and 23.44 | PASS |  |
+
+## F_table4
+
+| Check | Result | Detail |
+|---|---|---|
+| panel A funnel rows match semestral panel | PASS |  |
+| B3 sums to 600840 | PASS |  |
+| B4 sums to 1226 | PASS |  |
+| B5 positive sums 326963+68743+623=396329 | PASS |  |
+| B7 compensated sums 285179+25099+6021+487=316786 | PASS |  |
+| compensated shares 90.02/7.92/1.90/0.15 sum 99.99 | PASS |  |
+| compensated share 52.72 | PASS |  |
+| mean temporary disability 35.17 overall 19.81 no impairment 98.78 with impairment | PASS |  |
+| positive fatal 842->623 = -26.01% | PASS |  |
+| semestral 2025 +1.21% and fatal -1.84% | PASS |  |
+| monthly vs semestral gap 103499 (17.23) and fatal 330 (26.92) | PASS |  |
+| monthly share 82.77 and fatal share 73.08; expected 16.67 and 83.33 | PASS |  |
+| ESAW panel B rows match panel | PASS |  |
+| ESAW 2008-2024 changes -47.79 / -38.21 / -45.59 | PASS |  |
+| INAIL2025/ESAW2024 ratios 2.29 and 2.54 | PASS |  |
+
+## G_text
+
+| Check | Result | Detail |
+|---|---|---|
+| narrative value ytd_change_2026=4.33 found in body | PASS | 4.33 |
+| narrative value oct_change=-1.84 found in body | PASS | -1.84 |
+| narrative value ytd_diff=21545 found in body | PASS | 21545 |
+| narrative value fatal_change=6.14 found in body | PASS | 6.14 |
+| narrative value death_rate_2025=180.2 found in body | PASS | 180.2 |
+| narrative value death_rate_2026=183.3 found in body | PASS | 183.3 |
+| narrative value female_share=36.23 found in body | PASS | 36.23 |
+| narrative value oct_overstate=10.66 found in body | PASS | 10.66 |
+| narrative value nd_gap=16.51 found in body | PASS | 16.51 |
+| headline counts appear in body | PASS |  |
+| B1.1 and B1.1.1 category values appear in body | PASS |  |
+| Lombardy and API region counts appear in body | PASS |  |
+| snapshot decomposition values appear in body | PASS |  |
+| lag values appear in body | PASS |  |
+| ND core values appear in body (17 of 17) | PASS | 17 |
+| ND Gestione I detail values appear in Table 3 | PASS |  |
+| funnel values appear in body | PASS |  |
+| ESAW values appear in body | PASS |  |
+| monthly vs semestral narrative | PASS |  |
+| reference 23 (STROBE) cited in Methods | PASS |  |
+| 5 E&H self-cites in reference list | PASS |  |
+
+## H_manifest
+
+| Check | Result | Detail |
+|---|---|---|
+| manuscript sha256 recorded | PASS | fb6b1634093c1f1a |
+| 36 frozen sources in stage2 manifest | PASS |  |
+

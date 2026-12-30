@@ -1,0 +1,118 @@
+{
+  "generated_at": "2026-12-30 14:33:51",
+  "dpi": 600,
+  "script": "_src/round029_italy/stage3/make_figures_it.py",
+  "generated_script_sha256": "ef1b0eefdb5823d279d0a7b6f2d888e37367588c97597ea6d9fb8aaf4d90e3e4",
+  "captions_file": "figure_captions.md",
+  "captions_bytes": 1983,
+  "captions_sha256": "3526573e213fdcfa2d0360bb45596a0c218d42e2ada1f8cb718bc1ca4920dec2",
+  "source_panels": {
+    "it_monthly_panel_2025_2026.csv": {
+      "bytes": 2416,
+      "sha256": "c57a6a98904a6e772f4d4c008edc6019141310797fa6eada4303c670c642a3ac"
+    },
+    "it_snapshot_revision_panel.csv": {
+      "bytes": 510,
+      "sha256": "e00ac1dc483b6dabd2d166da3a48cfb42f3b14ee5d7fd9fa8319b71de7ba0058"
+    },
+    "it_snapshot_month_decomposition_panel.csv": {
+      "bytes": 1109,
+      "sha256": "911665e3d3e77ab00305885fb2f8b6fbd52967b1081a1f52b44b58ed0bf189a8"
+    },
+    "it_nd_structure_panel.csv": {
+      "bytes": 7308,
+      "sha256": "db8beced12ecbd6a6ea65db3a3acb4d591e679ca526c1683d6c5c36cde0260ec"
+    },
+    "it_semestral_funnel_panel.csv": {
+      "bytes": 3438,
+      "sha256": "0dbcf73414ffee28af7a7fb12880d86bd96fe9908f22edbecb732e41997a91f4"
+    },
+    "it_esaw_panel_2008_2024.csv": {
+      "bytes": 1461,
+      "sha256": "b7c072ad758b8a11a5c645124bbb80989759e1fb37f73464627cbb1afe0d1cf0"
+    },
+    "it_region_panel_2025_2026.csv": {
+      "bytes": 5164,
+      "sha256": "c0962fa1cf768d77de718f15d3c949826d9c32fe9e25fef75543000853e28cf8"
+    },
+    "stage2_it_results.json": {
+      "bytes": 77657,
+      "sha256": "651b5bda2d1f24295f39396fed58384d9a85936ff2bfef42321361d3a130cd8b"
+    }
+  },
+  "figures": {
+    "Figure1": {
+      "png": {
+        "file": "Figure1_Italy_revisions_lags_truncation.png",
+        "bytes": 1268301,
+        "sha256": "0707b75430d2a75dfbe2ddde79028ebf014183590b37fa7b14675965f5bfb343",
+        "width_px": 3900,
+        "height_px": 8520,
+        "dpi": [
+          599.9988,
+          599.9988
+        ],
+        "mode": "RGB"
+      },
+      "tif": {
+        "file": "Figure1_Italy_revisions_lags_truncation.tif",
+        "bytes": 2035216,
+        "sha256": "496eec2646bccf96640b02c41a46b1a29ff2c4982383066937258d92a413cc68",
+        "width_px": 3900,
+        "height_px": 8520,
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "mode": "RGB"
+      },
+      "source_csv": "Figure1_source.csv",
+      "source_csv_bytes": 7501,
+      "source_csv_sha256": "f5a623627a65aa40000e51d6f2351161463df402eee24e256565899c32776cf9",
+      "source_csv_rows": 198,
+      "source_panels": [
+        "it_monthly_panel_2025_2026.csv",
+        "it_snapshot_revision_panel.csv",
+        "stage2_it_results.json"
+      ],
+      "panels": "A monthly declarations and fatal declarations by accident month 2025-2026, B decomposition of the revision between the September and October snapshots 2025-2026, C two-path backfill to January-September and residual layers 2025-2026, D maximum and 99th-percentile reporting lag by accident month 2025-2026, E late declaration share by accident month 2025-2026"
+    },
+    "Figure2": {
+      "png": {
+        "file": "Figure2_Italy_nd_funnel_esaw.png",
+        "bytes": 1531566,
+        "sha256": "ac1f4dc73a21ca58a5647e2cf2dbdbf453b48fddde6f4522986ea6b5f47686ee",
+        "width_px": 3900,
+        "height_px": 8520,
+        "dpi": [
+          599.9988,
+          599.9988
+        ],
+        "mode": "RGB"
+      },
+      "tif": {
+        "file": "Figure2_Italy_nd_funnel_esaw.tif",
+        "bytes": 2363752,
+        "sha256": "cd1a16858186d88ccc3cbbf18da9a2c99d558c0985610d7e6aaa691020d3453b",
+        "width_px": 3900,
+        "height_px": 8520,
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "mode": "RGB"
+      },
+      "source_csv": "Figure2_source.csv",
+      "source_csv_bytes": 7390,
+      "source_csv_sha256": "c6079f74bd8f92dc9ecca678d6118579d151a7181931b01f868db78b2e79f54f",
+      "source_csv_rows": 156,
+      "source_panels": [
+        "it_nd_structure_panel.csv",
+        "it_semestral_funnel_panel.csv",
+        "it_esaw_panel_2008_2024.csv",
+        "stage2_it_results.json"
+      ],
+      "panels": "A non-determinate shares by denominator 2025-2026, B regional sector non-determinate shares all records and Gestione I 2026, C semestral approval funnel 2025, D Eurostat ESAW non-fatal severe and fatal accidents 2008-2024, E semestral declarations and fatal cases by year of occurrence 2021-2025"
+    }
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "task": "round-029 Italy candidate 2 stage 3 v0.4 E&H proof set: Gate C + proof writing-gate",
+  "generated_at": "2026-12-30 16:22:19",
+  "gateC": [
+    {
+      "key": "manuscript",
+      "docx": "Manuscript_EH_v0.4_门A校样.docx",
+      "bytes": 50409,
+      "sha256": "3574598fbfacfc7268751eacd936d61abb6591a1dd42f2e98ee1ac3a574d0f06",
+      "returncode": 0,
+      "fail": 0,
+      "warn": 0,
+      "ok": true,
+      "log": "gateC_eh_v04_proof_1_manuscript_20261230.log",
+      "log_sha256": "6a56e1c99c0a6c6dd8dbd5a2f7da5694905d1c5d66b486c92fec8114a6c0b83c",
+      "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-意大利INAIL月度申报测量审计\\Manuscript_EH_v0.4_门A校样.docx（35017 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    },
+    {
+      "key": "table1",
+      "docx": "Table_1_EH_v0.4_门A校样.docx",
+      "bytes": 37937,
+      "sha256": "b689d7e42300d56f10e947e5437e311463a3ea1a5d2e3ad20ad9adc1eb0d9877",
+      "returncode": 0,
+      "fail": 0,
+      "warn": 0,
+      "ok": true,
+      "log": "gateC_eh_v04_proof_2_table1_20261230.log",
+      "log_sha256": "4916b53f0ce6cd988e8fc0556be42c0dc554908db4a7639f32e14502961f3bcc",
+      "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-意大利INAIL月度申报测量审计\\Table_1_EH_v0.4_门A校样.docx（487 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    },
+    {
+      "key": "table2",
+      "docx": "Table_2_EH_v0.4_门A校样.docx",
+      "bytes": 37773,
+      "sha256": "b0eb0795dbe81e7f13c763413c2d546c10a08990cec50b7505984720c42c01a8",
+      "returncode": 0,
+      "fail": 0,
+      "warn": 0,
+      "ok": true,
+      "log": "gateC_eh_v04_proof_3_table2_20261230.log",
+      "log_sha256": "7f0fc3ba43309df0dd06533ed67bc8b3c0ac1cd4db9d638520bfd0b41ce379ef",
+      "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-意大利INAIL月度申报测量审计\\Table_2_EH_v0.4_门A校样.docx（1044 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    },
+    {
+      "key": "table3",
+      "docx": "Table_3_EH_v0.4_门A校样.docx",
+      "bytes": 38086,
+      "sha256": "9c39eede208aaf992deec20b625986045f041b907c22385031159d35e2a8d09e",
+      "returncode": 0,
+      "fail": 0,
+      "warn": 0,
+      "ok": true,
+      "log": "gateC_eh_v04_proof_4_table3_20261230.log",
+      "log_sha256": "be2bd5e929c55334a9b0a805fd905649049138ddc0d9851f2a0cc7f65a29636a",
+      "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-意大利INAIL月度申报测量审计\\Table_3_EH_v0.4_门A校样.docx（889 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    },
+    {
+      "key": "table4",
+      "docx": "Table_4_EH_v0.4_门A校样.docx",
+      "bytes": 38566,
+      "sha256": "d0f4b404757bd8804f6c8f150c0b3fe1fcd5cc25cdb71e0b9af87845363a46b2",
+      "returncode": 0,
+      "fail": 0,
+      "warn": 0,
+      "ok": true,
+      "log": "gateC_eh_v04_proof_5_table4_20261230.log",
+      "log_sha256": "9d06cc3ea66e3f8c416303440075d84ba842e55eb28a0fa9795d17b875b2063d",
+      "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-意大利INAIL月度申报测量审计\\Table_4_EH_v0.4_门A校样.docx（1060 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    },
+    {
+      "key": "strobe",
+      "docx": "STROBE_v4_EH_门A校样.docx",
+      "bytes": 40756,
+      "sha256": "8a326e8e26517abd5bbd72338d4a94f64bf953cd4b53ae92a30ddf708965d003",
+      "returncode": 0,
+      "fail": 0,
+      "warn": 0,
+      "ok": true,
+      "log": "gateC_eh_v04_proof_6_strobe_20261230.log",
+      "log_sha256": "2ed5c2cca853c24fa1427a8125194bb9b1a3b46f38cda2df1f9eae7c4e47f24d",
+      "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-意大利INAIL月度申报测量审计\\STROBE_v4_EH_门A校样.docx（725 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    },
+    {
+      "key": "supp",
+      "docx": "Supplementary_Tables_S1_S7_EH_v0.4_门A校样.docx",
+      "bytes": 75236,
+      "sha256": "3db301f4562d7adcf574c3e4ab5fefe5dc46420860543405675fb684268bb024",
+      "returncode": 0,
+      "fail": 0,
+      "warn": 0,
+      "ok": true,
+      "log": "gateC_eh_v04_proof_7_supp_20261230.log",
+      "log_sha256": "6527694779907ef828233d6f8f43b32ad9a7e107f2155c30a0c83060fe340d78",
+      "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-意大利INAIL月度申报测量审计\\Supplementary_Tables_S1_S7_EH_v0.4_门A校样.docx（807 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    },
+    {
+      "key": "title_page",
+      "docx": "Title_Page_EH_v0.5.docx",
+      "bytes": 37776,
+      "sha256": "93eb68f8de8607da2699cd3b896f4fae647a295033bcb3b88679989b3ca88b85",
+      "returncode": 0,
+      "fail": 0,
+      "warn": 0,
+      "ok": true,
+      "log": "gateC_eh_v04_proof_8_title_page_20261230.log",
+      "log_sha256": "389212ee720b75810132223dc0a9888bd5f2de27aebf3d391d11019d03afacc6",
+      "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-意大利INAIL月度申报测量审计\\Title_Page_EH_v0.5.docx（3048 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    },
+    {
+      "key": "cover_letter",
+      "docx": "Cover_Letter_EH_v0.4.docx",
+      "bytes": 39546,
+      "sha256": "4c757349b1069d07d3992a54d1775240ebe2eaff8667be644cddb5aa487581c6",
+      "returncode": 0,
+      "fail": 0,
+      "warn": 0,
+      "ok": true,
+      "log": "gateC_eh_v04_proof_9_cover_letter_20261230.log",
+      "log_sha256": "b4055db22956fdc107c626f3e6669b3f1a2532cb7bd7a98526ff3e976bb7cafb",
+      "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-意大利INAIL月度申报测量审计\\Cover_Letter_EH_v0.4.docx（7451 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    }
+  ],
+  "writing_gate": [
+    {
+      "key": "manuscript",
+      "docx": "Manuscript_EH_v0.4_门A校样.docx",
+      "returncode": 0,
+      "verdict": "PASS",
+      "reason": "无阻断项、无警告项",
+      "ai_score": 25.1,
+      "ai_risk": "low",
+      "ai_under_40": true,
+      "finding_counts": {
+        "limitation_marker": 1,
+        "long_sentence": 42
+      },
+      "passed": true,
+      "log": "eh_v04_writing_gate_proof_manuscript_20261230.log",
+      "log_sha256": "1315ab5aa94f277e8cfdfda6921130e533f830a0b19fbe366c767ff914e5685a"
+    },
+    {
+      "key": "cover_letter",
+      "docx": "Cover_Letter_EH_v0.4.docx",
+      "returncode": 0,
+      "verdict": "PASS",
+      "reason": "无阻断项、无警告项",
+      "ai_score": 22.6,
+      "ai_risk": "low",
+      "ai_under_40": true,
+      "finding_counts": {
+        "long_sentence": 4
+      },
+      "passed": true,
+      "log": "eh_v04_writing_gate_proof_cover_letter_20261230.log",
+      "log_sha256": "700d1c69b1ff4723a55ec18628b569e2ce63bbf99871ef6f726cabe64f16a072"
+    },
+    {
+      "key": "title_page",
+      "docx": "Title_Page_EH_v0.5.docx",
+      "returncode": 0,
+      "verdict": "PASS",
+      "reason": "无阻断项、无警告项",
+      "ai_score": 10.5,
+      "ai_risk": "low",
+      "ai_under_40": true,
+      "finding_counts": {
+        "long_sentence": 3
+      },
+      "passed": true,
+      "log": "eh_v04_writing_gate_proof_title_page_20261230.log",
+      "log_sha256": "1e34cfcb40fa85ddf89599f700b150803541218cfc11a2ec1616fc14e3d85ee0"
+    }
+  ],
+  "all_pass": true
+}

@@ -1,0 +1,340 @@
+{
+  "generated_at": "2026-12-30 14:39:43",
+  "figure_script": "make_figures_it.py",
+  "figure_script_sha256": "ef1b0eefdb5823d279d0a7b6f2d888e37367588c97597ea6d9fb8aaf4d90e3e4",
+  "total": 55,
+  "passed": 55,
+  "failed": 0,
+  "checks": [
+    {
+      "id": "Figure1_exists",
+      "desc": "Figure1 PNG and TIFF exist",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure1_manifest_png",
+      "desc": "Figure1 manifest PNG hash and bytes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure1_manifest_tif",
+      "desc": "Figure1 manifest TIFF hash and bytes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure1_dims",
+      "desc": "Figure1 dimensions 3900x8520",
+      "ok": true,
+      "detail": "((3900, 8520), (3900, 8520))"
+    },
+    {
+      "id": "Figure1_mode",
+      "desc": "Figure1 mode RGB",
+      "ok": true,
+      "detail": "('RGB', 'RGB')"
+    },
+    {
+      "id": "Figure1_dpi",
+      "desc": "Figure1 600 dpi",
+      "ok": true,
+      "detail": "((599.999, 599.999), (600.0, 600.0))"
+    },
+    {
+      "id": "Figure1_lzw",
+      "desc": "Figure1 TIFF LZW compression",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "id": "Figure1_pixels_equal",
+      "desc": "Figure1 PNG and TIFF pixels identical",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure1_nonblank",
+      "desc": "Figure1 non-white pixel share reasonable",
+      "ok": true,
+      "detail": "0.1683"
+    },
+    {
+      "id": "Figure1_source_exists",
+      "desc": "Figure1 source CSV exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure1_source_rows",
+      "desc": "Figure1 source CSV rows 198",
+      "ok": true,
+      "detail": "198"
+    },
+    {
+      "id": "Figure1_source_hash",
+      "desc": "Figure1 source CSV hash",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure1_source_panels",
+      "desc": "Figure1 source panel names recorded",
+      "ok": true,
+      "detail": "['it_monthly_panel_2025_2026.csv', 'it_snapshot_revision_panel.csv', 'stage2_it_results.json']"
+    },
+    {
+      "id": "Figure1_panels_text",
+      "desc": "Figure1 panel description present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure2_exists",
+      "desc": "Figure2 PNG and TIFF exist",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure2_manifest_png",
+      "desc": "Figure2 manifest PNG hash and bytes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure2_manifest_tif",
+      "desc": "Figure2 manifest TIFF hash and bytes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure2_dims",
+      "desc": "Figure2 dimensions 3900x8520",
+      "ok": true,
+      "detail": "((3900, 8520), (3900, 8520))"
+    },
+    {
+      "id": "Figure2_mode",
+      "desc": "Figure2 mode RGB",
+      "ok": true,
+      "detail": "('RGB', 'RGB')"
+    },
+    {
+      "id": "Figure2_dpi",
+      "desc": "Figure2 600 dpi",
+      "ok": true,
+      "detail": "((599.999, 599.999), (600.0, 600.0))"
+    },
+    {
+      "id": "Figure2_lzw",
+      "desc": "Figure2 TIFF LZW compression",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "id": "Figure2_pixels_equal",
+      "desc": "Figure2 PNG and TIFF pixels identical",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure2_nonblank",
+      "desc": "Figure2 non-white pixel share reasonable",
+      "ok": true,
+      "detail": "0.1879"
+    },
+    {
+      "id": "Figure2_source_exists",
+      "desc": "Figure2 source CSV exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure2_source_rows",
+      "desc": "Figure2 source CSV rows 156",
+      "ok": true,
+      "detail": "156"
+    },
+    {
+      "id": "Figure2_source_hash",
+      "desc": "Figure2 source CSV hash",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure2_source_panels",
+      "desc": "Figure2 source panel names recorded",
+      "ok": true,
+      "detail": "['it_nd_structure_panel.csv', 'it_semestral_funnel_panel.csv', 'it_esaw_panel_2008_2024.csv', 'stage2_it_results.json']"
+    },
+    {
+      "id": "Figure2_panels_text",
+      "desc": "Figure2 panel description present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "manifest_dpi",
+      "desc": "manifest dpi is 600",
+      "ok": true,
+      "detail": "600"
+    },
+    {
+      "id": "manifest_script",
+      "desc": "manifest script path and sha match make_figures_it.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "manifest_captions",
+      "desc": "manifest captions hash and bytes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "captions_two",
+      "desc": "captions contain Figure 1 and Figure 2 paragraphs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "captions_sources",
+      "desc": "captions reference both source files",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "panel_it_monthly_panel_2025_2026.csv",
+      "desc": "source panel it_monthly_panel_2025_2026.csv hash matches manifest",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "panel_it_snapshot_revision_panel.csv",
+      "desc": "source panel it_snapshot_revision_panel.csv hash matches manifest",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "panel_it_snapshot_month_decomposition_panel.csv",
+      "desc": "source panel it_snapshot_month_decomposition_panel.csv hash matches manifest",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "panel_it_nd_structure_panel.csv",
+      "desc": "source panel it_nd_structure_panel.csv hash matches manifest",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "panel_it_semestral_funnel_panel.csv",
+      "desc": "source panel it_semestral_funnel_panel.csv hash matches manifest",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "panel_it_esaw_panel_2008_2024.csv",
+      "desc": "source panel it_esaw_panel_2008_2024.csv hash matches manifest",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "panel_it_region_panel_2025_2026.csv",
+      "desc": "source panel it_region_panel_2025_2026.csv hash matches manifest",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "panel_stage2_it_results.json",
+      "desc": "source panel stage2_it_results.json hash matches manifest",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "f1_panel_counts",
+      "desc": "Figure1 panel row counts A40 B10 C14 D80 E54",
+      "ok": true,
+      "detail": "{'A': 40, 'B': 10, 'C': 14, 'D': 80, 'E': 54}"
+    },
+    {
+      "id": "f1_values",
+      "desc": "Figure1 source CSV values match Stage 2 panels",
+      "ok": true,
+      "detail": "198/198 ok; bad=[]"
+    },
+    {
+      "id": "f2_panel_counts",
+      "desc": "Figure2 panel row counts A16 B40 C14 D68 E18",
+      "ok": true,
+      "detail": "{'A': 16, 'B': 40, 'C': 14, 'D': 68, 'E': 18}"
+    },
+    {
+      "id": "f2_values",
+      "desc": "Figure2 source CSV values match Stage 2 panels",
+      "ok": true,
+      "detail": "156/156 ok; bad=[]"
+    },
+    {
+      "id": "f1_identity_2026",
+      "desc": "Figure1 source: 2026 snapshot identity",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "f1_identity_2025",
+      "desc": "Figure1 source: 2025 snapshot identity",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "f1_residual_2026",
+      "desc": "Figure1 source: 2026 residual = Sep + Jan-Aug layers",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "f1_residual_2025",
+      "desc": "Figure1 source: 2025 residual = Sep + Jan-Aug layers",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "f1_monthly_sum",
+      "desc": "Figure1 source: monthly deaths sum to 951/896 and cases to 518,886/497,341",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "f1_lag_endpoints",
+      "desc": "Figure1 source: maximum lag falls from January to October (296 to 28 in 2026, 293 to 30 in 2025)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "f2_nd_composition",
+      "desc": "Figure2 source: national tariff ND = I + S + A (2026)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "f2_funnel_sum",
+      "desc": "Figure2 source: 2025 declaration components sum to 600,840",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "f2_comp_sum",
+      "desc": "Figure2 source: compensation components sum to 316,786",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "f2_esaw_endpoints",
+      "desc": "Figure2 source: ESAW endpoints 503,431 to 262,818 and 780 to 482",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

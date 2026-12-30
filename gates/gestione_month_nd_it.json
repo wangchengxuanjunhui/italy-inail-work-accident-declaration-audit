@@ -1,0 +1,410 @@
+{
+  "generated": "2026-12-30T14:55:13",
+  "total_rows": 1016227,
+  "monthly": {
+    "2025": [
+      {
+        "month": 1,
+        "n": 46691,
+        "n_I": 34921,
+        "n_S": 9918,
+        "n_A": 1852,
+        "share_S_pct": 21.24,
+        "share_A_pct": 3.97,
+        "all_sector_nd_pct": 36.76,
+        "gestione_I_sector_nd_pct": 15.44,
+        "gestione_I_tariff_nd_pct": 16.12,
+        "gestione_I_tariff_group_nd_pct": 20.15
+      },
+      {
+        "month": 2,
+        "n": 48182,
+        "n_I": 34595,
+        "n_S": 11627,
+        "n_A": 1960,
+        "share_S_pct": 24.13,
+        "share_A_pct": 4.07,
+        "all_sector_nd_pct": 39.78,
+        "gestione_I_sector_nd_pct": 16.14,
+        "gestione_I_tariff_nd_pct": 17.05,
+        "gestione_I_tariff_group_nd_pct": 21.1
+      },
+      {
+        "month": 3,
+        "n": 53885,
+        "n_I": 38948,
+        "n_S": 12700,
+        "n_A": 2237,
+        "share_S_pct": 23.57,
+        "share_A_pct": 4.15,
+        "all_sector_nd_pct": 39.56,
+        "gestione_I_sector_nd_pct": 16.38,
+        "gestione_I_tariff_nd_pct": 17.12,
+        "gestione_I_tariff_group_nd_pct": 21.22
+      },
+      {
+        "month": 4,
+        "n": 48519,
+        "n_I": 36516,
+        "n_S": 9918,
+        "n_A": 2085,
+        "share_S_pct": 20.44,
+        "share_A_pct": 4.3,
+        "all_sector_nd_pct": 37.49,
+        "gestione_I_sector_nd_pct": 16.94,
+        "gestione_I_tariff_nd_pct": 17.42,
+        "gestione_I_tariff_group_nd_pct": 21.58
+      },
+      {
+        "month": 5,
+        "n": 57001,
+        "n_I": 41140,
+        "n_S": 13688,
+        "n_A": 2173,
+        "share_S_pct": 24.01,
+        "share_A_pct": 3.81,
+        "all_sector_nd_pct": 40.0,
+        "gestione_I_sector_nd_pct": 16.86,
+        "gestione_I_tariff_nd_pct": 17.65,
+        "gestione_I_tariff_group_nd_pct": 22.19
+      },
+      {
+        "month": 6,
+        "n": 50119,
+        "n_I": 43217,
+        "n_S": 4593,
+        "n_A": 2309,
+        "share_S_pct": 9.16,
+        "share_A_pct": 4.61,
+        "all_sector_nd_pct": 28.77,
+        "gestione_I_sector_nd_pct": 17.4,
+        "gestione_I_tariff_nd_pct": 16.99,
+        "gestione_I_tariff_group_nd_pct": 21.33
+      },
+      {
+        "month": 7,
+        "n": 49735,
+        "n_I": 46336,
+        "n_S": 982,
+        "n_A": 2417,
+        "share_S_pct": 1.97,
+        "share_A_pct": 4.86,
+        "all_sector_nd_pct": 23.44,
+        "gestione_I_sector_nd_pct": 17.82,
+        "gestione_I_tariff_nd_pct": 16.49,
+        "gestione_I_tariff_group_nd_pct": 21.46
+      },
+      {
+        "month": 8,
+        "n": 34587,
+        "n_I": 31933,
+        "n_S": 593,
+        "n_A": 2061,
+        "share_S_pct": 1.71,
+        "share_A_pct": 5.96,
+        "all_sector_nd_pct": 26.76,
+        "gestione_I_sector_nd_pct": 20.67,
+        "gestione_I_tariff_nd_pct": 19.16,
+        "gestione_I_tariff_group_nd_pct": 24.24
+      },
+      {
+        "month": 9,
+        "n": 52461,
+        "n_I": 43252,
+        "n_S": 6884,
+        "n_A": 2325,
+        "share_S_pct": 13.12,
+        "share_A_pct": 4.43,
+        "all_sector_nd_pct": 36.9,
+        "gestione_I_sector_nd_pct": 23.47,
+        "gestione_I_tariff_nd_pct": 22.99,
+        "gestione_I_tariff_group_nd_pct": 29.72
+      },
+      {
+        "month": 10,
+        "n": 56161,
+        "n_I": 41537,
+        "n_S": 12407,
+        "n_A": 2217,
+        "share_S_pct": 22.09,
+        "share_A_pct": 3.95,
+        "all_sector_nd_pct": 55.43,
+        "gestione_I_sector_nd_pct": 39.74,
+        "gestione_I_tariff_nd_pct": 40.1,
+        "gestione_I_tariff_group_nd_pct": 50.97
+      }
+    ],
+    "2026": [
+      {
+        "month": 1,
+        "n": 47428,
+        "n_I": 35542,
+        "n_S": 10135,
+        "n_A": 1751,
+        "share_S_pct": 21.37,
+        "share_A_pct": 3.69,
+        "all_sector_nd_pct": 37.01,
+        "gestione_I_sector_nd_pct": 15.94,
+        "gestione_I_tariff_nd_pct": 16.83,
+        "gestione_I_tariff_group_nd_pct": 20.89
+      },
+      {
+        "month": 2,
+        "n": 50573,
+        "n_I": 36975,
+        "n_S": 11693,
+        "n_A": 1905,
+        "share_S_pct": 23.12,
+        "share_A_pct": 3.77,
+        "all_sector_nd_pct": 38.85,
+        "gestione_I_sector_nd_pct": 16.36,
+        "gestione_I_tariff_nd_pct": 16.96,
+        "gestione_I_tariff_group_nd_pct": 21.35
+      },
+      {
+        "month": 3,
+        "n": 58356,
+        "n_I": 42081,
+        "n_S": 13997,
+        "n_A": 2278,
+        "share_S_pct": 23.99,
+        "share_A_pct": 3.9,
+        "all_sector_nd_pct": 40.09,
+        "gestione_I_sector_nd_pct": 16.92,
+        "gestione_I_tariff_nd_pct": 17.85,
+        "gestione_I_tariff_group_nd_pct": 22.14
+      },
+      {
+        "month": 4,
+        "n": 53847,
+        "n_I": 39783,
+        "n_S": 11959,
+        "n_A": 2105,
+        "share_S_pct": 22.21,
+        "share_A_pct": 3.91,
+        "all_sector_nd_pct": 38.46,
+        "gestione_I_sector_nd_pct": 16.7,
+        "gestione_I_tariff_nd_pct": 17.33,
+        "gestione_I_tariff_group_nd_pct": 21.73
+      },
+      {
+        "month": 5,
+        "n": 58137,
+        "n_I": 42423,
+        "n_S": 13577,
+        "n_A": 2137,
+        "share_S_pct": 23.35,
+        "share_A_pct": 3.68,
+        "all_sector_nd_pct": 39.9,
+        "gestione_I_sector_nd_pct": 17.64,
+        "gestione_I_tariff_nd_pct": 18.26,
+        "gestione_I_tariff_group_nd_pct": 22.86
+      },
+      {
+        "month": 6,
+        "n": 52245,
+        "n_I": 45233,
+        "n_S": 4743,
+        "n_A": 2269,
+        "share_S_pct": 9.08,
+        "share_A_pct": 4.34,
+        "all_sector_nd_pct": 28.97,
+        "gestione_I_sector_nd_pct": 17.96,
+        "gestione_I_tariff_nd_pct": 17.49,
+        "gestione_I_tariff_group_nd_pct": 22.15
+      },
+      {
+        "month": 7,
+        "n": 51841,
+        "n_I": 48377,
+        "n_S": 1128,
+        "n_A": 2336,
+        "share_S_pct": 2.18,
+        "share_A_pct": 4.51,
+        "all_sector_nd_pct": 24.4,
+        "gestione_I_sector_nd_pct": 18.99,
+        "gestione_I_tariff_nd_pct": 17.6,
+        "gestione_I_tariff_group_nd_pct": 23.03
+      },
+      {
+        "month": 8,
+        "n": 36780,
+        "n_I": 34073,
+        "n_S": 567,
+        "n_A": 2140,
+        "share_S_pct": 1.54,
+        "share_A_pct": 5.82,
+        "all_sector_nd_pct": 27.86,
+        "gestione_I_sector_nd_pct": 22.13,
+        "gestione_I_tariff_nd_pct": 20.47,
+        "gestione_I_tariff_group_nd_pct": 25.75
+      },
+      {
+        "month": 9,
+        "n": 54549,
+        "n_I": 44557,
+        "n_S": 7506,
+        "n_A": 2486,
+        "share_S_pct": 13.76,
+        "share_A_pct": 4.56,
+        "all_sector_nd_pct": 39.67,
+        "gestione_I_sector_nd_pct": 26.14,
+        "gestione_I_tariff_nd_pct": 25.92,
+        "gestione_I_tariff_group_nd_pct": 33.37
+      },
+      {
+        "month": 10,
+        "n": 55130,
+        "n_I": 40893,
+        "n_S": 12264,
+        "n_A": 1973,
+        "share_S_pct": 22.25,
+        "share_A_pct": 3.58,
+        "all_sector_nd_pct": 58.34,
+        "gestione_I_sector_nd_pct": 43.83,
+        "gestione_I_tariff_nd_pct": 44.28,
+        "gestione_I_tariff_group_nd_pct": 55.15
+      }
+    ]
+  },
+  "summary_2026": {
+    "gestione_I_sector_nd_month_max": [
+      10,
+      43.83
+    ],
+    "gestione_I_sector_nd_month_min": [
+      1,
+      15.94
+    ],
+    "oct_all_sector_nd_pct": 58.34,
+    "oct_gestione_I_sector_nd_pct": 43.83,
+    "oct_share_S_pct": 22.25,
+    "oct_share_A_pct": 3.58
+  },
+  "region_oct_2026": {
+    "Abruzzo": {
+      "n": 1022,
+      "n_I": 719,
+      "gestione_I_sector_nd_pct": 32.68,
+      "all_sector_nd_pct": 52.64
+    },
+    "Basilicata": {
+      "n": 405,
+      "n_I": 239,
+      "gestione_I_sector_nd_pct": 53.97,
+      "all_sector_nd_pct": 72.84
+    },
+    "Calabria": {
+      "n": 793,
+      "n_I": 486,
+      "gestione_I_sector_nd_pct": 29.22,
+      "all_sector_nd_pct": 56.62
+    },
+    "Campania": {
+      "n": 1862,
+      "n_I": 1301,
+      "gestione_I_sector_nd_pct": 22.21,
+      "all_sector_nd_pct": 45.65
+    },
+    "Emilia Romagna": {
+      "n": 6977,
+      "n_I": 5233,
+      "gestione_I_sector_nd_pct": 47.24,
+      "all_sector_nd_pct": 60.43
+    },
+    "Friuli Venezia Giulia": {
+      "n": 1384,
+      "n_I": 1052,
+      "gestione_I_sector_nd_pct": 46.48,
+      "all_sector_nd_pct": 59.32
+    },
+    "Lazio": {
+      "n": 4223,
+      "n_I": 3381,
+      "gestione_I_sector_nd_pct": 46.91,
+      "all_sector_nd_pct": 57.49
+    },
+    "Liguria": {
+      "n": 1637,
+      "n_I": 1271,
+      "gestione_I_sector_nd_pct": 49.88,
+      "all_sector_nd_pct": 61.09
+    },
+    "Lombardia": {
+      "n": 10663,
+      "n_I": 7964,
+      "gestione_I_sector_nd_pct": 42.91,
+      "all_sector_nd_pct": 57.36
+    },
+    "Marche": {
+      "n": 1426,
+      "n_I": 1068,
+      "gestione_I_sector_nd_pct": 47.57,
+      "all_sector_nd_pct": 60.73
+    },
+    "Molise": {
+      "n": 156,
+      "n_I": 89,
+      "gestione_I_sector_nd_pct": 42.7,
+      "all_sector_nd_pct": 67.31
+    },
+    "Piemonte": {
+      "n": 4251,
+      "n_I": 3005,
+      "gestione_I_sector_nd_pct": 39.57,
+      "all_sector_nd_pct": 57.28
+    },
+    "Puglia": {
+      "n": 2602,
+      "n_I": 1780,
+      "gestione_I_sector_nd_pct": 52.92,
+      "all_sector_nd_pct": 67.79
+    },
+    "Sardegna": {
+      "n": 1061,
+      "n_I": 780,
+      "gestione_I_sector_nd_pct": 60.26,
+      "all_sector_nd_pct": 70.78
+    },
+    "Sicilia": {
+      "n": 2710,
+      "n_I": 1808,
+      "gestione_I_sector_nd_pct": 44.3,
+      "all_sector_nd_pct": 62.84
+    },
+    "Toscana": {
+      "n": 4212,
+      "n_I": 3251,
+      "gestione_I_sector_nd_pct": 39.56,
+      "all_sector_nd_pct": 53.35
+    },
+    "Trentino Alto Adige": {
+      "n": 2168,
+      "n_I": 1759,
+      "gestione_I_sector_nd_pct": 54.06,
+      "all_sector_nd_pct": 62.73
+    },
+    "Umbria": {
+      "n": 943,
+      "n_I": 636,
+      "gestione_I_sector_nd_pct": 47.96,
+      "all_sector_nd_pct": 64.9
+    },
+    "Valle D'Aosta": {
+      "n": 101,
+      "n_I": 97,
+      "gestione_I_sector_nd_pct": 23.71,
+      "all_sector_nd_pct": 26.73
+    },
+    "Veneto": {
+      "n": 6534,
+      "n_I": 4974,
+      "gestione_I_sector_nd_pct": 40.57,
+      "all_sector_nd_pct": 54.76
+    }
+  },
+  "national_oct_2026_gestione_I_tariff_nd_pct": 44.28,
+  "year_2026_gestione_I_n": 409937,
+  "year_2026_gestione_I_tariff_nd": 87465,
+  "year_2026_gestione_I_tariff_nd_pct": 21.34
+}

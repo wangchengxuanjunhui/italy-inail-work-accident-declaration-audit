@@ -1,0 +1,157 @@
+panel,year_or_period,series,value,unit,flag
+A,2025,tariff_nd_pct,37.09,percent,all records
+A,2025,sector_nd_pct,37.09,percent,all records
+A,2025,tariff_nd_gestione_I_pct,20.27,percent,Gestione I
+A,2025,table_B111_non_determinata_pct,20.27,percent,Table B1.1.1
+A,2025,tariff_nd_total,184465,count,all records
+A,2025,tariff_nd_gestione_I,79519,count,Gestione I
+A,2026,tariff_nd_pct,37.85,percent,all records
+A,2026,sector_nd_pct,37.84,percent,all records
+A,2026,tariff_nd_gestione_I_pct,21.34,percent,Gestione I
+A,2026,table_B111_non_determinata_pct,21.34,percent,Table B1.1.1
+A,2026,tariff_nd_total,196414,count,all records
+A,2026,tariff_nd_gestione_I,87465,count,Gestione I
+A,2026,gestione_S_records,87569,count,100% ND
+A,2026,gestione_A_records,21380,count,100% ND
+A,2025,gestione_S_records,83310,count,100% ND
+A,2025,gestione_A_records,21636,count,100% ND
+B,2026-Basilicata,sector_nd_pct_all,48.25,percent,
+B,2026-Basilicata,sector_nd_pct_gestione_I,21.56,percent,
+B,2026-Trentino Alto Adige,sector_nd_pct_all,46.23,percent,
+B,2026-Trentino Alto Adige,sector_nd_pct_gestione_I,35.87,percent,
+B,2026-Molise,sector_nd_pct_all,44.60,percent,
+B,2026-Molise,sector_nd_pct_gestione_I,16.06,percent,
+B,2026-Sardegna,sector_nd_pct_all,44.13,percent,
+B,2026-Sardegna,sector_nd_pct_gestione_I,27.19,percent,
+B,2026-Umbria,sector_nd_pct_all,43.86,percent,
+B,2026-Umbria,sector_nd_pct_gestione_I,23.88,percent,
+B,2026-Puglia,sector_nd_pct_all,43.83,percent,
+B,2026-Puglia,sector_nd_pct_gestione_I,23.82,percent,
+B,2026-Sicilia,sector_nd_pct_all,40.90,percent,
+B,2026-Sicilia,sector_nd_pct_gestione_I,19.88,percent,
+B,2026-Piemonte,sector_nd_pct_all,39.05,percent,
+B,2026-Piemonte,sector_nd_pct_gestione_I,18.55,percent,
+B,2026-Emilia Romagna,sector_nd_pct_all,38.24,percent,
+B,2026-Emilia Romagna,sector_nd_pct_gestione_I,22.92,percent,
+B,2026-Calabria,sector_nd_pct_all,37.74,percent,
+B,2026-Calabria,sector_nd_pct_gestione_I,12.44,percent,
+B,2026-Lazio,sector_nd_pct_all,37.68,percent,
+B,2026-Lazio,sector_nd_pct_gestione_I,25.07,percent,
+B,2026-Friuli Venezia Giulia,sector_nd_pct_all,36.81,percent,
+B,2026-Friuli Venezia Giulia,sector_nd_pct_gestione_I,22.11,percent,
+B,2026-Lombardia,sector_nd_pct_all,36.61,percent,
+B,2026-Lombardia,sector_nd_pct_gestione_I,20.10,percent,
+B,2026-Veneto,sector_nd_pct_all,36.09,percent,
+B,2026-Veneto,sector_nd_pct_gestione_I,21.23,percent,
+B,2026-Marche,sector_nd_pct_all,35.71,percent,
+B,2026-Marche,sector_nd_pct_gestione_I,19.31,percent,
+B,2026-Abruzzo,sector_nd_pct_all,35.35,percent,
+B,2026-Abruzzo,sector_nd_pct_gestione_I,14.57,percent,
+B,2026-Toscana,sector_nd_pct_all,34.32,percent,
+B,2026-Toscana,sector_nd_pct_gestione_I,18.86,percent,
+B,2026-Liguria,sector_nd_pct_all,33.05,percent,
+B,2026-Liguria,sector_nd_pct_gestione_I,19.80,percent,
+B,2026-Campania,sector_nd_pct_all,32.58,percent,
+B,2026-Campania,sector_nd_pct_gestione_I,11.12,percent,
+B,2026-Valle D'Aosta,sector_nd_pct_all,25.34,percent,
+B,2026-Valle D'Aosta,sector_nd_pct_gestione_I,17.75,percent,
+C,2025-declarations,comunicazione_e_franchigia,101915,count,Table B3
+C,2025-declarations,positivo,396329,count,Table B3
+C,2025-declarations,negativo,85904,count,Table B3
+C,2025-declarations,in_istruttoria,16692,count,Table B3
+C,2025-declarations,totale,600840,count,Table B3
+C,2025-compensated,temporary_disability,285179,count,Table B7
+C,2025-compensated,lump_sum,25099,count,Table B7
+C,2025-compensated,direct_annuities,6021,count,Table B7
+C,2025-compensated,survivors_annuities,487,count,Table B7
+C,2025-compensated,compensated_total,316786,count,Table B7
+C,2025-fatal,positivo,623,count,Table B4
+C,2025-fatal,negativo,580,count,Table B4
+C,2025-fatal,in_istruttoria,23,count,Table B4
+C,2025-fatal,totale,1226,count,Table B4
+D,2008,non_fatal_total,503431,count,
+D,2008,serious_dge4_total,399689,count,
+D,2008,fatal_total,780,count,
+D,2008,female_share_pct,22.54,percent,
+D,2009,non_fatal_total,447516,count,
+D,2009,serious_dge4_total,383274,count,
+D,2009,fatal_total,703,count,
+D,2009,female_share_pct,24.50,percent,
+D,2010,non_fatal_total,437821,count,
+D,2010,serious_dge4_total,362385,count,
+D,2010,fatal_total,718,count,
+D,2010,female_share_pct,25.13,percent,
+D,2011,non_fatal_total,405888,count,
+D,2011,serious_dge4_total,321084,count,
+D,2011,fatal_total,621,count,
+D,2011,female_share_pct,25.42,percent,
+D,2012,non_fatal_total,359363,count,
+D,2012,serious_dge4_total,274040,count,
+D,2012,fatal_total,604,count,
+D,2012,female_share_pct,26.29,percent,
+D,2013,non_fatal_total,329404,count,
+D,2013,serious_dge4_total,269629,count,
+D,2013,fatal_total,517,count,
+D,2013,female_share_pct,26.98,percent,
+D,2014,non_fatal_total,313312,count,
+D,2014,serious_dge4_total,251769,count,
+D,2014,fatal_total,522,count,
+D,2014,female_share_pct,27.78,percent,
+D,2015,non_fatal_total,295162,count,
+D,2015,serious_dge4_total,239385,count,
+D,2015,fatal_total,543,count,
+D,2015,female_share_pct,27.10,percent,
+D,2016,non_fatal_total,295967,count,
+D,2016,serious_dge4_total,239136,count,
+D,2016,fatal_total,481,count,
+D,2016,female_share_pct,27.34,percent,
+D,2017,non_fatal_total,294161,count,
+D,2017,serious_dge4_total,239217,count,
+D,2017,fatal_total,484,count,
+D,2017,female_share_pct,27.29,percent,
+D,2018,non_fatal_total,291503,count,
+D,2018,serious_dge4_total,230723,count,
+D,2018,fatal_total,523,count,
+D,2018,female_share_pct,26.93,percent,
+D,2019,non_fatal_total,289283,count,
+D,2019,serious_dge4_total,221546,count,
+D,2019,fatal_total,491,count,
+D,2019,female_share_pct,27.03,percent,
+D,2020,non_fatal_total,323683,count,
+D,2020,serious_dge4_total,169303,count,
+D,2020,fatal_total,776,count,
+D,2020,female_share_pct,42.05,percent,
+D,2021,non_fatal_total,272787,count,
+D,2021,serious_dge4_total,203733,count,
+D,2021,fatal_total,601,count,
+D,2021,female_share_pct,30.33,percent,
+D,2022,non_fatal_total,330131,count,
+D,2022,serious_dge4_total,215933,count,
+D,2022,fatal_total,469,count,
+D,2022,female_share_pct,36.42,percent,
+D,2023,non_fatal_total,268197,count,
+D,2023,serious_dge4_total,218925,count,
+D,2023,fatal_total,473,count,
+D,2023,female_share_pct,27.57,percent,
+D,2024,non_fatal_total,262818,count,
+D,2024,serious_dge4_total,217466,count,
+D,2024,fatal_total,482,count,
+D,2024,female_share_pct,27.69,percent,
+E,2021,declarations_by_year_of_occurrence,564341,count,Table B1
+E,2021,fatal_by_year_of_occurrence,1477,count,Table B2
+E,2022,declarations_by_year_of_occurrence,703386,count,Table B1
+E,2022,fatal_by_year_of_occurrence,1308,count,Table B2
+E,2023,declarations_by_year_of_occurrence,590342,count,Table B1
+E,2023,fatal_by_year_of_occurrence,1220,count,Table B2
+E,2024,declarations_by_year_of_occurrence,593652,count,Table B1
+E,2024,fatal_by_year_of_occurrence,1249,count,Table B2
+E,2025,declarations_by_year_of_occurrence,600840,count,Table B1
+E,2025,fatal_by_year_of_occurrence,1226,count,Table B2
+E,2021-2025,positive_fatal_2021,842,count,derived
+E,2021-2025,positive_fatal_2025,623,count,derived
+E,2021-2025,monthly_jan_oct_2025,497341,count,derived
+E,2021-2025,semestral_year_2025,600840,count,derived
+E,2021-2025,monthly_semestral_gap,103499,count,derived
+E,2021-2025,monthly_fatal_jan_oct_2025,896,count,derived
+E,2021-2025,semestral_fatal_2025,1226,count,derived
+E,2021-2025,monthly_semestral_fatal_gap,330,count,derived

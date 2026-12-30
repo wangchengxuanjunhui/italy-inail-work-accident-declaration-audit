@@ -1,0 +1,45 @@
+{
+ "esaw_hsw_n2_01_it.json": {
+  "bytes": 188312,
+  "sha256": "cfbe047cf2eb27b7adb03cb1413e194369a44020d09a6fa1a66c0c3b0e9cf0c7",
+  "updated": "2026-10-21T23:00:00+0200",
+  "label": "Non-fatal accidents at work by NACE Rev. 2 activity and sex",
+  "dimensions": {
+   "freq": 1,
+   "unit": 2,
+   "nace_r2": 112,
+   "sex": 4,
+   "geo": 1,
+   "time": 17
+  }
+ },
+ "esaw_hsw_n2_02_it.json": {
+  "bytes": 50220,
+  "sha256": "d2197616f9090222b536fc657bc8e660b10b4fa207b04798f312229ae0997b17",
+  "updated": "2026-10-21T23:00:00+0200",
+  "label": "Fatal Accidents at work by NACE Rev. 2 activity",
+  "dimensions": {
+   "freq": 1,
+   "unit": 2,
+   "nace_r2": 112,
+   "geo": 1,
+   "time": 17
+  }
+ },
+ "esaw_hsw_mi01_it.json": {
+  "bytes": 56334,
+  "sha256": "1ba8782394683834a1ecb17004659c337deef92e122e1df193cea6575b751515",
+  "updated": "2026-09-25T11:00:00+0200",
+  "label": "Accidents at work by sex, age and severity (NACE Rev. 2 activity A, C-N)",
+  "dimensions": {
+   "freq": 1,
+   "unit": 3,
+   "age": 12,
+   "sex": 4,
+   "severity": 2,
+   "nace_r2": 1,
+   "geo": 1,
+   "time": 17
+  }
+ }
+}

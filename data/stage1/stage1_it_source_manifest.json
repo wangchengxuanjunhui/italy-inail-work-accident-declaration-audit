@@ -1,0 +1,96 @@
+{
+ "generated": "2026-12-30T13:35:20",
+ "files": [
+  {
+   "file": "it_inail_tab_naz_Ott2026.pdf",
+   "desc": "INAIL national monthly table, data as of 31 Oct 2026",
+   "bytes": 492775,
+   "sha256": "f2f201e610031394c1401372b894f06e41ba25f39324d0c7f3f4cdd323bc43d9"
+  },
+  {
+   "file": "it_inail_tab_reg_Lombardia_Ott2026.pdf",
+   "desc": "INAIL Lombardia regional monthly table, data as of 31 Oct 2026",
+   "bytes": 547185,
+   "sha256": "cd91d3958e27837740a3cf026ee74052457138d0805ae6445c6977c73ad69adb"
+  },
+  {
+   "file": "it_sem_nazionale.pdf",
+   "desc": "INAIL national semestral tables by year of occurrence, data as of 31 Oct 2026",
+   "bytes": 1784451,
+   "sha256": "e25943dc0188aacf05b9012a3e39075284b7a6b328a807c1f3d16c5484521794"
+  },
+  {
+   "file": "it_sem_indice.pdf",
+   "desc": "INAIL semestral table index",
+   "bytes": 1092097,
+   "sha256": "4638f69ed18a202e703878dd7692647c2db163965f501337b60a82e2174ebbb4"
+  },
+  {
+   "file": "it_sem_reg_lombardia.pdf",
+   "desc": "INAIL Lombardia semestral regional tables",
+   "bytes": 1526382,
+   "sha256": "e515a35aa0bd436b5f20de34599d0f93d8cab3f5bbbfa6e3f88fe224bdca1eec"
+  },
+  {
+   "file": "it_naz_mensile_Set_2026.pdf",
+   "desc": "INAIL national monthly table, data as of 30 Sep 2026",
+   "bytes": 493808,
+   "sha256": "0adbc0e33eaf995062b4f2a35fc0c418640cb08c3dcc21cd4a115a7a4e6ac61b"
+  },
+  {
+   "file": "inail_api_lombardia_2026_10.json",
+   "desc": "INAIL OpenData API, Regione=Lombardia, AnnoAccadimento=2026, MeseAccadimento=10",
+   "bytes": 6839521,
+   "sha256": "4f9bc9c8739959e6ee791a734ff69f71039f814a562f35e6eaa15652b6b2ef50"
+  },
+  {
+   "file": "lombardia_2025_10.json",
+   "desc": "INAIL OpenData API, Regione=Lombardia, AnnoAccadimento=2025, MeseAccadimento=10",
+   "bytes": 7046385,
+   "sha256": "be46eee97d9bbfad76e8478043fd2fe0259baf55b4ea71a3b5cbda747feb8f4d"
+  },
+  {
+   "file": "veneto_2026_10.json",
+   "desc": "INAIL OpenData API, Regione=Veneto, 2026-10",
+   "bytes": 4192724,
+   "sha256": "678219e41a2e16cc63302f2ba2b0bba2d77cb52ef2341a8c34be5fe8d97b196c"
+  },
+  {
+   "file": "campania_2026_10.json",
+   "desc": "INAIL OpenData API, Regione=Campania, 2026-10",
+   "bytes": 1199095,
+   "sha256": "805e31e2e43ec0646550342177b6926836fdc95d832ad018cb87b58e6ef69ad3"
+  },
+  {
+   "file": "piemonte_2026_10.json",
+   "desc": "INAIL OpenData API, Regione=Piemonte, 2026-10",
+   "bytes": 2726707,
+   "sha256": "3574ffeeb35a0686ea9511ec712079e222cdb9aaceb471b86c1264a316f4a423"
+  },
+  {
+   "file": "lazio_2026_10_probe.json",
+   "desc": "INAIL OpenData API, Regione=Lazio, 2026-10",
+   "bytes": 2713486,
+   "sha256": "db104957d0ea4751ab700d60551796a3d42c6c91bf7c51808058aff295f69721"
+  },
+  {
+   "file": "esaw_hsw_n2_01_it.json",
+   "desc": "Eurostat ESAW non-fatal accidents by NACE Rev.2 and sex, Italy",
+   "bytes": 188312,
+   "sha256": "cfbe047cf2eb27b7adb03cb1413e194369a44020d09a6fa1a66c0c3b0e9cf0c7"
+  },
+  {
+   "file": "esaw_hsw_n2_02_it.json",
+   "desc": "Eurostat ESAW fatal accidents by NACE Rev.2, Italy",
+   "bytes": 50220,
+   "sha256": "d2197616f9090222b536fc657bc8e660b10b4fa207b04798f312229ae0997b17"
+  },
+  {
+   "file": "esaw_hsw_mi01_it.json",
+   "desc": "Eurostat ESAW accidents by sex, age and severity, Italy",
+   "bytes": 56334,
+   "sha256": "1ba8782394683834a1ecb17004659c337deef92e122e1df193cea6575b751515"
+  }
+ ],
+ "count": 15
+}

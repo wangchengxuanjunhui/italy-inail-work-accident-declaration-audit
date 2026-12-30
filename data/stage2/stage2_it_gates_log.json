@@ -1,0 +1,110 @@
+{
+ "generated_at": "2026-12-30T14:04:29",
+ "docs": {
+  "数据字典.md": {
+   "writing_check_exit": 0,
+   "writing_check_pass": true,
+   "gate_text_fail0": true,
+   "gate_text_tail": [
+    "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+   ],
+   "writing_gate_exit": 0,
+   "writing_gate_pass": true,
+   "ai_rate": 38.1,
+   "ai_level": "low",
+   "all_pass": true,
+   "ai_note": "writing-gate PASS threshold is low (<60). Stage-2 working docs run 37.1-46.2 low. Stage-3 manuscript must reach <=40 per 质量标准 第十三节."
+  },
+  "分析计划.md": {
+   "writing_check_exit": 0,
+   "writing_check_pass": true,
+   "gate_text_fail0": true,
+   "gate_text_tail": [
+    "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+   ],
+   "writing_gate_exit": 0,
+   "writing_gate_pass": true,
+   "ai_rate": 45.4,
+   "ai_level": "low",
+   "all_pass": true,
+   "ai_note": "writing-gate PASS threshold is low (<60). Stage-2 working docs run 37.1-46.2 low. Stage-3 manuscript must reach <=40 per 质量标准 第十三节."
+  },
+  "结果.md": {
+   "writing_check_exit": 0,
+   "writing_check_pass": true,
+   "gate_text_fail0": true,
+   "gate_text_tail": [
+    "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+   ],
+   "writing_gate_exit": 0,
+   "writing_gate_pass": true,
+   "ai_rate": 37.1,
+   "ai_level": "low",
+   "all_pass": true,
+   "ai_note": "writing-gate PASS threshold is low (<60). Stage-2 working docs run 37.1-46.2 low. Stage-3 manuscript must reach <=40 per 质量标准 第十三节."
+  },
+  "稳健性与外部对照.md": {
+   "writing_check_exit": 0,
+   "writing_check_pass": true,
+   "gate_text_fail0": true,
+   "gate_text_tail": [
+    "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+   ],
+   "writing_gate_exit": 0,
+   "writing_gate_pass": true,
+   "ai_rate": 42.7,
+   "ai_level": "low",
+   "all_pass": true,
+   "ai_note": "writing-gate PASS threshold is low (<60). Stage-2 working docs run 37.1-46.2 low. Stage-3 manuscript must reach <=40 per 质量标准 第十三节."
+  },
+  "数字对账.md": {
+   "writing_check_exit": 0,
+   "writing_check_pass": true,
+   "gate_text_fail0": true,
+   "gate_text_tail": [
+    "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+   ],
+   "writing_gate_exit": 0,
+   "writing_gate_pass": true,
+   "ai_rate": 37.5,
+   "ai_level": "low",
+   "all_pass": true,
+   "ai_note": "writing-gate PASS threshold is low (<60). Stage-2 working docs run 37.1-46.2 low. Stage-3 manuscript must reach <=40 per 质量标准 第十三节."
+  },
+  "创新性评估_阶段2.md": {
+   "writing_check_exit": 0,
+   "writing_check_pass": true,
+   "gate_text_fail0": true,
+   "gate_text_tail": [
+    "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+   ],
+   "writing_gate_exit": 0,
+   "writing_gate_pass": true,
+   "ai_rate": 46.2,
+   "ai_level": "low",
+   "all_pass": true,
+   "ai_note": "writing-gate PASS threshold is low (<60). Stage-2 working docs run 37.1-46.2 low. Stage-3 manuscript must reach <=40 per 质量标准 第十三节."
+  },
+  "阶段2判定.md": {
+   "writing_check_exit": 0,
+   "writing_check_pass": true,
+   "gate_text_fail0": true,
+   "gate_text_tail": [
+    "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+   ],
+   "writing_gate_exit": 0,
+   "writing_gate_pass": true,
+   "ai_rate": 43.8,
+   "ai_level": "low",
+   "all_pass": true,
+   "ai_note": "writing-gate PASS threshold is low (<60). Stage-2 working docs run 37.1-46.2 low. Stage-3 manuscript must reach <=40 per 质量标准 第十三节."
+  }
+ },
+ "all_pass": true,
+ "paper_quality_gate_stage2_expected_fail": {
+  "note": "stage 2 folder is not a submission directory. paper_quality_gate.py was run on 2026-12-30 14:02 and returned FAIL as expected because it requires 创新性评估.md (stage-2 file is 创新性评估_阶段2.md), >=2 figures and gate B report, which are stage-3 deliverables.",
+  "report_present": true,
+  "contains_FAIL": true
+ },
+ "paper_quality_gate_stage2_note": "stage 3 must create 创新性评估.md, figures, gate B and rerun paper_quality_gate.py to PASS before submission"
+}

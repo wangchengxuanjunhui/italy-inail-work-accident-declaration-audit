@@ -1,0 +1,186 @@
+{
+ "generated_at": "2026-12-30T14:04:35",
+ "count": 29,
+ "files": [
+  {
+   "file": "数据字典.md",
+   "bytes": 13014,
+   "sha256": "a91fec1747aa471c7343188e97f44b0c65c037e05b36883eb30ce6a033538e08",
+   "kind": "doc"
+  },
+  {
+   "file": "分析计划.md",
+   "bytes": 9718,
+   "sha256": "2eea173f0627a9897fec97dbf54b6289305e347e36f94a1d4bb37d8572c37958",
+   "kind": "doc"
+  },
+  {
+   "file": "结果.md",
+   "bytes": 17225,
+   "sha256": "d9a781f66648721b77f84f3706ff8dc9eca9c18d050f346a528a5c1686dff5fb",
+   "kind": "doc"
+  },
+  {
+   "file": "稳健性与外部对照.md",
+   "bytes": 10383,
+   "sha256": "405eafe639cb4d3b4faccc1fcc8f5b566b46c130eccadfb09b53f692a62e928d",
+   "kind": "doc"
+  },
+  {
+   "file": "数字对账.md",
+   "bytes": 6530,
+   "sha256": "c5b6406c02c2e12be691cb86433c05a318c985207c0301ceca5bfcfa3f3a4753",
+   "kind": "doc"
+  },
+  {
+   "file": "创新性评估_阶段2.md",
+   "bytes": 11600,
+   "sha256": "9f5cb28822caae735e9ff3649b54225c98967ccf7a393e12f13a6481fba88304",
+   "kind": "doc"
+  },
+  {
+   "file": "阶段2判定.md",
+   "bytes": 6570,
+   "sha256": "6ea23d329d7c28480f29adf04dd5ef10a1eefc40b8718021cd7a94d296824af7",
+   "kind": "doc"
+  },
+  {
+   "file": "Quality_gate_report.md",
+   "bytes": 539,
+   "sha256": "ea591070fcf6470259d11dba4b3ad1d9c8b0259f173625eef5a919fad50f8118",
+   "kind": "doc"
+  },
+  {
+   "file": "it_monthly_panel_2025_2026.csv",
+   "bytes": 2416,
+   "sha256": "c57a6a98904a6e772f4d4c008edc6019141310797fa6eada4303c670c642a3ac",
+   "kind": "panel_csv"
+  },
+  {
+   "file": "it_region_panel_2025_2026.csv",
+   "bytes": 5164,
+   "sha256": "c0962fa1cf768d77de718f15d3c949826d9c32fe9e25fef75543000853e28cf8",
+   "kind": "panel_csv"
+  },
+  {
+   "file": "it_snapshot_revision_panel.csv",
+   "bytes": 510,
+   "sha256": "e00ac1dc483b6dabd2d166da3a48cfb42f3b14ee5d7fd9fa8319b71de7ba0058",
+   "kind": "panel_csv"
+  },
+  {
+   "file": "it_snapshot_month_decomposition_panel.csv",
+   "bytes": 1109,
+   "sha256": "911665e3d3e77ab00305885fb2f8b6fbd52967b1081a1f52b44b58ed0bf189a8",
+   "kind": "panel_csv"
+  },
+  {
+   "file": "it_nd_structure_panel.csv",
+   "bytes": 7308,
+   "sha256": "db8beced12ecbd6a6ea65db3a3acb4d591e679ca526c1683d6c5c36cde0260ec",
+   "kind": "panel_csv"
+  },
+  {
+   "file": "it_semestral_funnel_panel.csv",
+   "bytes": 3438,
+   "sha256": "0dbcf73414ffee28af7a7fb12880d86bd96fe9908f22edbecb732e41997a91f4",
+   "kind": "panel_csv"
+  },
+  {
+   "file": "it_esaw_panel_2008_2024.csv",
+   "bytes": 1461,
+   "sha256": "b7c072ad758b8a11a5c645124bbb80989759e1fb37f73464627cbb1afe0d1cf0",
+   "kind": "panel_csv"
+  },
+  {
+   "file": "stage2_it_results.json",
+   "bytes": 77657,
+   "sha256": "651b5bda2d1f24295f39396fed58384d9a85936ff2bfef42321361d3a130cd8b",
+   "kind": "json"
+  },
+  {
+   "file": "stage2_it_check.json",
+   "bytes": 82201,
+   "sha256": "3646e15ee58b698d0c6843bb991321bd1d1e4f881af77c9280fcd3e87c7d07f8",
+   "kind": "json"
+  },
+  {
+   "file": "stage2_it_verify.json",
+   "bytes": 9560,
+   "sha256": "88892c990627dc068b9728b4a7269c169bde5c3bb25a87dab49dcf962d21ddef",
+   "kind": "json"
+  },
+  {
+   "file": "stage2_it_numbers_reconciliation.json",
+   "bytes": 6374,
+   "sha256": "2d58ed4cf5ae4f77a317c9f99e09a1d4b308b339056cff4dd6e6d8d8c6cb40c6",
+   "kind": "json"
+  },
+  {
+   "file": "stage2_it_gates_log.json",
+   "bytes": 4220,
+   "sha256": "5465038ed5e2ec78725558a6ea73bb2a1155c55d52996dd81d40934149a1943f",
+   "kind": "json"
+  },
+  {
+   "file": "stage2_it_source_manifest.json",
+   "bytes": 18167,
+   "sha256": "e811583be85bad5ce9913ed39989fa85cced82c36496226d4487dd630f00c925",
+   "kind": "json"
+  },
+  {
+   "file": "stage2_it_zip_checks.json",
+   "bytes": 3660,
+   "sha256": "315511ff92490873b43f99ca82aa3cdfdaed52d3161f53097fb4e2682546c4de",
+   "kind": "json"
+  },
+  {
+   "file": "stage2_it_setup_gates.json",
+   "bytes": 1372,
+   "sha256": "686a8cb71aac85652ba0099792f570839c498d528895a2562efd6661243c327c",
+   "kind": "json"
+  },
+  {
+   "file": "build_it_stage2_panel.py",
+   "bytes": 65911,
+   "sha256": "700cbe1f0927cb3ce35b917520a395a74eecf36cd6ce6a0f731cfc288597e4d7",
+   "kind": "script",
+   "dir": "_src/round029_italy/stage2"
+  },
+  {
+   "file": "verify_it_stage2.py",
+   "bytes": 25781,
+   "sha256": "520c2594ac903eb8a0109192e2b64dd426b2fa0eae83139a4fa9859deb0b9af7",
+   "kind": "script",
+   "dir": "_src/round029_italy/stage2"
+  },
+  {
+   "file": "reconcile_stage2_it_docs.py",
+   "bytes": 9248,
+   "sha256": "8420cd2c42682848b39f3843e55d55da11b420007eb5eb4a6a09fdd490cd6d9b",
+   "kind": "script",
+   "dir": "_src/round029_italy/stage2"
+  },
+  {
+   "file": "finish_stage2_it.py",
+   "bytes": 5157,
+   "sha256": "68475b2e00d721492fe669db8b678e6a168e96c30342cb9a2fa7669da96b5961",
+   "kind": "script",
+   "dir": "_src/round029_italy/stage2"
+  },
+  {
+   "file": "build_stage2_it_quickcheck.py",
+   "bytes": 7387,
+   "sha256": "98dc3df8c5ccb26e00b9762f49f6131f8cad6c4001e70c5cab58d8641a8383ba",
+   "kind": "script",
+   "dir": "_src/round029_italy/stage2"
+  },
+  {
+   "file": "build_stage2_it_source_manifest.py",
+   "bytes": 3081,
+   "sha256": "4c1fd1ea02df1bb22c2d22a94901d7079ee87d133485da6dad00603f8a440d01",
+   "kind": "script",
+   "dir": "_src/round029_italy/stage2"
+  }
+ ]
+}

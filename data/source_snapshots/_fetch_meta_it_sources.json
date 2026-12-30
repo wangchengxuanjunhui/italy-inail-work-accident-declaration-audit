@@ -1,0 +1,82 @@
+{
+ "copied": {
+  "it_inail_tab_naz_Ott2026.pdf": {
+   "from": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round029_radar\\_cache_r29\\it_inail_tab_naz_Ott2026.pdf",
+   "bytes": 492775,
+   "sha256": "f2f201e610031394c1401372b894f06e41ba25f39324d0c7f3f4cdd323bc43d9"
+  },
+  "it_inail_tab_reg_Lombardia_Ott2026.pdf": {
+   "from": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round029_radar\\_cache_r29\\it_inail_tab_reg_Lombardia_Ott2026.pdf",
+   "bytes": 547185,
+   "sha256": "cd91d3958e27837740a3cf026ee74052457138d0805ae6445c6977c73ad69adb"
+  },
+  "it_inail_indice_mensile.pdf": {
+   "from": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round029_radar\\_cache_r29\\it_inail_indice_mensile.pdf",
+   "bytes": 221914,
+   "sha256": "42cb7fa8c85ca4be8e78c9ea7c9a825d30503de18aab469bad87ee194ecef320"
+  },
+  "inail_api_lombardia_2026_10.json": {
+   "from": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round029_radar\\_cache_r29\\inail_api_sample.json",
+   "bytes": 6839521,
+   "sha256": "4f9bc9c8739959e6ee791a734ff69f71039f814a562f35e6eaa15652b6b2ef50"
+  },
+  "it_inail_openapi.html": {
+   "from": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round029_radar\\_cache_r29\\it_inail_openapi.html",
+   "bytes": 48411,
+   "sha256": "d1da4cf3e04b727fbe06f30cd067c53a9db79a62358858dd99c88f258983afe9"
+  },
+  "it_inail_infortuni_page.html": {
+   "from": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round029_radar\\_cache_r29\\it_inail_infortuni_page.html",
+   "bytes": 60880,
+   "sha256": "b169aa43d92b85d9baaf3ecf5fc7b92e0e251b8896a42010ab0d279ec494265d"
+  }
+ },
+ "downloaded": {
+  "it_sem_nazionale.pdf": {
+   "url": "https://dati.inail.it/opendata_files/downloads/daticoncadenzasemestraleinfortuni/Tabelle_nazionali_cadenza_semestrale.pdf",
+   "status": 200,
+   "bytes": 1784451,
+   "sha256": "e25943dc0188aacf05b9012a3e39075284b7a6b328a807c1f3d16c5484521794",
+   "sec": 6.4
+  },
+  "it_sem_indice.pdf": {
+   "url": "https://dati.inail.it/opendata_files/downloads/daticoncadenzasemestraleinfortuni/Indice_delle_tabelle_nazionali_cadenza_semestrale.pdf",
+   "status": 200,
+   "bytes": 1092097,
+   "sha256": "4638f69ed18a202e703878dd7692647c2db163965f501337b60a82e2174ebbb4",
+   "sec": 4.6
+  },
+  "it_sem_reg_lombardia.pdf": {
+   "url": "https://dati.inail.it/opendata_files/downloads/daticoncadenzasemestraleinfortuni/tabelleRegionali/Tabelle_regionali_cadenza_semestrale_Lombardia.pdf",
+   "status": 200,
+   "bytes": 1526382,
+   "sha256": "e515a35aa0bd436b5f20de34599d0f93d8cab3f5bbbfa6e3f88fe224bdca1eec",
+   "sec": 7.2
+  }
+ },
+ "prior_monthly_pdf_probes": {
+  "Set_2026": {
+   "url": "https://dati.inail.it/opendata_files/downloads/daticoncadenzamensileinfortuni/Tabelle_nazionali_cadenza_mensile_Set_2026.pdf",
+   "status": 200,
+   "bytes": 493808,
+   "saved": "it_naz_mensile_Set_2026.pdf",
+   "sha256": "0adbc0e33eaf995062b4f2a35fc0c418640cb08c3dcc21cd4a115a7a4e6ac61b"
+  },
+  "Ago_2026": {
+   "url": "https://dati.inail.it/opendata_files/downloads/daticoncadenzamensileinfortuni/Tabelle_nazionali_cadenza_mensile_Ago_2026.pdf",
+   "error": "<HTTPError 404: 'Not Found'>"
+  },
+  "Lug_2026": {
+   "url": "https://dati.inail.it/opendata_files/downloads/daticoncadenzamensileinfortuni/Tabelle_nazionali_cadenza_mensile_Lug_2026.pdf",
+   "error": "<HTTPError 404: 'Not Found'>"
+  },
+  "Giu_2026": {
+   "url": "https://dati.inail.it/opendata_files/downloads/daticoncadenzamensileinfortuni/Tabelle_nazionali_cadenza_mensile_Giu_2026.pdf",
+   "error": "<HTTPError 404: 'Not Found'>"
+  },
+  "Dic_2025": {
+   "url": "https://dati.inail.it/opendata_files/downloads/daticoncadenzamensileinfortuni/Tabelle_nazionali_cadenza_mensile_Dic_2025.pdf",
+   "error": "<HTTPError 404: 'Not Found'>"
+  }
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "generated": "2026-12-30T13:49:38",
+ "docs": {
+  "数据字典.md": {
+   "bytes": 13014,
+   "sha256": "a91fec1747aa471c7343188e97f44b0c65c037e05b36883eb30ce6a033538e08",
+   "writing_check_pass": true,
+   "writing_check_tail": [
+    "引号对数: 0",
+    "破折号: 0 (要求 0)",
+    "分号: 0 (要求 0)",
+    "省略号: 0 (上限 5)",
+    "AI腔词: 无",
+    "结论: 通过"
+   ],
+   "gate_text_pass": true,
+   "gate_text_fail": 0,
+   "gate_text_warn": 0,
+   "gate_text_tail": [
+    "",
+    "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+   ],
+   "writing_gate_verdict": "PASS",
+   "writing_gate_ai_rate": 38.1,
+   "writing_gate_pass": true
+  },
+  "分析计划.md": {
+   "bytes": 9718,
+   "sha256": "2eea173f0627a9897fec97dbf54b6289305e347e36f94a1d4bb37d8572c37958",
+   "writing_check_pass": true,
+   "writing_check_tail": [
+    "引号对数: 0",
+    "破折号: 0 (要求 0)",
+    "分号: 0 (要求 0)",
+    "省略号: 0 (上限 5)",
+    "AI腔词: 无",
+    "结论: 通过"
+   ],
+   "gate_text_pass": true,
+   "gate_text_fail": 0,
+   "gate_text_warn": 0,
+   "gate_text_tail": [
+    "",
+    "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+   ],
+   "writing_gate_verdict": "PASS",
+   "writing_gate_ai_rate": 45.4,
+   "writing_gate_pass": true
+  }
+ },
+ "all_pass": true
+}

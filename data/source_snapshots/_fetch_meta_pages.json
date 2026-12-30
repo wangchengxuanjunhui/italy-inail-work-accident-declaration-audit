@@ -1,0 +1,23 @@
+{
+ "it_storici_infortuni.html": {
+  "url": "https://dati.inail.it/portale/it/gli-open-data-inail/dati-storici/infortuni-sul-lavoro.html",
+  "status": 200,
+  "bytes": 55029,
+  "sha256": "f6bd081e99bb37225b599e295717f37ebe8fa5fb2705a51b34ea78bccf199231",
+  "sec": 5.12
+ },
+ "it_tabelle_semestrali.html": {
+  "url": "https://dati.inail.it/portale/it/tabelle/tabelle-infortuni-sul-lavoro-con-cadenza-semestrale.html",
+  "status": 200,
+  "bytes": 89916,
+  "sha256": "5d2639d9c3965b013b1edb611bf8adcc0327d48593c8645c8fb75e2bb1c12353",
+  "sec": 2.43
+ },
+ "it_tabelle_mensili.html": {
+  "url": "https://dati.inail.it/portale/it/tabelle/tabelle-infortuni-sul-lavoro-con-cadenza-mensile.html",
+  "status": 200,
+  "bytes": 71145,
+  "sha256": "902997b7a3fa9bea9e28e25e9fe89aff1d6db0a2be09537cb0bdf32d55ec7724",
+  "sec": 2.46
+ }
+}

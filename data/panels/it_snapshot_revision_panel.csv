@@ -1,0 +1,11 @@
+year,metric,value,zip_estimate,zip_minus_snapshot,note
+2025,sep_snapshot_ytd,435883,,,
+2025,oct_snapshot_ytd,497341,,,
+2025,ytd_increment,61458,,,
+2025,oct_single_month,56161,,,
+2025,backfill_to_prior_months,5297,5464,167,"zip backfill = accident Jan-Sep, protocol in October"
+2026,sep_snapshot_ytd,457879,,,
+2026,oct_snapshot_ytd,518886,,,
+2026,ytd_increment,61007,,,
+2026,oct_single_month,55130,,,
+2026,backfill_to_prior_months,5877,6064,187,"zip backfill = accident Jan-Sep, protocol in October"

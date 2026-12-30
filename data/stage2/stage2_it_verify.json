@@ -1,0 +1,309 @@
+{
+ "generated_at": "2026-12-30T13:59:26",
+ "total_checks": 60,
+ "passed": 60,
+ "failed": 0,
+ "cells_compared": 1934,
+ "checks": [
+  {
+   "id": "V_manifest_36_hashes",
+   "pass": true,
+   "detail": "(36, 36)"
+  },
+  {
+   "id": "V_zip_rows_recomputed",
+   "pass": true,
+   "detail": "{'2025': 497341, '2026': 518886}"
+  },
+  {
+   "id": "V_monthly_rows_20",
+   "pass": true,
+   "detail": "20"
+  },
+  {
+   "id": "V_monthly_all_cells",
+   "pass": true,
+   "detail": "compared 400 cells"
+  },
+  {
+   "id": "V_region_rows_40",
+   "pass": true,
+   "detail": "40"
+  },
+  {
+   "id": "V_region_all_cells",
+   "pass": true,
+   "detail": "compared 840 cells"
+  },
+  {
+   "id": "V_B12_Lombardia",
+   "pass": true,
+   "detail": "[10982, 10663, 91719, 96802]"
+  },
+  {
+   "id": "V_B12_Trentino_sum",
+   "pass": true,
+   "detail": "([1496, 1373, 13192, 13063], [758, 795, 7491, 7350])"
+  },
+  {
+   "id": "V_B1_tot_text",
+   "pass": true,
+   "detail": "[56161, 55130, 497341, 518886]"
+  },
+  {
+   "id": "V_B2_tot_text",
+   "pass": true,
+   "detail": "[70, 82, 896, 951]"
+  },
+  {
+   "id": "V_B111_ND_totale",
+   "pass": true,
+   "detail": "[('16.655', '18.108', '79.519', '87.465')]"
+  },
+  {
+   "id": "V_S_B1_tot",
+   "pass": true,
+   "detail": "[47332, 48874, 435883, 457879]"
+  },
+  {
+   "id": "V_snapshot_rows_10",
+   "pass": true,
+   "detail": "10"
+  },
+  {
+   "id": "V_snapshot_identity_2026",
+   "pass": true,
+   "detail": "{'sep_snapshot_ytd': 457879, 'oct_snapshot_ytd': 518886, 'ytd_increment': 61007, 'oct_single_month': 55130, 'backfill_to_prior_months': 5877, 'backfill_share_of_increment_pct': 9.63, 'zip_backfill_jan_sep_protocol_oct': 6064, 'zip_minus_snapshot': 187, 'sep_single_snapshot': 48874, 'sep_single_zip_i"
+  },
+  {
+   "id": "V_snapshot_identity_2025",
+   "pass": true,
+   "detail": "{'sep_snapshot_ytd': 435883, 'oct_snapshot_ytd': 497341, 'ytd_increment': 61458, 'oct_single_month': 56161, 'backfill_to_prior_months': 5297, 'backfill_share_of_increment_pct': 8.62, 'zip_backfill_jan_sep_protocol_oct': 5464, 'zip_minus_snapshot': 167, 'sep_single_snapshot': 47332, 'sep_single_zip_i"
+  },
+  {
+   "id": "V_snapshot_month_rows_20",
+   "pass": true,
+   "detail": "20"
+  },
+  {
+   "id": "V_nd_rows",
+   "pass": true,
+   "detail": "92"
+  },
+  {
+   "id": "V_nd_all_cells",
+   "pass": true,
+   "detail": "compared 496 cells"
+  },
+  {
+   "id": "V_nd_tariff_I_eq_table",
+   "pass": true,
+   "detail": "{'2025': {'rows': 497341, 'rows_gestione_I': 392395, 'sector_nd': 184460, 'tariff_nd': 184465, 'group_nd': 205480, 'sector_nd_I': 79514, 'tariff_nd_I': 79519, 'group_nd_I': 100534, 'sector_nd_pct': 37.09, 'tariff_nd_pct': 37.09, 'group_nd_pct': 41.32, 'sector_nd_I_pct': 20.26, 'tariff_nd_I_pct': 20."
+  },
+  {
+   "id": "V_nd_ind_sum_2025",
+   "pass": true,
+   "detail": "(497341, 497341)"
+  },
+  {
+   "id": "V_nd_ind_sum_2026",
+   "pass": true,
+   "detail": "(518886, 518886)"
+  },
+  {
+   "id": "V_gest_2026_sum",
+   "pass": true,
+   "detail": "{'S': 87569, 'I': 409937, 'A': 21380}"
+  },
+  {
+   "id": "V_gest_2025_sum",
+   "pass": true,
+   "detail": "{'I': 392395, 'S': 83310, 'A': 21636}"
+  },
+  {
+   "id": "V_q_rows_ge_40",
+   "pass": true,
+   "detail": "65"
+  },
+  {
+   "id": "V_q_B1_2025_600840",
+   "pass": true,
+   "detail": "B1 2025"
+  },
+  {
+   "id": "V_q_B1_2021_564341",
+   "pass": true,
+   "detail": "B1 2021"
+  },
+  {
+   "id": "V_q_B2_2025_1226",
+   "pass": true,
+   "detail": "B2 2025"
+  },
+  {
+   "id": "V_q_B3_2025_positive_396329",
+   "pass": true,
+   "detail": "B3"
+  },
+  {
+   "id": "V_q_B3_2025_total_600840",
+   "pass": true,
+   "detail": "B3 total"
+  },
+  {
+   "id": "V_q_B4_2025_623",
+   "pass": true,
+   "detail": "B4"
+  },
+  {
+   "id": "V_q_B5_2025",
+   "pass": true,
+   "detail": "B5"
+  },
+  {
+   "id": "V_q_B6_2025_623",
+   "pass": true,
+   "detail": "B6"
+  },
+  {
+   "id": "V_q_B7_2025",
+   "pass": true,
+   "detail": "B7"
+  },
+  {
+   "id": "V_q_B711_2025_35_17",
+   "pass": true,
+   "detail": "B7.1.1"
+  },
+  {
+   "id": "V_q_B3_vals",
+   "pass": true,
+   "detail": "{'comunicazione_e_franchigia': 101915, 'positivo': 396329, 'negativo': 85904, 'in_istruttoria': 16692, 'totale': 600840}"
+  },
+  {
+   "id": "V_q_B4_vals",
+   "pass": true,
+   "detail": "{'positivo': 623, 'negativo': 580, 'in_istruttoria': 23, 'totale': 1226}"
+  },
+  {
+   "id": "V_q_B5_vals",
+   "pass": true,
+   "detail": "[326963, 37624, 25099, 4387, 1408, 171, 54, 68743, 623, 396329]"
+  },
+  {
+   "id": "V_q_B7_vals",
+   "pass": true,
+   "detail": "[285179, 25099, 6021, 487, 316786]"
+  },
+  {
+   "id": "V_q_B711_total",
+   "pass": true,
+   "detail": "35.17"
+  },
+  {
+   "id": "V_q_gap_total",
+   "pass": true,
+   "detail": "{'monthly_jan_oct_2025': 497341, 'semestral_year_2025': 600840, 'total_gap': 103499, 'total_gap_pct_of_year': 17.23, 'expected_two_months_share_100140': 100140, 'monthly_fatal_jan_oct_2025': 896, 'semestral_fatal_2025': 1226, 'fatal_gap': 330, 'fatal_gap_pct_of_year': 26.92, 'monthly_2025_share_of_y"
+  },
+  {
+   "id": "V_q_gap_fatal",
+   "pass": true,
+   "detail": "{'monthly_jan_oct_2025': 497341, 'semestral_year_2025': 600840, 'total_gap': 103499, 'total_gap_pct_of_year': 17.23, 'expected_two_months_share_100140': 100140, 'monthly_fatal_jan_oct_2025': 896, 'semestral_fatal_2025': 1226, 'fatal_gap': 330, 'fatal_gap_pct_of_year': 26.92, 'monthly_2025_share_of_y"
+  },
+  {
+   "id": "V_esaw_rows_17",
+   "pass": true,
+   "detail": "(17, '2008', '2024')"
+  },
+  {
+   "id": "V_esaw_2024_nf",
+   "pass": true,
+   "detail": "{'year': '2024', 'non_fatal_total': '262818', 'non_fatal_male': '190048', 'non_fatal_female': '72770', 'female_share_pct': '27.69', 'fatal_total': '482', 'serious_dge4_total': '217466', 'serious_dge4_female': '43421', 'serious_dge4_female_share_pct': '19.97', 'serious_fat_mi01_total': '453', 'non_fa"
+  },
+  {
+   "id": "V_esaw_2008_nf",
+   "pass": true,
+   "detail": "{'year': '2008', 'non_fatal_total': '503431', 'non_fatal_male': '389947', 'non_fatal_female': '113484', 'female_share_pct': '22.54', 'fatal_total': '780', 'serious_dge4_total': '399689', 'serious_dge4_female': '69217', 'serious_dge4_female_share_pct': '17.32', 'serious_fat_mi01_total': '740', 'non_f"
+  },
+  {
+   "id": "V_esaw_ratio_2024",
+   "pass": true,
+   "detail": "{'year': '2024', 'non_fatal_total': '262818', 'non_fatal_male': '190048', 'non_fatal_female': '72770', 'female_share_pct': '27.69', 'fatal_total': '482', 'serious_dge4_total': '217466', 'serious_dge4_female': '43421', 'serious_dge4_female_share_pct': '19.97', 'serious_fat_mi01_total': '453', 'non_fa"
+  },
+  {
+   "id": "V_esaw_female_2024",
+   "pass": true,
+   "detail": "('22.54', '27.69')"
+  },
+  {
+   "id": "V_esaw_dge4_2024",
+   "pass": true,
+   "detail": "('399689', '217466')"
+  },
+  {
+   "id": "V_esaw_fm_sums",
+   "pass": true,
+   "detail": "compared 51 cells"
+  },
+  {
+   "id": "V_lag_2026",
+   "pass": true,
+   "detail": "{'n': 518886, 'min': -364, 'median': 2, 'p90': 6, 'p99': 22, 'max': 296, 'neg': 7, 'zero': 33522, 'same_day_share_pct': 6.46, 'gt365': 0, 'inmonth': 470398, 'late': 48486, 'inmonth_share_pct': 90.66, 'late_share_pct': 9.34}"
+  },
+  {
+   "id": "V_lag_2025",
+   "pass": true,
+   "detail": "{'n': 497341, 'min': -1389, 'median': 2, 'p90': 6, 'p99': 22, 'max': 293, 'neg': 6, 'zero': 33008, 'same_day_share_pct': 6.64, 'gt365': 0, 'inmonth': 451662, 'late': 45675, 'inmonth_share_pct': 90.82, 'late_share_pct': 9.18}"
+  },
+  {
+   "id": "V_lag_clean",
+   "pass": true,
+   "detail": "{'2025': {'n': 497335, 'min': 0, 'median': 2, 'p90': 6, 'p99': 22, 'max': 293, 'neg': 0, 'zero': 33008, 'same_day_share_pct': 6.64, 'gt365': 0, 'late_share_pct': 9.18}, '2026': {'n': 518879, 'min': 0, 'median': 2, 'p90': 6, 'p99': 22, 'max': 296, 'neg': 0, 'zero': 33522, 'same_day_share_pct': 6.46, "
+  },
+  {
+   "id": "V_robust_R1",
+   "pass": true,
+   "detail": "{'2025': {'snapshot_backfill': 5297, 'zip_backfill': 5464, 'diff': 167, 'sep_diff': 91, 'jan_aug_diff': 76}, '2026': {'snapshot_backfill': 5877, 'zip_backfill': 6064, 'diff': 187, 'sep_diff': 97, 'jan_aug_diff': 90}}"
+  },
+  {
+   "id": "V_robust_R2",
+   "pass": true,
+   "detail": "{'all_20_sector_nd_pct': {'num': 196328, 'den': 518886, 'pct': 37.84}, 'excl_lombardia_sector_nd_pct': {'num': 160891, 'den': 422084, 'pct': 38.12}, 'excl_top3_sector_nd_pct': {'num': 112852, 'den': 293029, 'pct': 38.51}, 'all_20_tariff_nd_pct': {'num': 196414, 'den': 518886, 'pct': 37.85}, 'excl_lo"
+  },
+  {
+   "id": "V_robust_R6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "V_robust_R7",
+   "pass": true,
+   "detail": "{'2025': {'sep_single_snapshot': 47332, 'sep_zip_inmonth': 47241, 'sep_diff': 91, 'oct_snapshot': 56161, 'oct_zip': 56161}, '2026': {'sep_single_snapshot': 48874, 'sep_zip_inmonth': 48777, 'sep_diff': 97, 'oct_snapshot': 55130, 'oct_zip': 55130}}"
+  },
+  {
+   "id": "V_robust_R8",
+   "pass": true,
+   "detail": "{'deaths_2026_ytd': 951, 'deaths_2025_ytd': 896, 'semestral_2025_fatal': 1226, 'gap_2025': 330}"
+  },
+  {
+   "id": "V_api_count_6",
+   "pass": true,
+   "detail": "6"
+  },
+  {
+   "id": "V_build_checks_all_pass",
+   "pass": true,
+   "detail": "(841, 841, 0)"
+  },
+  {
+   "id": "V_build_checks_841",
+   "pass": true,
+   "detail": "841"
+  },
+  {
+   "id": "V_results_checks",
+   "pass": true,
+   "detail": "{'total': 841, 'passed': 841, 'failed': 0}"
+  }
+ ]
+}

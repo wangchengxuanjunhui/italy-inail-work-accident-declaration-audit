@@ -1,0 +1,353 @@
+{
+ "generated_at": "2026-12-30T14:00:52",
+ "total": 69,
+ "passed": 69,
+ "failed": 0,
+ "checks": [
+  {
+   "id": "REC_B11_sum_2025",
+   "pass": true,
+   "detail": "({'Industria e Servizi': [41537, 40893, 392395, 409937], 'Agricoltura': [2217, 1973, 21636, 21380], 'Per conto dello Stato': [12407, 12264, 83310, 87569]}, 497341)"
+  },
+  {
+   "id": "REC_B111_sum_2025",
+   "pass": true,
+   "detail": "({'Industria': [9640, 8757, 114181, 118760], 'Artigianato': [2502, 2212, 34573, 33870], 'Terziario': [9700, 9163, 125355, 130476], 'Altre Attivita': [3040, 2653, 38767, 39366], 'Non determinata': [16655, 18108, 79519, 87465]}, 392395)"
+  },
+  {
+   "id": "REC_B14_sum_2025",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_B1_mode_2025",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_B11_sum_2026",
+   "pass": true,
+   "detail": "({'Industria e Servizi': [41537, 40893, 392395, 409937], 'Agricoltura': [2217, 1973, 21636, 21380], 'Per conto dello Stato': [12407, 12264, 83310, 87569]}, 518886)"
+  },
+  {
+   "id": "REC_B111_sum_2026",
+   "pass": true,
+   "detail": "({'Industria': [9640, 8757, 114181, 118760], 'Artigianato': [2502, 2212, 34573, 33870], 'Terziario': [9700, 9163, 125355, 130476], 'Altre Attivita': [3040, 2653, 38767, 39366], 'Non determinata': [16655, 18108, 79519, 87465]}, 409937)"
+  },
+  {
+   "id": "REC_B14_sum_2026",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_B1_mode_2026",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_B2_occ_iti_2026",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_B2_occ_iti_2025",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_oct_change",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_ytd_change",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_fatal_change",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_snap_increment_2025",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_snap_backfill_2025",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_snap_zip_diff_2025",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_snap_split_2025",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_snap_sep_2025",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_snap_jan_aug_2025",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_snap_increment_2026",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_snap_backfill_2026",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_snap_zip_diff_2026",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_snap_split_2026",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_snap_sep_2026",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_snap_jan_aug_2026",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_snap_2026_values",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_snap_2025_values",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_backfill_month_sum_2026",
+   "pass": true,
+   "detail": "6064"
+  },
+  {
+   "id": "REC_backfill_month_sum_2025",
+   "pass": true,
+   "detail": "5464"
+  },
+  {
+   "id": "REC_backfill_jan_aug_2026",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_backfill_jan_aug_2025",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_panel_monthly_2025",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_panel_deaths_2025",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_panel_monthly_2026",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_panel_deaths_2026",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_panel_oct_2026",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_nd_tariff_2025",
+   "pass": true,
+   "detail": "(184465, 79519, 104946)"
+  },
+  {
+   "id": "REC_nd_sector_2025",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_nd_group_2025",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_nd_table_eq_I_2025",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_nd_I_rows_2025",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_nd_SA_all100_2025",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_nd_tariff_2026",
+   "pass": true,
+   "detail": "(196414, 87465, 108949)"
+  },
+  {
+   "id": "REC_nd_sector_2026",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_nd_group_2026",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_nd_table_eq_I_2026",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_nd_I_rows_2026",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_nd_SA_all100_2026",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_B3_sum",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_B4_sum",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_B5_sum",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_B7_sum",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_B7_share",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_B711_total",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_gap_total",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_gap_fatal",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_B6_change",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_B3_shares",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_esaw_ratio_nf",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_esaw_ratio_f",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_esaw_nf_change",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_esaw_f_change",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_esaw_sex_2024",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_esaw_sex_2008",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_esaw_dge4_change",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "REC_check_json",
+   "pass": true,
+   "detail": "841"
+  },
+  {
+   "id": "REC_verify_json",
+   "pass": true,
+   "detail": "(60, 60, 0, 1934)"
+  },
+  {
+   "id": "REC_doc_tokens_all_present",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "id": "REC_doc_no_stale_errors",
+   "pass": true,
+   "detail": "[]"
+  }
+ ]
+}

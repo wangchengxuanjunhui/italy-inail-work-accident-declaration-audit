@@ -1,0 +1,826 @@
+{
+ "generated": "2026-12-30T13:35:20",
+ "script": "stage1_it_check.py",
+ "total": 145,
+ "passed": 145,
+ "failed": 0,
+ "checks": [
+  {
+   "id": "IT_M_pages_20",
+   "pass": true,
+   "detail": "20"
+  },
+  {
+   "id": "IT_M_title_ott_2026",
+   "pass": true,
+   "detail": "Tabelle nazionali   con cadenza mensile  Analisi della numerosità degli infortuni  Dati rilevati al 31 ottobre 2026  "
+  },
+  {
+   "id": "IT_M_B1_occ",
+   "pass": true,
+   "detail": "[48240, 47670, 413540, 430447]"
+  },
+  {
+   "id": "IT_M_B1_itinere",
+   "pass": true,
+   "detail": "[7921, 7460, 83801, 88439]"
+  },
+  {
+   "id": "IT_M_B1_tot",
+   "pass": true,
+   "detail": "[56161, 55130, 497341, 518886]"
+  },
+  {
+   "id": "IT_M_B1_oct_sum",
+   "pass": true,
+   "detail": "55130"
+  },
+  {
+   "id": "IT_M_B1_ytd_sum",
+   "pass": true,
+   "detail": "518886"
+  },
+  {
+   "id": "IT_M_B1_ytd_change",
+   "pass": true,
+   "detail": "4.33"
+  },
+  {
+   "id": "IT_M_B1_oct_change",
+   "pass": true,
+   "detail": "-1.84"
+  },
+  {
+   "id": "IT_M_B11_totale_rows_4",
+   "pass": true,
+   "detail": "[[41537, 40893, 392395, 409937], [2217, 1973, 21636, 21380], [12407, 12264, 83310, 87569], [56161, 55130, 497341, 518886]]"
+  },
+  {
+   "id": "IT_M_B11_IS",
+   "pass": true,
+   "detail": "[41537, 40893, 392395, 409937]"
+  },
+  {
+   "id": "IT_M_B11_AGR",
+   "pass": true,
+   "detail": "[2217, 1973, 21636, 21380]"
+  },
+  {
+   "id": "IT_M_B11_STATO",
+   "pass": true,
+   "detail": "[12407, 12264, 83310, 87569]"
+  },
+  {
+   "id": "IT_M_B11_TOT",
+   "pass": true,
+   "detail": "[56161, 55130, 497341, 518886]"
+  },
+  {
+   "id": "IT_M_B11_ytd_sum",
+   "pass": true,
+   "detail": "(497341, 518886)"
+  },
+  {
+   "id": "IT_M_B111_totale_rows_6",
+   "pass": true,
+   "detail": "[[9640, 8757, 114181, 118760], [2502, 2212, 34573, 33870], [9700, 9163, 125355, 130476], [3040, 2653, 38767, 39366], [16655, 18108, 79519, 87465], [41537, 40893, 392395, 409937]]"
+  },
+  {
+   "id": "IT_M_B111_IND",
+   "pass": true,
+   "detail": "[9640, 8757, 114181, 118760]"
+  },
+  {
+   "id": "IT_M_B111_ART",
+   "pass": true,
+   "detail": "[2502, 2212, 34573, 33870]"
+  },
+  {
+   "id": "IT_M_B111_TER",
+   "pass": true,
+   "detail": "[9700, 9163, 125355, 130476]"
+  },
+  {
+   "id": "IT_M_B111_ALT",
+   "pass": true,
+   "detail": "[3040, 2653, 38767, 39366]"
+  },
+  {
+   "id": "IT_M_B111_ND",
+   "pass": true,
+   "detail": "[16655, 18108, 79519, 87465]"
+  },
+  {
+   "id": "IT_M_B111_TOT",
+   "pass": true,
+   "detail": "[41537, 40893, 392395, 409937]"
+  },
+  {
+   "id": "IT_M_B111_ytd_sum",
+   "pass": true,
+   "detail": "409937"
+  },
+  {
+   "id": "IT_M_B111_ND_share_2026",
+   "pass": true,
+   "detail": "21.34"
+  },
+  {
+   "id": "IT_M_B111_ND_share_2025",
+   "pass": true,
+   "detail": "20.27"
+  },
+  {
+   "id": "IT_M_B12_tot",
+   "pass": true,
+   "detail": "[56161, 55130, 497341, 518886]"
+  },
+  {
+   "id": "IT_M_B12_Lombardia",
+   "pass": true,
+   "detail": "[10982, 10663, 91719, 96802]"
+  },
+  {
+   "id": "IT_M_B12_macro_ytd",
+   "pass": true,
+   "detail": "518886"
+  },
+  {
+   "id": "IT_M_B12_NO_sub",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "IT_M_B12_NE_sub",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "IT_M_B12_C_sub",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "IT_M_B12_S_sub",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "IT_M_B12_I_sub",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "IT_M_B12_ND_zero",
+   "pass": true,
+   "detail": "[0, 0, 0, 0]"
+  },
+  {
+   "id": "IT_M_B14_rows_3",
+   "pass": true,
+   "detail": "[[20965, 20975, 178755, 187981], [35196, 34155, 318586, 330905], [56161, 55130, 497341, 518886]]"
+  },
+  {
+   "id": "IT_M_B14_F",
+   "pass": true,
+   "detail": "[20965, 20975, 178755, 187981]"
+  },
+  {
+   "id": "IT_M_B14_M",
+   "pass": true,
+   "detail": "[35196, 34155, 318586, 330905]"
+  },
+  {
+   "id": "IT_M_B14_TOT",
+   "pass": true,
+   "detail": "[56161, 55130, 497341, 518886]"
+  },
+  {
+   "id": "IT_M_B14_sum",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "IT_M_B15_total",
+   "pass": true,
+   "detail": "[56161, 55130, 497341, 518886]"
+  },
+  {
+   "id": "IT_M_B15_age_rows_15",
+   "pass": true,
+   "detail": "['Fino a 14', '15 - 19', '20 - 24', '25 - 29', '30 - 34', '35 - 39', '40 - 44', '45 - 49', '50 - 54', '55 - 59', '60 - 64', '65 - 69', '70 - 74', '75 e oltre', 'Non disponibile']"
+  },
+  {
+   "id": "IT_M_B15_sum",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "IT_M_B15_50_54",
+   "pass": true,
+   "detail": "[6066, 5936, 57882, 59197]"
+  },
+  {
+   "id": "IT_M_B2_tot",
+   "pass": true,
+   "detail": "[70, 82, 896, 951]"
+  },
+  {
+   "id": "IT_M_B2_ytd_sum",
+   "pass": true,
+   "detail": "(679, 272)"
+  },
+  {
+   "id": "IT_M_B2_oct_sum",
+   "pass": true,
+   "detail": "(57, 25)"
+  },
+  {
+   "id": "IT_M_B2_share_2026",
+   "pass": true,
+   "detail": "0.183"
+  },
+  {
+   "id": "IT_M_B2_share_2025",
+   "pass": true,
+   "detail": "0.18"
+  },
+  {
+   "id": "IT_M_B2_change",
+   "pass": true,
+   "detail": "6.14"
+  },
+  {
+   "id": "IT_M_B24_rows",
+   "pass": true,
+   "detail": "[[6, 7, 74, 86], [64, 75, 822, 865], [70, 82, 896, 951]]"
+  },
+  {
+   "id": "IT_M_B24_sum",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "IT_M_B25_total",
+   "pass": true,
+   "detail": "[70, 82, 896, 951]"
+  },
+  {
+   "id": "IT_M_B25_age_rows_15",
+   "pass": true,
+   "detail": "['Fino a 14', '15 - 19', '20 - 24', '25 - 29', '30 - 34', '35 - 39', '40 - 44', '45 - 49', '50 - 54', '55 - 59', '60 - 64', '65 - 69', '70 - 74', '75 e oltre', 'Non disponibile']"
+  },
+  {
+   "id": "IT_M_B25_sum",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "IT_LOMB_pages_20",
+   "pass": true,
+   "detail": "20"
+  },
+  {
+   "id": "IT_LOMB_B1_occ",
+   "pass": true,
+   "detail": "[9266, 9148, 75153, 79609]"
+  },
+  {
+   "id": "IT_LOMB_B1_iti",
+   "pass": true,
+   "detail": "[1716, 1515, 16566, 17193]"
+  },
+  {
+   "id": "IT_LOMB_B1_tot",
+   "pass": true,
+   "detail": "[10982, 10663, 91719, 96802]"
+  },
+  {
+   "id": "IT_LOMB_B1_sum",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "IT_LOMB_matches_national",
+   "pass": true,
+   "detail": "([10982, 10663, 91719, 96802], [10982, 10663, 91719, 96802])"
+  },
+  {
+   "id": "IT_S_pages_20",
+   "pass": true,
+   "detail": "20"
+  },
+  {
+   "id": "IT_S_title_sett_2026",
+   "pass": true,
+   "detail": "Tabelle nazionali   con cadenza mensile  Analisi della numerosità degli infortuni  Dati rilevati al 30 settembre 2026  "
+  },
+  {
+   "id": "IT_S_B1_tot",
+   "pass": true,
+   "detail": "[47332, 48874, 435883, 457879]"
+  },
+  {
+   "id": "IT_S_B1_occ",
+   "pass": true,
+   "detail": "[40058, 41606, 362978, 380337]"
+  },
+  {
+   "id": "IT_S_B1_iti",
+   "pass": true,
+   "detail": "[7274, 7268, 72905, 77542]"
+  },
+  {
+   "id": "IT_S_B1_sum",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "IT_S_increment_2026",
+   "pass": true,
+   "detail": "61007"
+  },
+  {
+   "id": "IT_S_increment_2025",
+   "pass": true,
+   "detail": "61458"
+  },
+  {
+   "id": "IT_S_late_2026_5877",
+   "pass": true,
+   "detail": "5877"
+  },
+  {
+   "id": "IT_S_late_2025_5297",
+   "pass": true,
+   "detail": "5297"
+  },
+  {
+   "id": "IT_Q_pages_63",
+   "pass": true,
+   "detail": "63"
+  },
+  {
+   "id": "IT_Q_B1_occ",
+   "pass": true,
+   "detail": "[479447, 607908, 490084, 489473, 493780]"
+  },
+  {
+   "id": "IT_Q_B1_iti",
+   "pass": true,
+   "detail": "[84894, 95478, 100258, 104179, 107060]"
+  },
+  {
+   "id": "IT_Q_B1_tot",
+   "pass": true,
+   "detail": "[564341, 703386, 590342, 593652, 600840]"
+  },
+  {
+   "id": "IT_Q_B1_2025_sum",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "IT_Q_B1_2025_change",
+   "pass": true,
+   "detail": "1.21"
+  },
+  {
+   "id": "IT_Q_B1_2024_change",
+   "pass": true,
+   "detail": "0.56"
+  },
+  {
+   "id": "IT_Q_B2_occ",
+   "pass": true,
+   "detail": "[1194, 963, 940, 946, 921]"
+  },
+  {
+   "id": "IT_Q_B2_iti",
+   "pass": true,
+   "detail": "[283, 345, 280, 303, 305]"
+  },
+  {
+   "id": "IT_Q_B2_tot",
+   "pass": true,
+   "detail": "[1477, 1308, 1220, 1249, 1226]"
+  },
+  {
+   "id": "IT_Q_B2_2025_sum",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "IT_Q_B2_2025_change",
+   "pass": true,
+   "detail": "-1.84"
+  },
+  {
+   "id": "IT_Q_B3_2025_tot",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "IT_Q_B3_2025_sum",
+   "pass": true,
+   "detail": "600840"
+  },
+  {
+   "id": "IT_Q_B3_2025_pos_share",
+   "pass": true,
+   "detail": "65.96"
+  },
+  {
+   "id": "IT_Q_B3_2025_comm_share",
+   "pass": true,
+   "detail": "16.96"
+  },
+  {
+   "id": "IT_Q_B4_2025_tot",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "IT_Q_B4_2025_sum",
+   "pass": true,
+   "detail": "1226"
+  },
+  {
+   "id": "IT_Q_B5_2025_row",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "IT_Q_B5_2025_sum",
+   "pass": true,
+   "detail": "396329"
+  },
+  {
+   "id": "IT_Q_B5_2025_grade_sum",
+   "pass": true,
+   "detail": "68743"
+  },
+  {
+   "id": "IT_Q_B6_tot",
+   "pass": true,
+   "detail": "[842, 740, 672, 665, 623]"
+  },
+  {
+   "id": "IT_Q_B7_2025_tot",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "IT_Q_B7_2025_sum",
+   "pass": true,
+   "detail": "316786"
+  },
+  {
+   "id": "IT_Q_B711_2025_tot",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "IT_API_rows_10663",
+   "pass": true,
+   "detail": "10663"
+  },
+  {
+   "id": "IT_API_unique_cases",
+   "pass": true,
+   "detail": "10663"
+  },
+  {
+   "id": "IT_API_rilevazione",
+   "pass": true,
+   "detail": "31/10/2026"
+  },
+  {
+   "id": "IT_API_regione_3",
+   "pass": true,
+   "detail": "3"
+  },
+  {
+   "id": "IT_API_accadimento_10_2026",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "IT_API_protocollo_10_2026",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "IT_API_mode_N_9148_S_1515",
+   "pass": true,
+   "detail": "[('N', 9148), ('S', 1515)]"
+  },
+  {
+   "id": "IT_API_mezzo_S_376",
+   "pass": true,
+   "detail": "[('N', 10287), ('S', 376)]"
+  },
+  {
+   "id": "IT_API_genere_M_6630_F_4033",
+   "pass": true,
+   "detail": "[('M', 6630), ('F', 4033)]"
+  },
+  {
+   "id": "IT_API_deaths_9",
+   "pass": true,
+   "detail": "9"
+  },
+  {
+   "id": "IT_API_ND_sector_6116",
+   "pass": true,
+   "detail": "6116"
+  },
+  {
+   "id": "IT_API_ND_tariff_6280",
+   "pass": true,
+   "detail": "6280"
+  },
+  {
+   "id": "IT_API_ND_group_7299",
+   "pass": true,
+   "detail": "7299"
+  },
+  {
+   "id": "IT_API_ND_share_sector",
+   "pass": true,
+   "detail": "57.36"
+  },
+  {
+   "id": "IT_API_ND_share_tariff",
+   "pass": true,
+   "detail": "58.9"
+  },
+  {
+   "id": "IT_API_ND_share_group",
+   "pass": true,
+   "detail": "68.45"
+  },
+  {
+   "id": "IT_API_lag_nonneg",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "id": "IT_API_lag_median_2",
+   "pass": true,
+   "detail": "2"
+  },
+  {
+   "id": "IT_API_lag_p90_5",
+   "pass": true,
+   "detail": "5"
+  },
+  {
+   "id": "IT_API_lag_max_28",
+   "pass": true,
+   "detail": "28"
+  },
+  {
+   "id": "IT_API_lag_same_day_920",
+   "pass": true,
+   "detail": "920"
+  },
+  {
+   "id": "IT_API_prot_le_rilev",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "IT_API_acc_le_rilev",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "IT_API_L25_rows_10982",
+   "pass": true,
+   "detail": "10982"
+  },
+  {
+   "id": "IT_API_L25_rilev",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "IT_API_L25_mode_9266_1716",
+   "pass": true,
+   "detail": "[('N', 9266), ('S', 1716)]"
+  },
+  {
+   "id": "IT_API_L25_matches_pdf",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "IT_API_L25_matches_national",
+   "pass": true,
+   "detail": "10982"
+  },
+  {
+   "id": "IT_API_L25_deaths_12",
+   "pass": true,
+   "detail": "12"
+  },
+  {
+   "id": "IT_API_Veneto_rows_6534",
+   "pass": true,
+   "detail": "6534"
+  },
+  {
+   "id": "IT_API_Veneto_matches_table",
+   "pass": true,
+   "detail": "(6534, 6534)"
+  },
+  {
+   "id": "IT_API_Veneto_acc_prot",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "IT_API_Campania_rows_1862",
+   "pass": true,
+   "detail": "1862"
+  },
+  {
+   "id": "IT_API_Campania_matches_table",
+   "pass": true,
+   "detail": "(1862, 1862)"
+  },
+  {
+   "id": "IT_API_Campania_acc_prot",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "IT_API_Piemonte_rows_4251",
+   "pass": true,
+   "detail": "4251"
+  },
+  {
+   "id": "IT_API_Piemonte_matches_table",
+   "pass": true,
+   "detail": "(4251, 4251)"
+  },
+  {
+   "id": "IT_API_Piemonte_acc_prot",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "IT_API_Lazio_rows_4223",
+   "pass": true,
+   "detail": "4223"
+  },
+  {
+   "id": "IT_API_Lazio_matches_table",
+   "pass": true,
+   "detail": "(4223, 4223)"
+  },
+  {
+   "id": "IT_API_Lazio_acc_prot",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "IT_ESAW_nf_2024_262818",
+   "pass": true,
+   "detail": "262818"
+  },
+  {
+   "id": "IT_ESAW_nf_2023_268197",
+   "pass": true,
+   "detail": "268197"
+  },
+  {
+   "id": "IT_ESAW_nf_2008_503431",
+   "pass": true,
+   "detail": "503431"
+  },
+  {
+   "id": "IT_ESAW_f_2024_482",
+   "pass": true,
+   "detail": "482"
+  },
+  {
+   "id": "IT_ESAW_f_2023_473",
+   "pass": true,
+   "detail": "473"
+  },
+  {
+   "id": "IT_ESAW_f_2008_780",
+   "pass": true,
+   "detail": "780"
+  },
+  {
+   "id": "IT_ESAW_nf_change_2008_2024",
+   "pass": true,
+   "detail": "-47.79"
+  },
+  {
+   "id": "IT_RATIO_ina_2025_vs_esaw_2024_nf",
+   "pass": true,
+   "detail": "2.29"
+  },
+  {
+   "id": "IT_RATIO_ina_2025_vs_esaw_2024_f",
+   "pass": true,
+   "detail": "2.54"
+  }
+ ],
+ "manifest": [
+  {
+   "file": "it_inail_tab_naz_Ott2026.pdf",
+   "desc": "INAIL national monthly table, data as of 31 Oct 2026",
+   "bytes": 492775,
+   "sha256": "f2f201e610031394c1401372b894f06e41ba25f39324d0c7f3f4cdd323bc43d9"
+  },
+  {
+   "file": "it_inail_tab_reg_Lombardia_Ott2026.pdf",
+   "desc": "INAIL Lombardia regional monthly table, data as of 31 Oct 2026",
+   "bytes": 547185,
+   "sha256": "cd91d3958e27837740a3cf026ee74052457138d0805ae6445c6977c73ad69adb"
+  },
+  {
+   "file": "it_sem_nazionale.pdf",
+   "desc": "INAIL national semestral tables by year of occurrence, data as of 31 Oct 2026",
+   "bytes": 1784451,
+   "sha256": "e25943dc0188aacf05b9012a3e39075284b7a6b328a807c1f3d16c5484521794"
+  },
+  {
+   "file": "it_sem_indice.pdf",
+   "desc": "INAIL semestral table index",
+   "bytes": 1092097,
+   "sha256": "4638f69ed18a202e703878dd7692647c2db163965f501337b60a82e2174ebbb4"
+  },
+  {
+   "file": "it_sem_reg_lombardia.pdf",
+   "desc": "INAIL Lombardia semestral regional tables",
+   "bytes": 1526382,
+   "sha256": "e515a35aa0bd436b5f20de34599d0f93d8cab3f5bbbfa6e3f88fe224bdca1eec"
+  },
+  {
+   "file": "it_naz_mensile_Set_2026.pdf",
+   "desc": "INAIL national monthly table, data as of 30 Sep 2026",
+   "bytes": 493808,
+   "sha256": "0adbc0e33eaf995062b4f2a35fc0c418640cb08c3dcc21cd4a115a7a4e6ac61b"
+  },
+  {
+   "file": "inail_api_lombardia_2026_10.json",
+   "desc": "INAIL OpenData API, Regione=Lombardia, AnnoAccadimento=2026, MeseAccadimento=10",
+   "bytes": 6839521,
+   "sha256": "4f9bc9c8739959e6ee791a734ff69f71039f814a562f35e6eaa15652b6b2ef50"
+  },
+  {
+   "file": "lombardia_2025_10.json",
+   "desc": "INAIL OpenData API, Regione=Lombardia, AnnoAccadimento=2025, MeseAccadimento=10",
+   "bytes": 7046385,
+   "sha256": "be46eee97d9bbfad76e8478043fd2fe0259baf55b4ea71a3b5cbda747feb8f4d"
+  },
+  {
+   "file": "veneto_2026_10.json",
+   "desc": "INAIL OpenData API, Regione=Veneto, 2026-10",
+   "bytes": 4192724,
+   "sha256": "678219e41a2e16cc63302f2ba2b0bba2d77cb52ef2341a8c34be5fe8d97b196c"
+  },
+  {
+   "file": "campania_2026_10.json",
+   "desc": "INAIL OpenData API, Regione=Campania, 2026-10",
+   "bytes": 1199095,
+   "sha256": "805e31e2e43ec0646550342177b6926836fdc95d832ad018cb87b58e6ef69ad3"
+  },
+  {
+   "file": "piemonte_2026_10.json",
+   "desc": "INAIL OpenData API, Regione=Piemonte, 2026-10",
+   "bytes": 2726707,
+   "sha256": "3574ffeeb35a0686ea9511ec712079e222cdb9aaceb471b86c1264a316f4a423"
+  },
+  {
+   "file": "lazio_2026_10_probe.json",
+   "desc": "INAIL OpenData API, Regione=Lazio, 2026-10",
+   "bytes": 2713486,
+   "sha256": "db104957d0ea4751ab700d60551796a3d42c6c91bf7c51808058aff295f69721"
+  },
+  {
+   "file": "esaw_hsw_n2_01_it.json",
+   "desc": "Eurostat ESAW non-fatal accidents by NACE Rev.2 and sex, Italy",
+   "bytes": 188312,
+   "sha256": "cfbe047cf2eb27b7adb03cb1413e194369a44020d09a6fa1a66c0c3b0e9cf0c7"
+  },
+  {
+   "file": "esaw_hsw_n2_02_it.json",
+   "desc": "Eurostat ESAW fatal accidents by NACE Rev.2, Italy",
+   "bytes": 50220,
+   "sha256": "d2197616f9090222b536fc657bc8e660b10b4fa207b04798f312229ae0997b17"
+  },
+  {
+   "file": "esaw_hsw_mi01_it.json",
+   "desc": "Eurostat ESAW accidents by sex, age and severity, Italy",
+   "bytes": 56334,
+   "sha256": "1ba8782394683834a1ecb17004659c337deef92e122e1df193cea6575b751515"
+  }
+ ]
+}

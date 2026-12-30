@@ -1,0 +1,1063 @@
+{
+  "generated_at": "2026-12-30 14:16:39",
+  "documents": {
+    "innovation": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-意大利INAIL月度申报测量审计\\创新性评估.md",
+      "bytes": 14313,
+      "writing_check": {
+        "cmd": [
+          "C:\\Python314\\python.exe",
+          "-X",
+          "utf8",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_ops\\scripts\\writing_check.py",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-意大利INAIL月度申报测量审计\\创新性评估.md"
+        ],
+        "returncode": 0,
+        "stdout": "字数: 6762\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n",
+        "stderr": ""
+      },
+      "gate_text": {
+        "ok": true,
+        "target": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-意大利INAIL月度申报测量审计\\创新性评估.md",
+        "kind": "md",
+        "chars": 7915,
+        "fail": 0,
+        "warn": 0,
+        "findings": [],
+        "seed_claims": []
+      },
+      "gate_text_rc": 0,
+      "writing_gate": [
+        {
+          "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-意大利INAIL月度申报测量审计\\创新性评估.md",
+          "chars": 7915,
+          "level": "PASS",
+          "reason": "无阻断项、无警告项",
+          "ai": {
+            "available": true,
+            "ai_score": 45.5,
+            "risk": "low",
+            "paragraphs": [
+              {
+                "index": 0,
+                "score": 10.8,
+                "len": 41
+              },
+              {
+                "index": 1,
+                "score": 29.6,
+                "len": 484
+              },
+              {
+                "index": 2,
+                "score": 6.3,
+                "len": 19
+              },
+              {
+                "index": 3,
+                "score": 12.5,
+                "len": 505
+              },
+              {
+                "index": 4,
+                "score": 3.0,
+                "len": 9
+              },
+              {
+                "index": 5,
+                "score": 45.7,
+                "len": 322
+              },
+              {
+                "index": 6,
+                "score": 6.0,
+                "len": 367
+              },
+              {
+                "index": 7,
+                "score": 22.5,
+                "len": 154
+              },
+              {
+                "index": 8,
+                "score": 17.5,
+                "len": 97
+              },
+              {
+                "index": 9,
+                "score": 19.5,
+                "len": 151
+              },
+              {
+                "index": 10,
+                "score": 21.0,
+                "len": 212
+              },
+              {
+                "index": 11,
+                "score": 4.7,
+                "len": 14
+              },
+              {
+                "index": 12,
+                "score": 1.5,
+                "len": 329
+              },
+              {
+                "index": 13,
+                "score": 0.2,
+                "len": 309
+              },
+              {
+                "index": 14,
+                "score": 5.0,
+                "len": 281
+              },
+              {
+                "index": 15,
+                "score": 10.7,
+                "len": 524
+              },
+              {
+                "index": 16,
+                "score": 9.0,
+                "len": 223
+              },
+              {
+                "index": 17,
+                "score": 4.7,
+                "len": 14
+              },
+              {
+                "index": 18,
+                "score": 11.0,
+                "len": 149
+              },
+              {
+                "index": 19,
+                "score": 32.3,
+                "len": 180
+              },
+              {
+                "index": 20,
+                "score": 19.0,
+                "len": 138
+              },
+              {
+                "index": 21,
+                "score": 17.5,
+                "len": 205
+              },
+              {
+                "index": 22,
+                "score": 16.0,
+                "len": 112
+              },
+              {
+                "index": 23,
+                "score": 7.7,
+                "len": 23
+              },
+              {
+                "index": 24,
+                "score": 6.5,
+                "len": 241
+              },
+              {
+                "index": 25,
+                "score": 32.2,
+                "len": 196
+              },
+              {
+                "index": 26,
+                "score": 25.5,
+                "len": 127
+              },
+              {
+                "index": 27,
+                "score": 16.0,
+                "len": 155
+              },
+              {
+                "index": 28,
+                "score": 30.2,
+                "len": 346
+              },
+              {
+                "index": 29,
+                "score": 7.5,
+                "len": 219
+              },
+              {
+                "index": 30,
+                "score": 6.0,
+                "len": 18
+              },
+              {
+                "index": 31,
+                "score": 5.3,
+                "len": 16
+              },
+              {
+                "index": 32,
+                "score": 15.1,
+                "len": 164
+              },
+              {
+                "index": 33,
+                "score": 16.0,
+                "len": 121
+              },
+              {
+                "index": 34,
+                "score": 6.0,
+                "len": 120
+              },
+              {
+                "index": 35,
+                "score": 17.5,
+                "len": 85
+              },
+              {
+                "index": 36,
+                "score": 10.0,
+                "len": 33
+              },
+              {
+                "index": 37,
+                "score": 10.5,
+                "len": 234
+              },
+              {
+                "index": 38,
+                "score": 4.3,
+                "len": 13
+              },
+              {
+                "index": 39,
+                "score": 10.5,
+                "len": 141
+              },
+              {
+                "index": 40,
+                "score": 15.5,
+                "len": 176
+              },
+              {
+                "index": 41,
+                "score": 1.0,
+                "len": 77
+              },
+              {
+                "index": 42,
+                "score": 7.5,
+                "len": 154
+              },
+              {
+                "index": 43,
+                "score": 15.2,
+                "len": 38
+              },
+              {
+                "index": 44,
+                "score": 1.0,
+                "len": 303
+              }
+            ]
+          },
+          "findings": [
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "首次把意大利 INAIL 月度公开表的全国层、20 个区域 CSV 层、Lomb…",
+              "line": 7,
+              "paragraph": 4,
+              "offset": 550
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "Campo 2020 使用 Infor.Mo 监测系统 2002 至 2016 …",
+              "line": 12,
+              "paragraph": 6,
+              "offset": 1504
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "Di Blasi 2023 从 INAIL 档案提取 2014 至 2018 年…",
+              "line": 12,
+              "paragraph": 6,
+              "offset": 1606
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "该文描述意大利全国 Infor.Mo 监测系统 2002 至 2016 年 4,…",
+              "line": 20,
+              "paragraph": 8,
+              "offset": 2534
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "限定到 Gestione 为 I 后两者计数 87,465 对 87,465、份…",
+              "line": 29,
+              "paragraph": 10,
+              "offset": 4317
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "Eurostat ESAW 意大利 2008 至 2024 非致死 503,43…",
+              "line": 40,
+              "paragraph": 12,
+              "offset": 5808
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "按 E&H Original Article 要求写英文主稿 v0.1（摘要 2…",
+              "line": 62,
+              "paragraph": 17,
+              "offset": 7647
+            }
+          ],
+          "suppressed": [
+            {
+              "rule": "hedge",
+              "label": "对冲词密度",
+              "count": 1,
+              "per_1000": 0.13,
+              "reason": "未达密度门控（单次/低频不处理）"
+            }
+          ]
+        }
+      ],
+      "writing_gate_rc": 0
+    },
+    "target_journal": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-意大利INAIL月度申报测量审计\\目标刊推荐.md",
+      "bytes": 26124,
+      "writing_check": {
+        "cmd": [
+          "C:\\Python314\\python.exe",
+          "-X",
+          "utf8",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_ops\\scripts\\writing_check.py",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-意大利INAIL月度申报测量审计\\目标刊推荐.md"
+        ],
+        "returncode": 0,
+        "stdout": "字数: 14690\n引号对数: 4\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n",
+        "stderr": ""
+      },
+      "gate_text": {
+        "ok": true,
+        "target": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-意大利INAIL月度申报测量审计\\目标刊推荐.md",
+        "kind": "md",
+        "chars": 16909,
+        "fail": 0,
+        "warn": 0,
+        "findings": [],
+        "seed_claims": []
+      },
+      "gate_text_rc": 0,
+      "writing_gate": [
+        {
+          "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-意大利INAIL月度申报测量审计\\目标刊推荐.md",
+          "chars": 16909,
+          "level": "PASS",
+          "reason": "无阻断项、无警告项",
+          "ai": {
+            "available": true,
+            "ai_score": 54.9,
+            "risk": "low",
+            "paragraphs": [
+              {
+                "index": 0,
+                "score": 10.8,
+                "len": 40
+              },
+              {
+                "index": 1,
+                "score": 2.5,
+                "len": 345
+              },
+              {
+                "index": 2,
+                "score": 4.3,
+                "len": 13
+              },
+              {
+                "index": 3,
+                "score": 19.0,
+                "len": 495
+              },
+              {
+                "index": 4,
+                "score": 30.7,
+                "len": 565
+              },
+              {
+                "index": 5,
+                "score": 35.7,
+                "len": 678
+              },
+              {
+                "index": 6,
+                "score": 11.0,
+                "len": 50
+              },
+              {
+                "index": 7,
+                "score": 10.7,
+                "len": 36
+              },
+              {
+                "index": 8,
+                "score": 11.0,
+                "len": 52
+              },
+              {
+                "index": 9,
+                "score": 17.5,
+                "len": 565
+              },
+              {
+                "index": 10,
+                "score": 14.5,
+                "len": 542
+              },
+              {
+                "index": 11,
+                "score": 16.0,
+                "len": 373
+              },
+              {
+                "index": 12,
+                "score": 12.5,
+                "len": 398
+              },
+              {
+                "index": 13,
+                "score": 17.5,
+                "len": 284
+              },
+              {
+                "index": 14,
+                "score": 12.5,
+                "len": 314
+              },
+              {
+                "index": 15,
+                "score": 17.5,
+                "len": 259
+              },
+              {
+                "index": 16,
+                "score": 16.0,
+                "len": 318
+              },
+              {
+                "index": 17,
+                "score": 3.7,
+                "len": 11
+              },
+              {
+                "index": 18,
+                "score": 12.5,
+                "len": 52
+              },
+              {
+                "index": 19,
+                "score": 16.5,
+                "len": 417
+              },
+              {
+                "index": 20,
+                "score": 4.5,
+                "len": 421
+              },
+              {
+                "index": 21,
+                "score": 4.5,
+                "len": 358
+              },
+              {
+                "index": 22,
+                "score": 7.5,
+                "len": 568
+              },
+              {
+                "index": 23,
+                "score": 10.0,
+                "len": 33
+              },
+              {
+                "index": 24,
+                "score": 50.7,
+                "len": 140
+              },
+              {
+                "index": 25,
+                "score": 65.7,
+                "len": 316
+              },
+              {
+                "index": 26,
+                "score": 45.7,
+                "len": 284
+              },
+              {
+                "index": 27,
+                "score": 49.7,
+                "len": 85
+              },
+              {
+                "index": 28,
+                "score": 10.7,
+                "len": 34
+              },
+              {
+                "index": 29,
+                "score": 23.0,
+                "len": 171
+              },
+              {
+                "index": 30,
+                "score": 24.0,
+                "len": 194
+              },
+              {
+                "index": 31,
+                "score": 22.5,
+                "len": 185
+              },
+              {
+                "index": 32,
+                "score": 16.0,
+                "len": 163
+              },
+              {
+                "index": 33,
+                "score": 19.5,
+                "len": 154
+              },
+              {
+                "index": 34,
+                "score": 19.5,
+                "len": 141
+              },
+              {
+                "index": 35,
+                "score": 10.8,
+                "len": 41
+              },
+              {
+                "index": 36,
+                "score": 10.0,
+                "len": 63
+              },
+              {
+                "index": 37,
+                "score": 17.0,
+                "len": 216
+              },
+              {
+                "index": 38,
+                "score": 11.0,
+                "len": 63
+              },
+              {
+                "index": 39,
+                "score": 10.0,
+                "len": 32
+              },
+              {
+                "index": 40,
+                "score": 49.7,
+                "len": 144
+              },
+              {
+                "index": 41,
+                "score": 16.0,
+                "len": 132
+              },
+              {
+                "index": 42,
+                "score": 4.6,
+                "len": 45
+              },
+              {
+                "index": 43,
+                "score": 14.5,
+                "len": 63
+              },
+              {
+                "index": 44,
+                "score": 11.0,
+                "len": 73
+              },
+              {
+                "index": 45,
+                "score": 49.7,
+                "len": 70
+              },
+              {
+                "index": 46,
+                "score": 7.5,
+                "len": 96
+              },
+              {
+                "index": 47,
+                "score": 17.5,
+                "len": 105
+              },
+              {
+                "index": 48,
+                "score": 10.5,
+                "len": 262
+              },
+              {
+                "index": 49,
+                "score": 10.9,
+                "len": 46
+              },
+              {
+                "index": 50,
+                "score": 16.0,
+                "len": 179
+              },
+              {
+                "index": 51,
+                "score": 19.5,
+                "len": 83
+              },
+              {
+                "index": 52,
+                "score": 11.0,
+                "len": 73
+              },
+              {
+                "index": 53,
+                "score": 22.5,
+                "len": 104
+              },
+              {
+                "index": 54,
+                "score": 20.5,
+                "len": 226
+              },
+              {
+                "index": 55,
+                "score": 49.7,
+                "len": 40
+              },
+              {
+                "index": 56,
+                "score": 17.5,
+                "len": 96
+              },
+              {
+                "index": 57,
+                "score": 14.5,
+                "len": 69
+              },
+              {
+                "index": 58,
+                "score": 35.8,
+                "len": 167
+              },
+              {
+                "index": 59,
+                "score": 4.5,
+                "len": 75
+              },
+              {
+                "index": 60,
+                "score": 7.7,
+                "len": 23
+              },
+              {
+                "index": 61,
+                "score": 14.7,
+                "len": 220
+              },
+              {
+                "index": 62,
+                "score": 6.5,
+                "len": 200
+              },
+              {
+                "index": 63,
+                "score": 11.0,
+                "len": 95
+              },
+              {
+                "index": 64,
+                "score": 10.8,
+                "len": 38
+              },
+              {
+                "index": 65,
+                "score": 8.0,
+                "len": 311
+              },
+              {
+                "index": 66,
+                "score": 8.0,
+                "len": 268
+              },
+              {
+                "index": 67,
+                "score": 8.0,
+                "len": 265
+              },
+              {
+                "index": 68,
+                "score": 8.0,
+                "len": 223
+              },
+              {
+                "index": 69,
+                "score": 8.0,
+                "len": 273
+              },
+              {
+                "index": 70,
+                "score": 7.3,
+                "len": 22
+              },
+              {
+                "index": 71,
+                "score": 13.0,
+                "len": 200
+              },
+              {
+                "index": 72,
+                "score": 8.0,
+                "len": 211
+              },
+              {
+                "index": 73,
+                "score": 14.0,
+                "len": 161
+              },
+              {
+                "index": 74,
+                "score": 3.0,
+                "len": 9
+              },
+              {
+                "index": 75,
+                "score": 23.0,
+                "len": 130
+              },
+              {
+                "index": 76,
+                "score": 16.0,
+                "len": 111
+              },
+              {
+                "index": 77,
+                "score": 16.0,
+                "len": 95
+              },
+              {
+                "index": 78,
+                "score": 16.0,
+                "len": 115
+              },
+              {
+                "index": 79,
+                "score": 23.0,
+                "len": 72
+              },
+              {
+                "index": 80,
+                "score": 17.5,
+                "len": 113
+              },
+              {
+                "index": 81,
+                "score": 23.0,
+                "len": 96
+              },
+              {
+                "index": 82,
+                "score": 34.7,
+                "len": 611
+              },
+              {
+                "index": 83,
+                "score": 19.0,
+                "len": 364
+              },
+              {
+                "index": 84,
+                "score": 2.7,
+                "len": 8
+              },
+              {
+                "index": 85,
+                "score": 5.0,
+                "len": 875
+              }
+            ]
+          },
+          "findings": [
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "正文上限 3,500 词（不含摘要、表、图、参考文献与在线材料），结构式摘要 2…",
+              "line": 58,
+              "paragraph": 18,
+              "offset": 9333
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "阶段 3 v0.1 须写英文主稿，摘要 250 词内，正文压至 3,500 词内…",
+              "line": 69,
+              "paragraph": 18,
+              "offset": 10356
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "按 E&H Original article 要求撰写阶段 3 英文主稿 v0.…",
+              "line": 120,
+              "paragraph": 32,
+              "offset": 16033
+            }
+          ],
+          "suppressed": [
+            {
+              "rule": "transitions",
+              "label": "过渡词密度",
+              "count": 1,
+              "per_1000": 0.06,
+              "reason": "未达密度门控"
+            }
+          ]
+        }
+      ],
+      "writing_gate_rc": 0
+    },
+    "start_record": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-意大利INAIL月度申报测量审计\\阶段3_启动与创新性评估与定刊记录_20261230.md",
+      "bytes": 10987,
+      "writing_check": {
+        "cmd": [
+          "C:\\Python314\\python.exe",
+          "-X",
+          "utf8",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_ops\\scripts\\writing_check.py",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-意大利INAIL月度申报测量审计\\阶段3_启动与创新性评估与定刊记录_20261230.md"
+        ],
+        "returncode": 0,
+        "stdout": "字数: 6100\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n",
+        "stderr": ""
+      },
+      "gate_text": {
+        "ok": true,
+        "target": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-意大利INAIL月度申报测量审计\\阶段3_启动与创新性评估与定刊记录_20261230.md",
+        "kind": "md",
+        "chars": 6848,
+        "fail": 0,
+        "warn": 0,
+        "findings": [],
+        "seed_claims": []
+      },
+      "gate_text_rc": 0,
+      "writing_gate": [
+        {
+          "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-意大利INAIL月度申报测量审计\\阶段3_启动与创新性评估与定刊记录_20261230.md",
+          "chars": 6848,
+          "level": "PASS",
+          "reason": "无阻断项、无警告项",
+          "ai": {
+            "available": true,
+            "ai_score": 55.9,
+            "risk": "low",
+            "paragraphs": [
+              {
+                "index": 0,
+                "score": 11.0,
+                "len": 51
+              },
+              {
+                "index": 1,
+                "score": 16.0,
+                "len": 181
+              },
+              {
+                "index": 2,
+                "score": 3.3,
+                "len": 10
+              },
+              {
+                "index": 3,
+                "score": 45.1,
+                "len": 171
+              },
+              {
+                "index": 4,
+                "score": 9.0,
+                "len": 760
+              },
+              {
+                "index": 5,
+                "score": 10.7,
+                "len": 1002
+              },
+              {
+                "index": 6,
+                "score": 9.0,
+                "len": 1135
+              },
+              {
+                "index": 7,
+                "score": 6.5,
+                "len": 911
+              },
+              {
+                "index": 8,
+                "score": 16.3,
+                "len": 817
+              },
+              {
+                "index": 9,
+                "score": 39.2,
+                "len": 276
+              },
+              {
+                "index": 10,
+                "score": 12.1,
+                "len": 43
+              },
+              {
+                "index": 11,
+                "score": 20.8,
+                "len": 246
+              },
+              {
+                "index": 12,
+                "score": 17.5,
+                "len": 253
+              },
+              {
+                "index": 13,
+                "score": 21.0,
+                "len": 88
+              },
+              {
+                "index": 14,
+                "score": 2.7,
+                "len": 8
+              },
+              {
+                "index": 15,
+                "score": 5.0,
+                "len": 875
+              }
+            ]
+          },
+          "findings": [
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "Frontiers 期刊页 HTTP 200（1.74 秒），ScholarOn…",
+              "line": 8,
+              "paragraph": 4,
+              "offset": 841
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "候选分刊状态：Scandinavian Journal of Work, Env…",
+              "line": 9,
+              "paragraph": 4,
+              "offset": 1656
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "Instructions to authors 页写明 Original Art…",
+              "line": 10,
+              "paragraph": 4,
+              "offset": 2743
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "文件写足在投锁与台账复核、三问比较表（8 刊）、三档总表与最终结论、E&H 官方…",
+              "line": 11,
+              "paragraph": 4,
+              "offset": 3955
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "写足研究空白五点、贡献一句话、最接近 3 篇对比与阶段 2 补读 2 篇全文、四…",
+              "line": 13,
+              "paragraph": 4,
+              "offset": 5201
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "按 E&H Original Article 要求撰写阶段 3 英文主稿 v0.…",
+              "line": 21,
+              "paragraph": 6,
+              "offset": 5972
+            }
+          ],
+          "suppressed": [
+            {
+              "rule": "transitions",
+              "label": "过渡词密度",
+              "count": 2,
+              "per_1000": 0.29,
+              "reason": "未达密度门控"
+            }
+          ]
+        }
+      ],
+      "writing_gate_rc": 0
+    }
+  },
+  "all_pass": true
+}

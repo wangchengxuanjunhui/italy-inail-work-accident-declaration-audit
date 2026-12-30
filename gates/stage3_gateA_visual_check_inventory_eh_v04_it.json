@@ -1,0 +1,299 @@
+{
+  "generated": "2026-12-30 16:22:39",
+  "gate": "A",
+  "scope": "E&H v0.4 proof set (main manuscript + Tables 1-4 + STROBE v4 + Supplementary Tables S1-S7 + Cover Letter + Title Page), 110 dpi",
+  "docs": {
+    "manuscript": {
+      "pdf": "Manuscript_EH_v0.4_门A校样.pdf",
+      "pdf_bytes": 169725,
+      "pdf_sha256": "b7b0a6489340450f404b4c80b95c93e4b24429539162b0af4d30a268e0d9774c",
+      "pages": 19,
+      "rendered": 19,
+      "inspected": 19,
+      "missing": 0,
+      "sheets": [
+        {
+          "sheet": "manuscript_sheet01.png",
+          "pages": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "bytes": 736788
+        },
+        {
+          "sheet": "manuscript_sheet02.png",
+          "pages": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "bytes": 732012
+        },
+        {
+          "sheet": "manuscript_sheet03.png",
+          "pages": [
+            9,
+            10,
+            11,
+            12
+          ],
+          "bytes": 806934
+        },
+        {
+          "sheet": "manuscript_sheet04.png",
+          "pages": [
+            13,
+            14,
+            15,
+            16
+          ],
+          "bytes": 648055
+        },
+        {
+          "sheet": "manuscript_sheet05.png",
+          "pages": [
+            17,
+            18,
+            19
+          ],
+          "bytes": 499163
+        }
+      ],
+      "rendered_png_sha256": {
+        "1": "7ac12807acb8ee820a1e2a7f900a8b51cc703446af2fd2253323f203697ead1a",
+        "2": "b5d1e4a4925d32e1f6f57430bc82f1f920aa46c9cfed434d7c18777210fd698e",
+        "3": "f6a0303a035348d103717de6c32f1b1347a6726b8e6f0f3be49ed9c946a0c783",
+        "4": "b3efad439235b66c920c742e152befde135916fc4e77b3e6c2c9dfa04918e323",
+        "5": "c199f24014a514477d7df9aee2578196c9c4288f168d8062be0df6853a617943",
+        "6": "06b576ed98a10f8fa41c0726143edee27710418e984c56c1519138b6b561354b",
+        "7": "66b96f521bd170dcd47caaa9e367192fcf6a4e9f3a9384588b3816c78c355f31",
+        "8": "84a85add1a5abcf22f984f9029067cb6800d6985ce38d0c6db60a7cdcc6f074c",
+        "9": "30d941df4d739dffd6e1eb084c3ca7a3572cc60c31428ed3e6e0a6e6f9b77be3",
+        "10": "7c75d5a004d855dcfefab7966b3ade3caad13c11d48bcc3ca0def6adfbf3bf69",
+        "11": "dae571ea01a89aaff25e92a56f012042fdd7220ff0714d06ce177bbc1868208c",
+        "12": "24a96da675f5fe2f767b811735de8d0137a5c7c706db02ac8531e297c5f04a37",
+        "13": "8e9c36ab1b4e3c2a7b685c9481cb5e3a2046976569459950035574baf2dd6605",
+        "14": "92977056c7a545782f1d86d677eda30e23e0f15bdd9f09052be77347f1789a69",
+        "15": "c5fd2df268b054a323008b6a3f9871a88e0a4c638bfaf78e447daef02b415fce",
+        "16": "86b0e56dd06992d350c29de37f93312db495e5c0a8549fd3b3cfcb0329d70f35",
+        "17": "ef94772313635d5d9fe3bd9adf8491f91e3e307d412a5413a7ffa0d3f14859fb",
+        "18": "581bc84ece7a4fd2ba0a6ba36b560ffe4614a589a6e09a2d4a2c1bcfc13b0509",
+        "19": "f0eb96dfea2cb12516c389abc2865e472c5e2daec007f0e8259d5a022b89696a"
+      }
+    },
+    "table1": {
+      "pdf": "Table_1_EH_v0.4_门A校样.pdf",
+      "pdf_bytes": 99400,
+      "pdf_sha256": "48b66d38501f5aad39b602a853e2ba4d0cfc73baa015f67dc3a1375cbddd981c",
+      "pages": 1,
+      "rendered": 1,
+      "inspected": 1,
+      "missing": 0,
+      "sheets": [
+        {
+          "sheet": "table1_sheet01.png",
+          "pages": [
+            1
+          ],
+          "bytes": 98993
+        }
+      ],
+      "rendered_png_sha256": {
+        "1": "85615bae8c3bf07f6bd5c283273ea0aeb55e07bfcaee8197c466aa91a71cfefe"
+      }
+    },
+    "table2": {
+      "pdf": "Table_2_EH_v0.4_门A校样.pdf",
+      "pdf_bytes": 95290,
+      "pdf_sha256": "7cf04290129fcd1139a929cd2b970eaf2909941f1811b8c7e4d5a4d0c60e4418",
+      "pages": 1,
+      "rendered": 1,
+      "inspected": 1,
+      "missing": 0,
+      "sheets": [
+        {
+          "sheet": "table2_sheet01.png",
+          "pages": [
+            1
+          ],
+          "bytes": 148285
+        }
+      ],
+      "rendered_png_sha256": {
+        "1": "40b087e0a05ced2c607d0956870490c12272e26bdd486a3ba4f257804e12e04c"
+      }
+    },
+    "table3": {
+      "pdf": "Table_3_EH_v0.4_门A校样.pdf",
+      "pdf_bytes": 105243,
+      "pdf_sha256": "5e6ff47dac1b61d1b299295b9bc91f9058d16679cde6bcf3fd93ee0598918334",
+      "pages": 1,
+      "rendered": 1,
+      "inspected": 1,
+      "missing": 0,
+      "sheets": [
+        {
+          "sheet": "table3_sheet01.png",
+          "pages": [
+            1
+          ],
+          "bytes": 151646
+        }
+      ],
+      "rendered_png_sha256": {
+        "1": "6b4ace1c746c88df9f33d5380485478c14e162325bcaed2fd6a69e0f872f808b"
+      }
+    },
+    "table4": {
+      "pdf": "Table_4_EH_v0.4_门A校样.pdf",
+      "pdf_bytes": 106747,
+      "pdf_sha256": "d5807c0659139d530c65f3ba81ecdaa66c70ff53c9f76b985907a197b33e6baf",
+      "pages": 1,
+      "rendered": 1,
+      "inspected": 1,
+      "missing": 0,
+      "sheets": [
+        {
+          "sheet": "table4_sheet01.png",
+          "pages": [
+            1
+          ],
+          "bytes": 170561
+        }
+      ],
+      "rendered_png_sha256": {
+        "1": "6ac6af2d4ce70f41d0e9f32fdad032be220e6fce090da5c3dc0863d89d16ff03"
+      }
+    },
+    "strobe": {
+      "pdf": "STROBE_v4_EH_门A校样.pdf",
+      "pdf_bytes": 128195,
+      "pdf_sha256": "0910229f4b8215bb1f0042d879820e6564afa8841eb6dc9309d04724b9630b37",
+      "pages": 1,
+      "rendered": 1,
+      "inspected": 1,
+      "missing": 0,
+      "sheets": [
+        {
+          "sheet": "strobe_sheet01.png",
+          "pages": [
+            1
+          ],
+          "bytes": 333929
+        }
+      ],
+      "rendered_png_sha256": {
+        "1": "be76902e1731ae5cc38b95f552f0204f7f1391421fa4f569e79701bc40f7f039"
+      }
+    },
+    "supp": {
+      "pdf": "Supplementary_Tables_S1_S7_EH_v0.4_门A校样.pdf",
+      "pdf_bytes": 747757,
+      "pdf_sha256": "bb9db0562c428f372d09355b28cd4182ceaa10201beb4700d0cce10639271c31",
+      "pages": 9,
+      "rendered": 9,
+      "inspected": 9,
+      "missing": 0,
+      "sheets": [
+        {
+          "sheet": "supp_sheet01.png",
+          "pages": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "bytes": 558652
+        },
+        {
+          "sheet": "supp_sheet02.png",
+          "pages": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "bytes": 819072
+        },
+        {
+          "sheet": "supp_sheet03.png",
+          "pages": [
+            9
+          ],
+          "bytes": 111807
+        }
+      ],
+      "rendered_png_sha256": {
+        "1": "83c19bdfc17effc9ead56e49ff07f76e73b90a53cec36fb44fcfcccbc788a469",
+        "2": "a7f846381d7ec3ad30b222cc9b433aeed984e62cee1c30462adb47722289b24b",
+        "3": "a924f2752ea1069e234310ca382bafdad10b3c824dd7901e29872a3f9b54f974",
+        "4": "962f360f4c2ca2dec4623276612f639a75b65d96bec5cea70826dd15b23b58d3",
+        "5": "22e6258c7fe6cdac61dae342f0d55fc6d3d3ef5aa1349f1b3c34e46fb362d375",
+        "6": "9a0b30dc071bb20fe2249cbd3b9670544deeb452841a313c0840ddf07bd298a2",
+        "7": "0e4e47122458efe8ad8f0fba9777db817ef82bc08610f83cd492b20605fb9ffd",
+        "8": "6c6c6fd3b7b34f5629bf0d47232bd3e68a615361c29a5b531e6734400e8c3fd3",
+        "9": "51515322accaa4adc64f4dfd3b1123928b004bee7da8c179ac980a527bb9002f"
+      }
+    },
+    "cover": {
+      "pdf": "Cover_Letter_EH_v0.4.pdf",
+      "pdf_bytes": 107298,
+      "pdf_sha256": "d9f908fce93b558de5e1049e67a158546e47c6c96fcb929ba2deb1d32fbe5537",
+      "pages": 2,
+      "rendered": 2,
+      "inspected": 2,
+      "missing": 0,
+      "sheets": [
+        {
+          "sheet": "cover_sheet01.png",
+          "pages": [
+            1,
+            2
+          ],
+          "bytes": 695439
+        }
+      ],
+      "rendered_png_sha256": {
+        "1": "54dbd85afef31d471e1004bae060f7e9aa5008a6f204a8d866e0232fcee13ce3",
+        "2": "5838f6837622843f69a27bb08710bd2845fbe2d1e388a1cf9c9ec0d1d25c5774"
+      }
+    },
+    "title": {
+      "pdf": "Title_Page_EH_v0.5.pdf",
+      "pdf_bytes": 97547,
+      "pdf_sha256": "487e1c56ba2f0b6fa0a505011019050776cf49ebdb9b8f314edf674f076c059c",
+      "pages": 1,
+      "rendered": 1,
+      "inspected": 1,
+      "missing": 0,
+      "sheets": [
+        {
+          "sheet": "title_sheet01.png",
+          "pages": [
+            1
+          ],
+          "bytes": 353193
+        }
+      ],
+      "rendered_png_sha256": {
+        "1": "012c071c21e77a0a2c8b6267e88a36cb287642d5c7f35bf77c3b0f7380134a0e"
+      }
+    }
+  },
+  "declared": 36,
+  "rendered": 36,
+  "inspected": 36,
+  "missing": 0,
+  "all_pass": true,
+  "visual_findings": [
+    {
+      "pass": 1,
+      "finding": "Figure legends block (heading + two long captions with keep-lines) moved wholesale to page 19, leaving page 18 half blank after reference 23.",
+      "fix": "Removed keep_together from the Figure legend caption paragraphs so captions flow across the page break; page 18 now carries reference 20-23 plus Figure legends heading and start of Figure 1 caption, page 19 carries the remainder and Figure 2 caption. Re-rendered and re-inspected pages 18-19.",
+      "status": "fixed_and_reinspected"
+    }
+  ]
+}

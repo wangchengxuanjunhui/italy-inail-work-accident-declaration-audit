@@ -1,0 +1,3952 @@
+{
+ "generated": "2026-12-30T13:59:07",
+ "candidate": "round-029 candidate 2: Italy INAIL monthly work-accident reporting measurement audit (extraction 31 Oct 2026)",
+ "scripts": {
+  "build": "build_it_stage2_panel.py"
+ },
+ "sources": {
+  "manifest_file": "stage2_it_source_manifest.json",
+  "n_files": 36,
+  "stage1_frozen": 15,
+  "stage2_regional_zips": 21,
+  "bytes_total": 54866348,
+  "manifest_sha256": "e811583be85bad5ce9913ed39989fa85cced82c36496226d4487dd630f00c925"
+ },
+ "national_monthly_oct_2026": {
+  "B1_total": [
+   56161,
+   55130,
+   497341,
+   518886
+  ],
+  "B1_occ": [
+   48240,
+   47670,
+   413540,
+   430447
+  ],
+  "B1_itinere": [
+   7921,
+   7460,
+   83801,
+   88439
+  ],
+  "ytd_change_pct": 4.33,
+  "oct_change_pct": -1.84,
+  "B11_gestion_totals": {
+   "Industria e Servizi": [
+    41537,
+    40893,
+    392395,
+    409937
+   ],
+   "Agricoltura": [
+    2217,
+    1973,
+    21636,
+    21380
+   ],
+   "Per conto dello Stato": [
+    12407,
+    12264,
+    83310,
+    87569
+   ]
+  },
+  "B111_tariff_totals": {
+   "Industria": [
+    9640,
+    8757,
+    114181,
+    118760
+   ],
+   "Artigianato": [
+    2502,
+    2212,
+    34573,
+    33870
+   ],
+   "Terziario": [
+    9700,
+    9163,
+    125355,
+    130476
+   ],
+   "Altre Attivita": [
+    3040,
+    2653,
+    38767,
+    39366
+   ],
+   "Non determinata": [
+    16655,
+    18108,
+    79519,
+    87465
+   ]
+  },
+  "B111_ND_share_2025_pct": 20.27,
+  "B111_ND_share_2026_pct": 21.34,
+  "B12_regions": {
+   "Nord - Ovest": [
+    17032,
+    16652,
+    144822,
+    152229
+   ],
+   "Piemonte": [
+    4223,
+    4251,
+    36289,
+    38084
+   ],
+   "Valle D'Aosta": [
+    111,
+    101,
+    1174,
+    1235
+   ],
+   "Lombardia": [
+    10982,
+    10663,
+    91719,
+    96802
+   ],
+   "Liguria": [
+    1716,
+    1637,
+    15640,
+    16108
+   ],
+   "Nord - Est": [
+    17474,
+    17063,
+    157734,
+    162878
+   ],
+   "Bolzano - Bozen": [
+    1496,
+    1373,
+    13192,
+    13063
+   ],
+   "Trento": [
+    758,
+    795,
+    7491,
+    7350
+   ],
+   "Veneto": [
+    6679,
+    6534,
+    60052,
+    61149
+   ],
+   "Friuli Venezia Giulia": [
+    1462,
+    1384,
+    13091,
+    13410
+   ],
+   "Emilia Romagna": [
+    7079,
+    6977,
+    63908,
+    67906
+   ],
+   "Centro": [
+    10957,
+    10804,
+    98589,
+    102839
+   ],
+   "Toscana": [
+    4249,
+    4212,
+    39139,
+    40513
+   ],
+   "Umbria": [
+    954,
+    943,
+    8559,
+    8986
+   ],
+   "Marche": [
+    1521,
+    1426,
+    14146,
+    14253
+   ],
+   "Lazio": [
+    4233,
+    4223,
+    36745,
+    39087
+   ],
+   "Sud": [
+    6984,
+    6840,
+    63279,
+    65726
+   ],
+   "Abruzzo": [
+    1028,
+    1022,
+    10033,
+    10368
+   ],
+   "Molise": [
+    173,
+    156,
+    1472,
+    1529
+   ],
+   "Campania": [
+    2020,
+    1862,
+    17695,
+    18390
+   ],
+   "Puglia": [
+    2552,
+    2602,
+    23404,
+    24371
+   ],
+   "Basilicata": [
+    378,
+    405,
+    3265,
+    3368
+   ],
+   "Calabria": [
+    833,
+    793,
+    7410,
+    7700
+   ],
+   "Isole": [
+    3714,
+    3771,
+    32917,
+    35214
+   ],
+   "Sicilia": [
+    2681,
+    2710,
+    22659,
+    24350
+   ],
+   "Sardegna": [
+    1033,
+    1061,
+    10258,
+    10864
+   ],
+   "Non Determinato": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "Totale": [
+    56161,
+    55130,
+    497341,
+    518886
+   ]
+  },
+  "B14_sex": {
+   "F": [
+    20965,
+    20975,
+    178755,
+    187981
+   ],
+   "M": [
+    35196,
+    34155,
+    318586,
+    330905
+   ],
+   "Total": [
+    56161,
+    55130,
+    497341,
+    518886
+   ]
+  },
+  "B15_age_rows": 15,
+  "B2_total": [
+   70,
+   82,
+   896,
+   951
+  ],
+  "B21_gestion_totals": {
+   "Industria e Servizi": [
+    57,
+    65,
+    775,
+    794
+   ],
+   "Agricoltura": [
+    12,
+    15,
+    108,
+    132
+   ],
+   "Per conto dello Stato": [
+    1,
+    2,
+    13,
+    25
+   ]
+  },
+  "B211_tariff_totals": {
+   "Industria": [
+    17,
+    28,
+    316,
+    332
+   ],
+   "Artigianato": [
+    8,
+    6,
+    134,
+    108
+   ],
+   "Terziario": [
+    12,
+    13,
+    204,
+    226
+   ],
+   "Altre Attivita": [
+    2,
+    2,
+    32,
+    36
+   ],
+   "Non determinata": [
+    18,
+    16,
+    89,
+    92
+   ]
+  },
+  "B22_regions": {
+   "Nord - Ovest": [
+    21,
+    17,
+    230,
+    246
+   ],
+   "Piemonte": [
+    5,
+    8,
+    73,
+    83
+   ],
+   "Valle D'Aosta": [
+    0,
+    0,
+    1,
+    2
+   ],
+   "Lombardia": [
+    12,
+    9,
+    128,
+    133
+   ],
+   "Liguria": [
+    4,
+    0,
+    28,
+    28
+   ],
+   "Nord - Est": [
+    19,
+    19,
+    212,
+    207
+   ],
+   "Bolzano - Bozen": [
+    2,
+    1,
+    14,
+    8
+   ],
+   "Trento": [
+    1,
+    0,
+    6,
+    8
+   ],
+   "Veneto": [
+    7,
+    7,
+    100,
+    98
+   ],
+   "Friuli Venezia Giulia": [
+    1,
+    0,
+    15,
+    11
+   ],
+   "Emilia Romagna": [
+    8,
+    11,
+    77,
+    82
+   ],
+   "Centro": [
+    13,
+    18,
+    165,
+    183
+   ],
+   "Toscana": [
+    2,
+    3,
+    54,
+    60
+   ],
+   "Umbria": [
+    1,
+    2,
+    17,
+    14
+   ],
+   "Marche": [
+    4,
+    3,
+    25,
+    21
+   ],
+   "Lazio": [
+    6,
+    10,
+    69,
+    88
+   ],
+   "Sud": [
+    14,
+    20,
+    191,
+    202
+   ],
+   "Abruzzo": [
+    2,
+    0,
+    17,
+    15
+   ],
+   "Molise": [
+    0,
+    0,
+    4,
+    4
+   ],
+   "Campania": [
+    5,
+    5,
+    81,
+    77
+   ],
+   "Puglia": [
+    3,
+    8,
+    56,
+    61
+   ],
+   "Basilicata": [
+    4,
+    4,
+    14,
+    14
+   ],
+   "Calabria": [
+    0,
+    3,
+    19,
+    31
+   ],
+   "Isole": [
+    3,
+    8,
+    98,
+    113
+   ],
+   "Sicilia": [
+    3,
+    7,
+    77,
+    92
+   ],
+   "Sardegna": [
+    0,
+    1,
+    21,
+    21
+   ],
+   "Non Determinato": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "Totale": [
+    70,
+    82,
+    896,
+    951
+   ]
+  },
+  "B24_sex": {
+   "F": [
+    6,
+    7,
+    74,
+    86
+   ],
+   "M": [
+    64,
+    75,
+    822,
+    865
+   ],
+   "Total": [
+    70,
+    82,
+    896,
+    951
+   ]
+  },
+  "B25_age_rows": 15
+ },
+ "september_2026_snapshot": {
+  "B1_total": [
+   47332,
+   48874,
+   435883,
+   457879
+  ],
+  "B1_occ": [
+   40058,
+   41606,
+   362978,
+   380337
+  ],
+  "B1_itinere": [
+   7274,
+   7268,
+   72905,
+   77542
+  ],
+  "ytd_2026_457879": 457879,
+  "sep_single_2026_48874": 48874,
+  "ytd_2025_435883": 435883,
+  "sep_single_2025_47332": 47332
+ },
+ "lombardia_regional_pdf": {
+  "B1_total": [
+   10982,
+   10663,
+   91719,
+   96802
+  ],
+  "B11_total": [
+   10982,
+   10663,
+   91719,
+   96802
+  ],
+  "matches_national_B12": true
+ },
+ "semestral": {
+  "years": [
+   "2021",
+   "2022",
+   "2023",
+   "2024",
+   "2025"
+  ],
+  "B1_occ": [
+   479447,
+   607908,
+   490084,
+   489473,
+   493780
+  ],
+  "B1_iti": [
+   84894,
+   95478,
+   100258,
+   104179,
+   107060
+  ],
+  "B1_tot": [
+   564341,
+   703386,
+   590342,
+   593652,
+   600840
+  ],
+  "B2_occ": [
+   1194,
+   963,
+   940,
+   946,
+   921
+  ],
+  "B2_iti": [
+   283,
+   345,
+   280,
+   303,
+   305
+  ],
+  "B2_tot": [
+   1477,
+   1308,
+   1220,
+   1249,
+   1226
+  ],
+  "B3_2025": {
+   "comunicazione_e_franchigia": 101915,
+   "positivo": 396329,
+   "negativo": 85904,
+   "in_istruttoria": 16692,
+   "totale": 600840
+  },
+  "B4_2025": {
+   "positivo": 623,
+   "negativo": 580,
+   "in_istruttoria": 23,
+   "totale": 1226
+  },
+  "B5_2025": [
+   326963,
+   37624,
+   25099,
+   4387,
+   1408,
+   171,
+   54,
+   68743,
+   623,
+   396329
+  ],
+  "B6_tot": [
+   842,
+   740,
+   672,
+   665,
+   623
+  ],
+  "B7_2025": [
+   285179,
+   25099,
+   6021,
+   487,
+   316786
+  ],
+  "B711_2025": [
+   19.81,
+   70.23,
+   121.68,
+   160.92,
+   199.15,
+   281.35,
+   268.53,
+   98.78,
+   4.3,
+   35.17
+  ],
+  "monthly_vs_semestral": {
+   "monthly_jan_oct_2025": 497341,
+   "semestral_year_2025": 600840,
+   "total_gap": 103499,
+   "total_gap_pct_of_year": 17.23,
+   "expected_two_months_share_100140": 100140,
+   "monthly_fatal_jan_oct_2025": 896,
+   "semestral_fatal_2025": 1226,
+   "fatal_gap": 330,
+   "fatal_gap_pct_of_year": 26.92,
+   "monthly_2025_share_of_year_pct": 82.77,
+   "fatal_monthly_share_of_year_pct": 73.08
+  },
+  "positive_fatal_change_2021_2025_pct": -26.01
+ },
+ "esaw": {
+  "rows": [
+   {
+    "year": "2008",
+    "non_fatal_total": 503431,
+    "non_fatal_male": 389947,
+    "non_fatal_female": 113484,
+    "female_share_pct": 22.54,
+    "fatal_total": 780,
+    "serious_dge4_total": 399689,
+    "serious_dge4_female": 69217,
+    "serious_dge4_female_share_pct": 17.32,
+    "serious_fat_mi01_total": 740,
+    "non_fatal_rt_inc_published": 2222.17
+   },
+   {
+    "year": "2009",
+    "non_fatal_total": 447516,
+    "non_fatal_male": 337886,
+    "non_fatal_female": 109630,
+    "female_share_pct": 24.5,
+    "fatal_total": 703,
+    "serious_dge4_total": 383274,
+    "serious_dge4_female": 72635,
+    "serious_dge4_female_share_pct": 18.95,
+    "serious_fat_mi01_total": 633,
+    "non_fatal_rt_inc_published": 1913.47
+   },
+   {
+    "year": "2010",
+    "non_fatal_total": 437821,
+    "non_fatal_male": 327813,
+    "non_fatal_female": 110008,
+    "female_share_pct": 25.13,
+    "fatal_total": 718,
+    "serious_dge4_total": 362385,
+    "serious_dge4_female": 69248,
+    "serious_dge4_female_share_pct": 19.11,
+    "serious_fat_mi01_total": 622,
+    "non_fatal_rt_inc_published": 1883.78
+   },
+   {
+    "year": "2011",
+    "non_fatal_total": 405888,
+    "non_fatal_male": 302711,
+    "non_fatal_female": 103177,
+    "female_share_pct": 25.42,
+    "fatal_total": 621,
+    "serious_dge4_total": 321084,
+    "serious_dge4_female": 61929,
+    "serious_dge4_female_share_pct": 19.29,
+    "serious_fat_mi01_total": 510,
+    "non_fatal_rt_inc_published": 1741.31
+   },
+   {
+    "year": "2012",
+    "non_fatal_total": 359363,
+    "non_fatal_male": 264894,
+    "non_fatal_female": 94469,
+    "female_share_pct": 26.29,
+    "fatal_total": 604,
+    "serious_dge4_total": 274040,
+    "serious_dge4_female": 54758,
+    "serious_dge4_female_share_pct": 19.98,
+    "serious_fat_mi01_total": 469,
+    "non_fatal_rt_inc_published": 1569.36
+   },
+   {
+    "year": "2013",
+    "non_fatal_total": 329404,
+    "non_fatal_male": 240540,
+    "non_fatal_female": 88864,
+    "female_share_pct": 26.98,
+    "fatal_total": 517,
+    "serious_dge4_total": 269629,
+    "serious_dge4_female": 54709,
+    "serious_dge4_female_share_pct": 20.29,
+    "serious_fat_mi01_total": 463,
+    "non_fatal_rt_inc_published": 1469.23
+   },
+   {
+    "year": "2014",
+    "non_fatal_total": 313312,
+    "non_fatal_male": 226263,
+    "non_fatal_female": 87049,
+    "female_share_pct": 27.78,
+    "fatal_total": 522,
+    "serious_dge4_total": 251769,
+    "serious_dge4_female": 52011,
+    "serious_dge4_female_share_pct": 20.66,
+    "serious_fat_mi01_total": 459,
+    "non_fatal_rt_inc_published": 1406.31
+   },
+   {
+    "year": "2015",
+    "non_fatal_total": 295162,
+    "non_fatal_male": 215187,
+    "non_fatal_female": 79975,
+    "female_share_pct": 27.1,
+    "fatal_total": 543,
+    "serious_dge4_total": 239385,
+    "serious_dge4_female": 47903,
+    "serious_dge4_female_share_pct": 20.01,
+    "serious_fat_mi01_total": 480,
+    "non_fatal_rt_inc_published": 1313.89
+   },
+   {
+    "year": "2016",
+    "non_fatal_total": 295967,
+    "non_fatal_male": 215049,
+    "non_fatal_female": 80918,
+    "female_share_pct": 27.34,
+    "fatal_total": 481,
+    "serious_dge4_total": 239136,
+    "serious_dge4_female": 47655,
+    "serious_dge4_female_share_pct": 19.93,
+    "serious_fat_mi01_total": 417,
+    "non_fatal_rt_inc_published": 1300.51
+   },
+   {
+    "year": "2017",
+    "non_fatal_total": 294161,
+    "non_fatal_male": 213887,
+    "non_fatal_female": 80274,
+    "female_share_pct": 27.29,
+    "fatal_total": 484,
+    "serious_dge4_total": 239217,
+    "serious_dge4_female": 47916,
+    "serious_dge4_female_share_pct": 20.03,
+    "serious_fat_mi01_total": 398,
+    "non_fatal_rt_inc_published": 1277.69
+   },
+   {
+    "year": "2018",
+    "non_fatal_total": 291503,
+    "non_fatal_male": 212995,
+    "non_fatal_female": 78508,
+    "female_share_pct": 26.93,
+    "fatal_total": 523,
+    "serious_dge4_total": 230723,
+    "serious_dge4_female": 46232,
+    "serious_dge4_female_share_pct": 20.04,
+    "serious_fat_mi01_total": 440,
+    "non_fatal_rt_inc_published": 1255.67
+   },
+   {
+    "year": "2019",
+    "non_fatal_total": 289283,
+    "non_fatal_male": 211093,
+    "non_fatal_female": 78190,
+    "female_share_pct": 27.03,
+    "fatal_total": 491,
+    "serious_dge4_total": 221546,
+    "serious_dge4_female": 44761,
+    "serious_dge4_female_share_pct": 20.2,
+    "serious_fat_mi01_total": 406,
+    "non_fatal_rt_inc_published": 1238.38
+   },
+   {
+    "year": "2020",
+    "non_fatal_total": 323683,
+    "non_fatal_male": 187579,
+    "non_fatal_female": 136104,
+    "female_share_pct": 42.05,
+    "fatal_total": 776,
+    "serious_dge4_total": 169303,
+    "serious_dge4_female": 37191,
+    "serious_dge4_female_share_pct": 21.97,
+    "serious_fat_mi01_total": 491,
+    "non_fatal_rt_inc_published": 1413.27
+   },
+   {
+    "year": "2021",
+    "non_fatal_total": 272787,
+    "non_fatal_male": 190056,
+    "non_fatal_female": 82731,
+    "female_share_pct": 30.33,
+    "fatal_total": 601,
+    "serious_dge4_total": 203733,
+    "serious_dge4_female": 39257,
+    "serious_dge4_female_share_pct": 19.27,
+    "serious_fat_mi01_total": 511,
+    "non_fatal_rt_inc_published": 1209.49
+   },
+   {
+    "year": "2022",
+    "non_fatal_total": 330131,
+    "non_fatal_male": 209908,
+    "non_fatal_female": 120223,
+    "female_share_pct": 36.42,
+    "fatal_total": 469,
+    "serious_dge4_total": 215933,
+    "serious_dge4_female": 41216,
+    "serious_dge4_female_share_pct": 19.09,
+    "serious_fat_mi01_total": 424,
+    "non_fatal_rt_inc_published": 1429.18
+   },
+   {
+    "year": "2023",
+    "non_fatal_total": 268197,
+    "non_fatal_male": 194242,
+    "non_fatal_female": 73955,
+    "female_share_pct": 27.57,
+    "fatal_total": 473,
+    "serious_dge4_total": 218925,
+    "serious_dge4_female": 41944,
+    "serious_dge4_female_share_pct": 19.16,
+    "serious_fat_mi01_total": 442,
+    "non_fatal_rt_inc_published": 1137.39
+   },
+   {
+    "year": "2024",
+    "non_fatal_total": 262818,
+    "non_fatal_male": 190048,
+    "non_fatal_female": 72770,
+    "female_share_pct": 27.69,
+    "fatal_total": 482,
+    "serious_dge4_total": 217466,
+    "serious_dge4_female": 43421,
+    "serious_dge4_female_share_pct": 19.97,
+    "serious_fat_mi01_total": 453,
+    "non_fatal_rt_inc_published": 1098.17
+   }
+  ],
+  "ratio_nonfatal_ina2025_over_esaw2024": 2.29,
+  "ratio_fatal_ina2025_over_esaw2024": 2.54,
+  "updated_nonfatal": "2026-10-21T23:00:00+0200",
+  "updated_fatal": "2026-10-21T23:00:00+0200",
+  "updated_mi01": "2026-09-25T11:00:00+0200",
+  "nonfatal_change_2008_2024_pct": -47.79,
+  "fatal_change_2008_2024_pct": -38.21,
+  "dge4_change_2008_2024_pct": -45.59,
+  "female_share_2008_pct": 22.54,
+  "female_share_2024_pct": 27.69,
+  "dge4_female_share_2024_pct": 19.97
+ },
+ "monthly_series": {
+  "2025": {
+   "01": {
+    "cases": 46691,
+    "in_month": 41708,
+    "late": 4983,
+    "deaths": 89,
+    "sector_nd": 17163,
+    "female": 17868,
+    "male": 28823,
+    "mode_N": 38642,
+    "mode_S": 8049
+   },
+   "02": {
+    "cases": 48182,
+    "in_month": 43014,
+    "late": 5168,
+    "deaths": 91,
+    "sector_nd": 19169,
+    "female": 17790,
+    "male": 30392,
+    "mode_N": 40883,
+    "mode_S": 7299
+   },
+   "03": {
+    "cases": 53885,
+    "in_month": 48175,
+    "late": 5709,
+    "deaths": 102,
+    "sector_nd": 21318,
+    "female": 19841,
+    "male": 34044,
+    "mode_N": 45290,
+    "mode_S": 8595
+   },
+   "04": {
+    "cases": 48519,
+    "in_month": 43798,
+    "late": 4721,
+    "deaths": 84,
+    "sector_nd": 18189,
+    "female": 17897,
+    "male": 30622,
+    "mode_N": 40493,
+    "mode_S": 8026
+   },
+   "05": {
+    "cases": 57001,
+    "in_month": 50710,
+    "late": 6289,
+    "deaths": 98,
+    "sector_nd": 22798,
+    "female": 20885,
+    "male": 36116,
+    "mode_N": 47631,
+    "mode_S": 9370
+   },
+   "06": {
+    "cases": 50119,
+    "in_month": 45274,
+    "late": 4845,
+    "deaths": 112,
+    "sector_nd": 14420,
+    "female": 16917,
+    "male": 33202,
+    "mode_N": 40687,
+    "mode_S": 9432
+   },
+   "07": {
+    "cases": 49735,
+    "in_month": 45546,
+    "late": 4189,
+    "deaths": 102,
+    "sector_nd": 11657,
+    "female": 15755,
+    "male": 33980,
+    "mode_N": 40019,
+    "mode_S": 9716
+   },
+   "08": {
+    "cases": 34587,
+    "in_month": 30035,
+    "late": 4551,
+    "deaths": 70,
+    "sector_nd": 9256,
+    "female": 12005,
+    "male": 22582,
+    "mode_N": 28475,
+    "mode_S": 6112
+   },
+   "09": {
+    "cases": 52461,
+    "in_month": 47241,
+    "late": 5220,
+    "deaths": 78,
+    "sector_nd": 19360,
+    "female": 18832,
+    "male": 33629,
+    "mode_N": 43180,
+    "mode_S": 9281
+   },
+   "10": {
+    "cases": 56161,
+    "in_month": 56161,
+    "late": 0,
+    "deaths": 70,
+    "sector_nd": 31130,
+    "female": 20965,
+    "male": 35196,
+    "mode_N": 48240,
+    "mode_S": 7921
+   }
+  },
+  "2026": {
+   "01": {
+    "cases": 47428,
+    "in_month": 41840,
+    "late": 5588,
+    "deaths": 77,
+    "sector_nd": 17552,
+    "female": 18335,
+    "male": 29093,
+    "mode_N": 38650,
+    "mode_S": 8778
+   },
+   "02": {
+    "cases": 50573,
+    "in_month": 44608,
+    "late": 5965,
+    "deaths": 90,
+    "sector_nd": 19646,
+    "female": 18937,
+    "male": 31636,
+    "mode_N": 42283,
+    "mode_S": 8290
+   },
+   "03": {
+    "cases": 58356,
+    "in_month": 52614,
+    "late": 5741,
+    "deaths": 97,
+    "sector_nd": 23395,
+    "female": 21541,
+    "male": 36815,
+    "mode_N": 48911,
+    "mode_S": 9445
+   },
+   "04": {
+    "cases": 53847,
+    "in_month": 48415,
+    "late": 5432,
+    "deaths": 107,
+    "sector_nd": 20708,
+    "female": 19690,
+    "male": 34157,
+    "mode_N": 44657,
+    "mode_S": 9190
+   },
+   "05": {
+    "cases": 58137,
+    "in_month": 51394,
+    "late": 6743,
+    "deaths": 101,
+    "sector_nd": 23196,
+    "female": 21736,
+    "male": 36401,
+    "mode_N": 48170,
+    "mode_S": 9967
+   },
+   "06": {
+    "cases": 52245,
+    "in_month": 47313,
+    "late": 4931,
+    "deaths": 110,
+    "sector_nd": 15134,
+    "female": 17829,
+    "male": 34416,
+    "mode_N": 42417,
+    "mode_S": 9828
+   },
+   "07": {
+    "cases": 51841,
+    "in_month": 47631,
+    "late": 4210,
+    "deaths": 107,
+    "sector_nd": 12650,
+    "female": 16524,
+    "male": 35317,
+    "mode_N": 42095,
+    "mode_S": 9746
+   },
+   "08": {
+    "cases": 36780,
+    "in_month": 32676,
+    "late": 4104,
+    "deaths": 86,
+    "sector_nd": 10248,
+    "female": 12817,
+    "male": 23963,
+    "mode_N": 30511,
+    "mode_S": 6269
+   },
+   "09": {
+    "cases": 54549,
+    "in_month": 48777,
+    "late": 5772,
+    "deaths": 94,
+    "sector_nd": 21638,
+    "female": 19597,
+    "male": 34952,
+    "mode_N": 45083,
+    "mode_S": 9466
+   },
+   "10": {
+    "cases": 55130,
+    "in_month": 55130,
+    "late": 0,
+    "deaths": 82,
+    "sector_nd": 32161,
+    "female": 20975,
+    "male": 34155,
+    "mode_N": 47670,
+    "mode_S": 7460
+   }
+  }
+ },
+ "snapshot_revision": {
+  "2025": {
+   "sep_snapshot_ytd": 435883,
+   "oct_snapshot_ytd": 497341,
+   "ytd_increment": 61458,
+   "oct_single_month": 56161,
+   "backfill_to_prior_months": 5297,
+   "backfill_share_of_increment_pct": 8.62,
+   "zip_backfill_jan_sep_protocol_oct": 5464,
+   "zip_minus_snapshot": 167,
+   "sep_single_snapshot": 47332,
+   "sep_single_zip_inmonth": 47241,
+   "sep_diff": 91,
+   "sep_month_total": 52461,
+   "sep_late_to_oct_zip": 5220,
+   "sep_late_to_oct_snapshot": 5129,
+   "jan_aug_snapshot_increment": 168,
+   "jan_aug_zip_backfill": 244,
+   "jan_aug_diff": 76,
+   "zip_backfill_by_accident_month": {
+    "01": 10,
+    "02": 9,
+    "03": 13,
+    "04": 14,
+    "05": 27,
+    "06": 22,
+    "07": 55,
+    "08": 94,
+    "09": 5220
+   },
+   "zip_protocol_oct_by_accident_month": {
+    "01": 10,
+    "02": 9,
+    "03": 13,
+    "04": 14,
+    "05": 27,
+    "06": 22,
+    "07": 55,
+    "08": 94,
+    "09": 5220,
+    "10": 56161
+   },
+   "oct_snapshot_jan_sep": 441180
+  },
+  "2026": {
+   "sep_snapshot_ytd": 457879,
+   "oct_snapshot_ytd": 518886,
+   "ytd_increment": 61007,
+   "oct_single_month": 55130,
+   "backfill_to_prior_months": 5877,
+   "backfill_share_of_increment_pct": 9.63,
+   "zip_backfill_jan_sep_protocol_oct": 6064,
+   "zip_minus_snapshot": 187,
+   "sep_single_snapshot": 48874,
+   "sep_single_zip_inmonth": 48777,
+   "sep_diff": 97,
+   "sep_month_total": 54549,
+   "sep_late_to_oct_zip": 5772,
+   "sep_late_to_oct_snapshot": 5675,
+   "jan_aug_snapshot_increment": 202,
+   "jan_aug_zip_backfill": 292,
+   "jan_aug_diff": 90,
+   "zip_backfill_by_accident_month": {
+    "01": 14,
+    "02": 7,
+    "03": 15,
+    "04": 17,
+    "05": 24,
+    "06": 40,
+    "07": 65,
+    "08": 110,
+    "09": 5772
+   },
+   "zip_protocol_oct_by_accident_month": {
+    "01": 14,
+    "02": 7,
+    "03": 15,
+    "04": 17,
+    "05": 24,
+    "06": 40,
+    "07": 65,
+    "08": 110,
+    "09": 5772,
+    "10": 55130
+   },
+   "oct_snapshot_jan_sep": 463756
+  }
+ },
+ "lags": {
+  "overall": {
+   "2025": {
+    "n": 497341,
+    "min": -1389,
+    "median": 2,
+    "p90": 6,
+    "p99": 22,
+    "max": 293,
+    "neg": 6,
+    "zero": 33008,
+    "same_day_share_pct": 6.64,
+    "gt365": 0,
+    "inmonth": 451662,
+    "late": 45675,
+    "inmonth_share_pct": 90.82,
+    "late_share_pct": 9.18
+   },
+   "2026": {
+    "n": 518886,
+    "min": -364,
+    "median": 2,
+    "p90": 6,
+    "p99": 22,
+    "max": 296,
+    "neg": 7,
+    "zero": 33522,
+    "same_day_share_pct": 6.46,
+    "gt365": 0,
+    "inmonth": 470398,
+    "late": 48486,
+    "inmonth_share_pct": 90.66,
+    "late_share_pct": 9.34
+   }
+  },
+  "monthly": {
+   "2025": {
+    "01": {
+     "n": 46691,
+     "min": 0,
+     "median": 2,
+     "p90": 6,
+     "p99": 30,
+     "max": 293,
+     "neg": 0,
+     "zero": 2929,
+     "same_day_share_pct": 6.27,
+     "gt365": 0,
+     "inmonth": 41708,
+     "late": 4983,
+     "inmonth_share_pct": 89.33,
+     "late_share_pct": 10.67
+    },
+    "02": {
+     "n": 48182,
+     "min": 0,
+     "median": 2,
+     "p90": 6,
+     "p99": 26,
+     "max": 261,
+     "neg": 0,
+     "zero": 3172,
+     "same_day_share_pct": 6.58,
+     "gt365": 0,
+     "inmonth": 43014,
+     "late": 5168,
+     "inmonth_share_pct": 89.27,
+     "late_share_pct": 10.73
+    },
+    "03": {
+     "n": 53885,
+     "min": -424,
+     "median": 2,
+     "p90": 6,
+     "p99": 26,
+     "max": 226,
+     "neg": 1,
+     "zero": 3314,
+     "same_day_share_pct": 6.15,
+     "gt365": 0,
+     "inmonth": 48175,
+     "late": 5709,
+     "inmonth_share_pct": 89.4,
+     "late_share_pct": 10.59
+    },
+    "04": {
+     "n": 48519,
+     "min": 0,
+     "median": 2,
+     "p90": 6,
+     "p99": 25,
+     "max": 207,
+     "neg": 0,
+     "zero": 3214,
+     "same_day_share_pct": 6.62,
+     "gt365": 0,
+     "inmonth": 43798,
+     "late": 4721,
+     "inmonth_share_pct": 90.27,
+     "late_share_pct": 9.73
+    },
+    "05": {
+     "n": 57001,
+     "min": -415,
+     "median": 2,
+     "p90": 6,
+     "p99": 27,
+     "max": 173,
+     "neg": 2,
+     "zero": 3465,
+     "same_day_share_pct": 6.08,
+     "gt365": 0,
+     "inmonth": 50710,
+     "late": 6289,
+     "inmonth_share_pct": 88.96,
+     "late_share_pct": 11.03
+    },
+    "06": {
+     "n": 50119,
+     "min": 0,
+     "median": 2,
+     "p90": 5,
+     "p99": 27,
+     "max": 136,
+     "neg": 0,
+     "zero": 3564,
+     "same_day_share_pct": 7.11,
+     "gt365": 0,
+     "inmonth": 45274,
+     "late": 4845,
+     "inmonth_share_pct": 90.33,
+     "late_share_pct": 9.67
+    },
+    "07": {
+     "n": 49735,
+     "min": -4,
+     "median": 2,
+     "p90": 6,
+     "p99": 22,
+     "max": 122,
+     "neg": 1,
+     "zero": 3412,
+     "same_day_share_pct": 6.86,
+     "gt365": 0,
+     "inmonth": 45546,
+     "late": 4189,
+     "inmonth_share_pct": 91.58,
+     "late_share_pct": 8.42
+    },
+    "08": {
+     "n": 34587,
+     "min": -1389,
+     "median": 2,
+     "p90": 6,
+     "p99": 26,
+     "max": 84,
+     "neg": 1,
+     "zero": 2275,
+     "same_day_share_pct": 6.58,
+     "gt365": 0,
+     "inmonth": 30035,
+     "late": 4551,
+     "inmonth_share_pct": 86.84,
+     "late_share_pct": 13.16
+    },
+    "09": {
+     "n": 52461,
+     "min": 0,
+     "median": 2,
+     "p90": 5,
+     "p99": 18,
+     "max": 60,
+     "neg": 0,
+     "zero": 3595,
+     "same_day_share_pct": 6.85,
+     "gt365": 0,
+     "inmonth": 47241,
+     "late": 5220,
+     "inmonth_share_pct": 90.05,
+     "late_share_pct": 9.95
+    },
+    "10": {
+     "n": 56161,
+     "min": -7,
+     "median": 2,
+     "p90": 5,
+     "p99": 13,
+     "max": 30,
+     "neg": 1,
+     "zero": 4068,
+     "same_day_share_pct": 7.24,
+     "gt365": 0,
+     "inmonth": 56161,
+     "late": 0,
+     "inmonth_share_pct": 100.0,
+     "late_share_pct": 0.0
+    }
+   },
+   "2026": {
+    "01": {
+     "n": 47428,
+     "min": -6,
+     "median": 2,
+     "p90": 6,
+     "p99": 28,
+     "max": 296,
+     "neg": 1,
+     "zero": 2892,
+     "same_day_share_pct": 6.1,
+     "gt365": 0,
+     "inmonth": 41840,
+     "late": 5588,
+     "inmonth_share_pct": 88.22,
+     "late_share_pct": 11.78
+    },
+    "02": {
+     "n": 50573,
+     "min": 0,
+     "median": 2,
+     "p90": 6,
+     "p99": 26,
+     "max": 258,
+     "neg": 0,
+     "zero": 3192,
+     "same_day_share_pct": 6.31,
+     "gt365": 0,
+     "inmonth": 44608,
+     "late": 5965,
+     "inmonth_share_pct": 88.21,
+     "late_share_pct": 11.79
+    },
+    "03": {
+     "n": 58356,
+     "min": -364,
+     "median": 2,
+     "p90": 6,
+     "p99": 23,
+     "max": 231,
+     "neg": 2,
+     "zero": 3517,
+     "same_day_share_pct": 6.03,
+     "gt365": 0,
+     "inmonth": 52614,
+     "late": 5741,
+     "inmonth_share_pct": 90.16,
+     "late_share_pct": 9.84
+    },
+    "04": {
+     "n": 53847,
+     "min": 0,
+     "median": 2,
+     "p90": 6,
+     "p99": 22,
+     "max": 200,
+     "neg": 0,
+     "zero": 3070,
+     "same_day_share_pct": 5.7,
+     "gt365": 0,
+     "inmonth": 48415,
+     "late": 5432,
+     "inmonth_share_pct": 89.91,
+     "late_share_pct": 10.09
+    },
+    "05": {
+     "n": 58137,
+     "min": -8,
+     "median": 2,
+     "p90": 6,
+     "p99": 23,
+     "max": 173,
+     "neg": 2,
+     "zero": 3330,
+     "same_day_share_pct": 5.73,
+     "gt365": 0,
+     "inmonth": 51394,
+     "late": 6743,
+     "inmonth_share_pct": 88.4,
+     "late_share_pct": 11.6
+    },
+    "06": {
+     "n": 52245,
+     "min": -111,
+     "median": 2,
+     "p90": 6,
+     "p99": 24,
+     "max": 147,
+     "neg": 1,
+     "zero": 3573,
+     "same_day_share_pct": 6.84,
+     "gt365": 0,
+     "inmonth": 47313,
+     "late": 4931,
+     "inmonth_share_pct": 90.56,
+     "late_share_pct": 9.44
+    },
+    "07": {
+     "n": 51841,
+     "min": -7,
+     "median": 2,
+     "p90": 5,
+     "p99": 25,
+     "max": 118,
+     "neg": 1,
+     "zero": 3745,
+     "same_day_share_pct": 7.22,
+     "gt365": 0,
+     "inmonth": 47631,
+     "late": 4210,
+     "inmonth_share_pct": 91.88,
+     "late_share_pct": 8.12
+    },
+    "08": {
+     "n": 36780,
+     "min": 0,
+     "median": 2,
+     "p90": 6,
+     "p99": 24,
+     "max": 86,
+     "neg": 0,
+     "zero": 2522,
+     "same_day_share_pct": 6.86,
+     "gt365": 0,
+     "inmonth": 32676,
+     "late": 4104,
+     "inmonth_share_pct": 88.84,
+     "late_share_pct": 11.16
+    },
+    "09": {
+     "n": 54549,
+     "min": 0,
+     "median": 2,
+     "p90": 6,
+     "p99": 18,
+     "max": 56,
+     "neg": 0,
+     "zero": 3676,
+     "same_day_share_pct": 6.74,
+     "gt365": 0,
+     "inmonth": 48777,
+     "late": 5772,
+     "inmonth_share_pct": 89.42,
+     "late_share_pct": 10.58
+    },
+    "10": {
+     "n": 55130,
+     "min": 0,
+     "median": 2,
+     "p90": 5,
+     "p99": 12,
+     "max": 28,
+     "neg": 0,
+     "zero": 4005,
+     "same_day_share_pct": 7.26,
+     "gt365": 0,
+     "inmonth": 55130,
+     "late": 0,
+     "inmonth_share_pct": 100.0,
+     "late_share_pct": 0.0
+    }
+   }
+  },
+  "region": {
+   "Abruzzo": {
+    "2025": {
+     "n": 10033,
+     "min": 0,
+     "median": 2,
+     "p90": 6,
+     "p99": 24,
+     "max": 259,
+     "neg": 0,
+     "zero": 264,
+     "same_day_share_pct": 2.63,
+     "gt365": 0,
+     "late": 1014,
+     "late_share_pct": 10.11
+    },
+    "2026": {
+     "n": 10368,
+     "min": 0,
+     "median": 3,
+     "p90": 7,
+     "p99": 34,
+     "max": 258,
+     "neg": 0,
+     "zero": 176,
+     "same_day_share_pct": 1.7,
+     "gt365": 0,
+     "late": 1243,
+     "late_share_pct": 11.99
+    }
+   },
+   "Basilicata": {
+    "2025": {
+     "n": 3265,
+     "min": 0,
+     "median": 2,
+     "p90": 6,
+     "p99": 23,
+     "max": 147,
+     "neg": 0,
+     "zero": 267,
+     "same_day_share_pct": 8.18,
+     "gt365": 0,
+     "late": 314,
+     "late_share_pct": 9.62
+    },
+    "2026": {
+     "n": 3368,
+     "min": 0,
+     "median": 2,
+     "p90": 5,
+     "p99": 20,
+     "max": 147,
+     "neg": 0,
+     "zero": 242,
+     "same_day_share_pct": 7.19,
+     "gt365": 0,
+     "late": 270,
+     "late_share_pct": 8.02
+    }
+   },
+   "Calabria": {
+    "2025": {
+     "n": 7410,
+     "min": 0,
+     "median": 3,
+     "p90": 7,
+     "p99": 28,
+     "max": 232,
+     "neg": 0,
+     "zero": 210,
+     "same_day_share_pct": 2.83,
+     "gt365": 0,
+     "late": 890,
+     "late_share_pct": 12.01
+    },
+    "2026": {
+     "n": 7700,
+     "min": 0,
+     "median": 3,
+     "p90": 7,
+     "p99": 28,
+     "max": 111,
+     "neg": 0,
+     "zero": 181,
+     "same_day_share_pct": 2.35,
+     "gt365": 0,
+     "late": 937,
+     "late_share_pct": 12.17
+    }
+   },
+   "Campania": {
+    "2025": {
+     "n": 17695,
+     "min": -48,
+     "median": 3,
+     "p90": 7,
+     "p99": 37,
+     "max": 244,
+     "neg": 1,
+     "zero": 562,
+     "same_day_share_pct": 3.18,
+     "gt365": 0,
+     "late": 2162,
+     "late_share_pct": 12.22
+    },
+    "2026": {
+     "n": 18390,
+     "min": 0,
+     "median": 3,
+     "p90": 7,
+     "p99": 33,
+     "max": 259,
+     "neg": 0,
+     "zero": 631,
+     "same_day_share_pct": 3.43,
+     "gt365": 0,
+     "late": 2190,
+     "late_share_pct": 11.91
+    }
+   },
+   "Emilia Romagna": {
+    "2025": {
+     "n": 63908,
+     "min": 0,
+     "median": 2,
+     "p90": 6,
+     "p99": 23,
+     "max": 226,
+     "neg": 0,
+     "zero": 1522,
+     "same_day_share_pct": 2.38,
+     "gt365": 0,
+     "late": 6515,
+     "late_share_pct": 10.19
+    },
+    "2026": {
+     "n": 67906,
+     "min": -6,
+     "median": 2,
+     "p90": 6,
+     "p99": 20,
+     "max": 262,
+     "neg": 1,
+     "zero": 1502,
+     "same_day_share_pct": 2.21,
+     "gt365": 0,
+     "late": 6746,
+     "late_share_pct": 9.93
+    }
+   },
+   "Friuli Venezia Giulia": {
+    "2025": {
+     "n": 13091,
+     "min": 0,
+     "median": 2,
+     "p90": 5,
+     "p99": 32,
+     "max": 285,
+     "neg": 0,
+     "zero": 1373,
+     "same_day_share_pct": 10.49,
+     "gt365": 0,
+     "late": 1167,
+     "late_share_pct": 8.91
+    },
+    "2026": {
+     "n": 13410,
+     "min": 0,
+     "median": 2,
+     "p90": 5,
+     "p99": 27,
+     "max": 296,
+     "neg": 0,
+     "zero": 1488,
+     "same_day_share_pct": 11.1,
+     "gt365": 0,
+     "late": 1082,
+     "late_share_pct": 8.07
+    }
+   },
+   "Lazio": {
+    "2025": {
+     "n": 36745,
+     "min": 0,
+     "median": 2,
+     "p90": 6,
+     "p99": 26,
+     "max": 243,
+     "neg": 0,
+     "zero": 3883,
+     "same_day_share_pct": 10.57,
+     "gt365": 0,
+     "late": 3357,
+     "late_share_pct": 9.14
+    },
+    "2026": {
+     "n": 39087,
+     "min": 0,
+     "median": 2,
+     "p90": 6,
+     "p99": 25,
+     "max": 281,
+     "neg": 0,
+     "zero": 4184,
+     "same_day_share_pct": 10.7,
+     "gt365": 0,
+     "late": 3611,
+     "late_share_pct": 9.24
+    }
+   },
+   "Liguria": {
+    "2025": {
+     "n": 15640,
+     "min": 0,
+     "median": 2,
+     "p90": 7,
+     "p99": 22,
+     "max": 237,
+     "neg": 0,
+     "zero": 1028,
+     "same_day_share_pct": 6.57,
+     "gt365": 0,
+     "late": 1631,
+     "late_share_pct": 10.43
+    },
+    "2026": {
+     "n": 16108,
+     "min": 0,
+     "median": 2,
+     "p90": 7,
+     "p99": 21,
+     "max": 276,
+     "neg": 0,
+     "zero": 860,
+     "same_day_share_pct": 5.34,
+     "gt365": 0,
+     "late": 1696,
+     "late_share_pct": 10.53
+    }
+   },
+   "Lombardia": {
+    "2025": {
+     "n": 91719,
+     "min": -1389,
+     "median": 2,
+     "p90": 6,
+     "p99": 20,
+     "max": 293,
+     "neg": 2,
+     "zero": 6700,
+     "same_day_share_pct": 7.3,
+     "gt365": 0,
+     "late": 8114,
+     "late_share_pct": 8.85
+    },
+    "2026": {
+     "n": 96802,
+     "min": -111,
+     "median": 2,
+     "p90": 5,
+     "p99": 20,
+     "max": 242,
+     "neg": 3,
+     "zero": 7154,
+     "same_day_share_pct": 7.39,
+     "gt365": 0,
+     "late": 8665,
+     "late_share_pct": 8.95
+    }
+   },
+   "Marche": {
+    "2025": {
+     "n": 14146,
+     "min": 0,
+     "median": 2,
+     "p90": 6,
+     "p99": 27,
+     "max": 210,
+     "neg": 0,
+     "zero": 560,
+     "same_day_share_pct": 3.96,
+     "gt365": 0,
+     "late": 1400,
+     "late_share_pct": 9.9
+    },
+    "2026": {
+     "n": 14253,
+     "min": 0,
+     "median": 3,
+     "p90": 7,
+     "p99": 26,
+     "max": 265,
+     "neg": 0,
+     "zero": 437,
+     "same_day_share_pct": 3.07,
+     "gt365": 0,
+     "late": 1635,
+     "late_share_pct": 11.47
+    }
+   },
+   "Molise": {
+    "2025": {
+     "n": 1472,
+     "min": 0,
+     "median": 2,
+     "p90": 5,
+     "p99": 19,
+     "max": 69,
+     "neg": 0,
+     "zero": 24,
+     "same_day_share_pct": 1.63,
+     "gt365": 0,
+     "late": 124,
+     "late_share_pct": 8.42
+    },
+    "2026": {
+     "n": 1529,
+     "min": 0,
+     "median": 2,
+     "p90": 6,
+     "p99": 19,
+     "max": 60,
+     "neg": 0,
+     "zero": 33,
+     "same_day_share_pct": 2.16,
+     "gt365": 0,
+     "late": 141,
+     "late_share_pct": 9.22
+    }
+   },
+   "Piemonte": {
+    "2025": {
+     "n": 36289,
+     "min": -7,
+     "median": 2,
+     "p90": 5,
+     "p99": 18,
+     "max": 247,
+     "neg": 1,
+     "zero": 3748,
+     "same_day_share_pct": 10.33,
+     "gt365": 0,
+     "late": 2730,
+     "late_share_pct": 7.52
+    },
+    "2026": {
+     "n": 38084,
+     "min": 0,
+     "median": 2,
+     "p90": 5,
+     "p99": 16,
+     "max": 276,
+     "neg": 0,
+     "zero": 3495,
+     "same_day_share_pct": 9.18,
+     "gt365": 0,
+     "late": 2853,
+     "late_share_pct": 7.49
+    }
+   },
+   "Puglia": {
+    "2025": {
+     "n": 23404,
+     "min": 0,
+     "median": 2,
+     "p90": 5,
+     "p99": 18,
+     "max": 212,
+     "neg": 0,
+     "zero": 1826,
+     "same_day_share_pct": 7.8,
+     "gt365": 0,
+     "late": 1804,
+     "late_share_pct": 7.71
+    },
+    "2026": {
+     "n": 24371,
+     "min": 0,
+     "median": 1,
+     "p90": 5,
+     "p99": 18,
+     "max": 208,
+     "neg": 0,
+     "zero": 2037,
+     "same_day_share_pct": 8.36,
+     "gt365": 0,
+     "late": 1771,
+     "late_share_pct": 7.27
+    }
+   },
+   "Sardegna": {
+    "2025": {
+     "n": 10258,
+     "min": 0,
+     "median": 2,
+     "p90": 7,
+     "p99": 27,
+     "max": 230,
+     "neg": 0,
+     "zero": 1196,
+     "same_day_share_pct": 11.66,
+     "gt365": 0,
+     "late": 1058,
+     "late_share_pct": 10.31
+    },
+    "2026": {
+     "n": 10864,
+     "min": 0,
+     "median": 2,
+     "p90": 6,
+     "p99": 28,
+     "max": 227,
+     "neg": 0,
+     "zero": 1200,
+     "same_day_share_pct": 11.05,
+     "gt365": 0,
+     "late": 1002,
+     "late_share_pct": 9.22
+    }
+   },
+   "Sicilia": {
+    "2025": {
+     "n": 22659,
+     "min": 0,
+     "median": 2,
+     "p90": 6,
+     "p99": 24,
+     "max": 279,
+     "neg": 0,
+     "zero": 2027,
+     "same_day_share_pct": 8.95,
+     "gt365": 0,
+     "late": 2142,
+     "late_share_pct": 9.45
+    },
+    "2026": {
+     "n": 24350,
+     "min": 0,
+     "median": 2,
+     "p90": 6,
+     "p99": 22,
+     "max": 265,
+     "neg": 0,
+     "zero": 2313,
+     "same_day_share_pct": 9.5,
+     "gt365": 0,
+     "late": 2170,
+     "late_share_pct": 8.91
+    }
+   },
+   "Toscana": {
+    "2025": {
+     "n": 39139,
+     "min": 0,
+     "median": 2,
+     "p90": 6,
+     "p99": 22,
+     "max": 261,
+     "neg": 0,
+     "zero": 4164,
+     "same_day_share_pct": 10.64,
+     "gt365": 0,
+     "late": 3268,
+     "late_share_pct": 8.35
+    },
+    "2026": {
+     "n": 40513,
+     "min": -7,
+     "median": 2,
+     "p90": 6,
+     "p99": 21,
+     "max": 230,
+     "neg": 1,
+     "zero": 4259,
+     "same_day_share_pct": 10.51,
+     "gt365": 0,
+     "late": 3446,
+     "late_share_pct": 8.51
+    }
+   },
+   "Trentino Alto Adige": {
+    "2025": {
+     "n": 20683,
+     "min": -4,
+     "median": 2,
+     "p90": 5,
+     "p99": 25,
+     "max": 265,
+     "neg": 1,
+     "zero": 1301,
+     "same_day_share_pct": 6.29,
+     "gt365": 0,
+     "late": 1672,
+     "late_share_pct": 8.08
+    },
+    "2026": {
+     "n": 20413,
+     "min": -364,
+     "median": 2,
+     "p90": 5,
+     "p99": 22,
+     "max": 253,
+     "neg": 1,
+     "zero": 1241,
+     "same_day_share_pct": 6.08,
+     "gt365": 0,
+     "late": 1848,
+     "late_share_pct": 9.05
+    }
+   },
+   "Umbria": {
+    "2025": {
+     "n": 8559,
+     "min": 0,
+     "median": 2,
+     "p90": 6,
+     "p99": 21,
+     "max": 264,
+     "neg": 0,
+     "zero": 729,
+     "same_day_share_pct": 8.52,
+     "gt365": 0,
+     "late": 753,
+     "late_share_pct": 8.8
+    },
+    "2026": {
+     "n": 8986,
+     "min": 0,
+     "median": 2,
+     "p90": 6,
+     "p99": 28,
+     "max": 275,
+     "neg": 0,
+     "zero": 750,
+     "same_day_share_pct": 8.35,
+     "gt365": 0,
+     "late": 872,
+     "late_share_pct": 9.7
+    }
+   },
+   "Valle D'Aosta": {
+    "2025": {
+     "n": 1174,
+     "min": 0,
+     "median": 2,
+     "p90": 5,
+     "p99": 22,
+     "max": 73,
+     "neg": 0,
+     "zero": 15,
+     "same_day_share_pct": 1.28,
+     "gt365": 0,
+     "late": 109,
+     "late_share_pct": 9.28
+    },
+    "2026": {
+     "n": 1235,
+     "min": 0,
+     "median": 2,
+     "p90": 6,
+     "p99": 25,
+     "max": 141,
+     "neg": 0,
+     "zero": 11,
+     "same_day_share_pct": 0.89,
+     "gt365": 0,
+     "late": 111,
+     "late_share_pct": 8.99
+    }
+   },
+   "Veneto": {
+    "2025": {
+     "n": 60052,
+     "min": -415,
+     "median": 2,
+     "p90": 6,
+     "p99": 18,
+     "max": 287,
+     "neg": 1,
+     "zero": 1609,
+     "same_day_share_pct": 2.68,
+     "gt365": 0,
+     "late": 5451,
+     "late_share_pct": 9.08
+    },
+    "2026": {
+     "n": 61149,
+     "min": -1,
+     "median": 2,
+     "p90": 6,
+     "p99": 20,
+     "max": 260,
+     "neg": 1,
+     "zero": 1328,
+     "same_day_share_pct": 2.17,
+     "gt365": 0,
+     "late": 6197,
+     "late_share_pct": 10.13
+    }
+   }
+  },
+  "cleaned_0_365": {
+   "2025": {
+    "n": 497335,
+    "min": 0,
+    "median": 2,
+    "p90": 6,
+    "p99": 22,
+    "max": 293,
+    "neg": 0,
+    "zero": 33008,
+    "same_day_share_pct": 6.64,
+    "gt365": 0,
+    "late_share_pct": 9.18
+   },
+   "2026": {
+    "n": 518879,
+    "min": 0,
+    "median": 2,
+    "p90": 6,
+    "p99": 22,
+    "max": 296,
+    "neg": 0,
+    "zero": 33522,
+    "same_day_share_pct": 6.46,
+    "gt365": 0,
+    "late_share_pct": 9.34
+   }
+  }
+ },
+ "nd": {
+  "national": {
+   "2025": {
+    "rows": 497341,
+    "rows_gestione_I": 392395,
+    "sector_nd": 184460,
+    "tariff_nd": 184465,
+    "group_nd": 205480,
+    "sector_nd_I": 79514,
+    "tariff_nd_I": 79519,
+    "group_nd_I": 100534,
+    "sector_nd_pct": 37.09,
+    "tariff_nd_pct": 37.09,
+    "group_nd_pct": 41.32,
+    "sector_nd_I_pct": 20.26,
+    "tariff_nd_I_pct": 20.27,
+    "group_nd_I_pct": 25.62,
+    "table_ND_tariff": 79519,
+    "table_ND_share_pct": 20.27
+   },
+   "2026": {
+    "rows": 518886,
+    "rows_gestione_I": 409937,
+    "sector_nd": 196328,
+    "tariff_nd": 196414,
+    "group_nd": 219278,
+    "sector_nd_I": 87379,
+    "tariff_nd_I": 87465,
+    "group_nd_I": 110329,
+    "sector_nd_pct": 37.84,
+    "tariff_nd_pct": 37.85,
+    "group_nd_pct": 42.26,
+    "sector_nd_I_pct": 21.32,
+    "tariff_nd_I_pct": 21.34,
+    "group_nd_I_pct": 26.91,
+    "table_ND_tariff": 87465,
+    "table_ND_share_pct": 21.34
+   }
+  },
+  "region": {
+   "Abruzzo": {
+    "2025": {
+     "n": 10033,
+     "oct": 1028,
+     "gest_I": 7504,
+     "late": 1014,
+     "late_share_pct": 10.11,
+     "deaths": 17,
+     "sector_nd": 3590,
+     "sector_nd_pct": 35.78,
+     "tariff_nd": 3540,
+     "tariff_nd_pct": 35.28,
+     "group_nd": 3841,
+     "group_nd_pct": 38.28,
+     "sector_nd_I_pct": 14.14,
+     "tariff_nd_I_pct": 13.47,
+     "group_nd_I_pct": 17.48,
+     "female": 3589,
+     "male": 6444,
+     "female_share_pct": 35.77,
+     "mode_N": 8600,
+     "mode_S": 1433,
+     "lag_median": 2,
+     "lag_p90": 6
+    },
+    "2026": {
+     "n": 10368,
+     "oct": 1022,
+     "gest_I": 7846,
+     "late": 1243,
+     "late_share_pct": 11.99,
+     "deaths": 15,
+     "sector_nd": 3665,
+     "sector_nd_pct": 35.35,
+     "tariff_nd": 3567,
+     "tariff_nd_pct": 34.4,
+     "group_nd": 3970,
+     "group_nd_pct": 38.29,
+     "sector_nd_I_pct": 14.57,
+     "tariff_nd_I_pct": 13.32,
+     "group_nd_I_pct": 18.46,
+     "female": 3687,
+     "male": 6681,
+     "female_share_pct": 35.56,
+     "mode_N": 8709,
+     "mode_S": 1659,
+     "lag_median": 3,
+     "lag_p90": 7
+    }
+   },
+   "Basilicata": {
+    "2025": {
+     "n": 3265,
+     "oct": 378,
+     "gest_I": 2179,
+     "late": 314,
+     "late_share_pct": 9.62,
+     "deaths": 14,
+     "sector_nd": 1532,
+     "sector_nd_pct": 46.92,
+     "tariff_nd": 1512,
+     "tariff_nd_pct": 46.31,
+     "group_nd": 1574,
+     "group_nd_pct": 48.21,
+     "sector_nd_I_pct": 20.47,
+     "tariff_nd_I_pct": 19.55,
+     "group_nd_I_pct": 22.4,
+     "female": 1159,
+     "male": 2106,
+     "female_share_pct": 35.5,
+     "mode_N": 2842,
+     "mode_S": 423,
+     "lag_median": 2,
+     "lag_p90": 6
+    },
+    "2026": {
+     "n": 3368,
+     "oct": 405,
+     "gest_I": 2222,
+     "late": 270,
+     "late_share_pct": 8.02,
+     "deaths": 14,
+     "sector_nd": 1625,
+     "sector_nd_pct": 48.25,
+     "tariff_nd": 1602,
+     "tariff_nd_pct": 47.57,
+     "group_nd": 1680,
+     "group_nd_pct": 49.88,
+     "sector_nd_I_pct": 21.56,
+     "tariff_nd_I_pct": 20.52,
+     "group_nd_I_pct": 24.03,
+     "female": 1235,
+     "male": 2133,
+     "female_share_pct": 36.67,
+     "mode_N": 2935,
+     "mode_S": 433,
+     "lag_median": 2,
+     "lag_p90": 5
+    }
+   },
+   "Calabria": {
+    "2025": {
+     "n": 7410,
+     "oct": 833,
+     "gest_I": 5301,
+     "late": 890,
+     "late_share_pct": 12.01,
+     "deaths": 19,
+     "sector_nd": 2742,
+     "sector_nd_pct": 37.0,
+     "tariff_nd": 2701,
+     "tariff_nd_pct": 36.45,
+     "group_nd": 3067,
+     "group_nd_pct": 41.39,
+     "sector_nd_I_pct": 11.94,
+     "tariff_nd_I_pct": 11.17,
+     "group_nd_I_pct": 18.07,
+     "female": 2547,
+     "male": 4863,
+     "female_share_pct": 34.37,
+     "mode_N": 6377,
+     "mode_S": 1033,
+     "lag_median": 3,
+     "lag_p90": 7
+    },
+    "2026": {
+     "n": 7700,
+     "oct": 793,
+     "gest_I": 5475,
+     "late": 937,
+     "late_share_pct": 12.17,
+     "deaths": 31,
+     "sector_nd": 2906,
+     "sector_nd_pct": 37.74,
+     "tariff_nd": 2844,
+     "tariff_nd_pct": 36.94,
+     "group_nd": 3205,
+     "group_nd_pct": 41.62,
+     "sector_nd_I_pct": 12.44,
+     "tariff_nd_I_pct": 11.31,
+     "group_nd_I_pct": 17.9,
+     "female": 2656,
+     "male": 5044,
+     "female_share_pct": 34.49,
+     "mode_N": 6577,
+     "mode_S": 1123,
+     "lag_median": 3,
+     "lag_p90": 7
+    }
+   },
+   "Campania": {
+    "2025": {
+     "n": 17695,
+     "oct": 2020,
+     "gest_I": 13112,
+     "late": 2162,
+     "late_share_pct": 12.22,
+     "deaths": 81,
+     "sector_nd": 6064,
+     "sector_nd_pct": 34.27,
+     "tariff_nd": 6002,
+     "tariff_nd_pct": 33.92,
+     "group_nd": 6807,
+     "group_nd_pct": 38.47,
+     "sector_nd_I_pct": 11.29,
+     "tariff_nd_I_pct": 10.82,
+     "group_nd_I_pct": 16.96,
+     "female": 5651,
+     "male": 12044,
+     "female_share_pct": 31.94,
+     "mode_N": 14538,
+     "mode_S": 3157,
+     "lag_median": 3,
+     "lag_p90": 7
+    },
+    "2026": {
+     "n": 18390,
+     "oct": 1862,
+     "gest_I": 13949,
+     "late": 2190,
+     "late_share_pct": 11.91,
+     "deaths": 77,
+     "sector_nd": 5992,
+     "sector_nd_pct": 32.58,
+     "tariff_nd": 5829,
+     "tariff_nd_pct": 31.7,
+     "group_nd": 6809,
+     "group_nd_pct": 37.03,
+     "sector_nd_I_pct": 11.12,
+     "tariff_nd_I_pct": 9.95,
+     "group_nd_I_pct": 16.98,
+     "female": 5765,
+     "male": 12625,
+     "female_share_pct": 31.35,
+     "mode_N": 15016,
+     "mode_S": 3374,
+     "lag_median": 3,
+     "lag_p90": 7
+    }
+   },
+   "Emilia Romagna": {
+    "2025": {
+     "n": 63908,
+     "oct": 7079,
+     "gest_I": 51844,
+     "late": 6515,
+     "late_share_pct": 10.19,
+     "deaths": 77,
+     "sector_nd": 22753,
+     "sector_nd_pct": 35.6,
+     "tariff_nd": 22585,
+     "tariff_nd_pct": 35.34,
+     "group_nd": 25835,
+     "group_nd_pct": 40.43,
+     "sector_nd_I_pct": 20.62,
+     "tariff_nd_I_pct": 20.29,
+     "group_nd_I_pct": 26.56,
+     "female": 23116,
+     "male": 40792,
+     "female_share_pct": 36.17,
+     "mode_N": 53902,
+     "mode_S": 10006,
+     "lag_median": 2,
+     "lag_p90": 6
+    },
+    "2026": {
+     "n": 67906,
+     "oct": 6977,
+     "gest_I": 54409,
+     "late": 6746,
+     "late_share_pct": 9.93,
+     "deaths": 82,
+     "sector_nd": 25969,
+     "sector_nd_pct": 38.24,
+     "tariff_nd": 25746,
+     "tariff_nd_pct": 37.91,
+     "group_nd": 29004,
+     "group_nd_pct": 42.71,
+     "sector_nd_I_pct": 22.92,
+     "tariff_nd_I_pct": 22.51,
+     "group_nd_I_pct": 28.5,
+     "female": 25033,
+     "male": 42873,
+     "female_share_pct": 36.86,
+     "mode_N": 56771,
+     "mode_S": 11135,
+     "lag_median": 2,
+     "lag_p90": 6
+    }
+   },
+   "Friuli Venezia Giulia": {
+    "2025": {
+     "n": 13091,
+     "oct": 1462,
+     "gest_I": 10474,
+     "late": 1167,
+     "late_share_pct": 8.91,
+     "deaths": 15,
+     "sector_nd": 4851,
+     "sector_nd_pct": 37.06,
+     "tariff_nd": 4873,
+     "tariff_nd_pct": 37.22,
+     "group_nd": 5485,
+     "group_nd_pct": 41.9,
+     "sector_nd_I_pct": 21.33,
+     "tariff_nd_I_pct": 21.54,
+     "group_nd_I_pct": 27.38,
+     "female": 4952,
+     "male": 8139,
+     "female_share_pct": 37.83,
+     "mode_N": 11345,
+     "mode_S": 1746,
+     "lag_median": 2,
+     "lag_p90": 5
+    },
+    "2026": {
+     "n": 13410,
+     "oct": 1384,
+     "gest_I": 10880,
+     "late": 1082,
+     "late_share_pct": 8.07,
+     "deaths": 11,
+     "sector_nd": 4936,
+     "sector_nd_pct": 36.81,
+     "tariff_nd": 4969,
+     "tariff_nd_pct": 37.05,
+     "group_nd": 5646,
+     "group_nd_pct": 42.1,
+     "sector_nd_I_pct": 22.11,
+     "tariff_nd_I_pct": 22.42,
+     "group_nd_I_pct": 28.64,
+     "female": 5081,
+     "male": 8329,
+     "female_share_pct": 37.89,
+     "mode_N": 11628,
+     "mode_S": 1782,
+     "lag_median": 2,
+     "lag_p90": 5
+    }
+   },
+   "Lazio": {
+    "2025": {
+     "n": 36745,
+     "oct": 4233,
+     "gest_I": 30362,
+     "late": 3357,
+     "late_share_pct": 9.14,
+     "deaths": 69,
+     "sector_nd": 13358,
+     "sector_nd_pct": 36.35,
+     "tariff_nd": 13034,
+     "tariff_nd_pct": 35.47,
+     "group_nd": 14608,
+     "group_nd_pct": 39.76,
+     "sector_nd_I_pct": 22.97,
+     "tariff_nd_I_pct": 21.91,
+     "group_nd_I_pct": 27.09,
+     "female": 14505,
+     "male": 22240,
+     "female_share_pct": 39.47,
+     "mode_N": 28227,
+     "mode_S": 8518,
+     "lag_median": 2,
+     "lag_p90": 6
+    },
+    "2026": {
+     "n": 39087,
+     "oct": 4223,
+     "gest_I": 32507,
+     "late": 3611,
+     "late_share_pct": 9.24,
+     "deaths": 88,
+     "sector_nd": 14729,
+     "sector_nd_pct": 37.68,
+     "tariff_nd": 14306,
+     "tariff_nd_pct": 36.6,
+     "group_nd": 16004,
+     "group_nd_pct": 40.94,
+     "sector_nd_I_pct": 25.07,
+     "tariff_nd_I_pct": 23.77,
+     "group_nd_I_pct": 28.99,
+     "female": 15643,
+     "male": 23444,
+     "female_share_pct": 40.02,
+     "mode_N": 30147,
+     "mode_S": 8940,
+     "lag_median": 2,
+     "lag_p90": 6
+    }
+   },
+   "Liguria": {
+    "2025": {
+     "n": 15640,
+     "oct": 1716,
+     "gest_I": 13109,
+     "late": 1631,
+     "late_share_pct": 10.43,
+     "deaths": 28,
+     "sector_nd": 4995,
+     "sector_nd_pct": 31.94,
+     "tariff_nd": 4944,
+     "tariff_nd_pct": 31.61,
+     "group_nd": 5718,
+     "group_nd_pct": 36.56,
+     "sector_nd_I_pct": 18.8,
+     "tariff_nd_I_pct": 18.41,
+     "group_nd_I_pct": 24.31,
+     "female": 5969,
+     "male": 9671,
+     "female_share_pct": 38.16,
+     "mode_N": 12578,
+     "mode_S": 3062,
+     "lag_median": 2,
+     "lag_p90": 7
+    },
+    "2026": {
+     "n": 16108,
+     "oct": 1637,
+     "gest_I": 13447,
+     "late": 1696,
+     "late_share_pct": 10.53,
+     "deaths": 28,
+     "sector_nd": 5323,
+     "sector_nd_pct": 33.05,
+     "tariff_nd": 5233,
+     "tariff_nd_pct": 32.49,
+     "group_nd": 6077,
+     "group_nd_pct": 37.73,
+     "sector_nd_I_pct": 19.8,
+     "tariff_nd_I_pct": 19.13,
+     "group_nd_I_pct": 25.4,
+     "female": 6056,
+     "male": 10052,
+     "female_share_pct": 37.6,
+     "mode_N": 12750,
+     "mode_S": 3358,
+     "lag_median": 2,
+     "lag_p90": 7
+    }
+   },
+   "Lombardia": {
+    "2025": {
+     "n": 91719,
+     "oct": 10982,
+     "gest_I": 72789,
+     "late": 8114,
+     "late_share_pct": 8.85,
+     "deaths": 128,
+     "sector_nd": 32805,
+     "sector_nd_pct": 35.77,
+     "tariff_nd": 33556,
+     "tariff_nd_pct": 36.59,
+     "group_nd": 38569,
+     "group_nd_pct": 42.05,
+     "sector_nd_I_pct": 19.06,
+     "tariff_nd_I_pct": 20.09,
+     "group_nd_I_pct": 26.98,
+     "female": 33085,
+     "male": 58634,
+     "female_share_pct": 36.07,
+     "mode_N": 75153,
+     "mode_S": 16566,
+     "lag_median": 2,
+     "lag_p90": 6
+    },
+    "2026": {
+     "n": 96802,
+     "oct": 10663,
+     "gest_I": 76806,
+     "late": 8665,
+     "late_share_pct": 8.95,
+     "deaths": 133,
+     "sector_nd": 35437,
+     "sector_nd_pct": 36.61,
+     "tariff_nd": 36395,
+     "tariff_nd_pct": 37.6,
+     "group_nd": 41808,
+     "group_nd_pct": 43.19,
+     "sector_nd_I_pct": 20.1,
+     "tariff_nd_I_pct": 21.35,
+     "group_nd_I_pct": 28.4,
+     "female": 35099,
+     "male": 61703,
+     "female_share_pct": 36.26,
+     "mode_N": 79609,
+     "mode_S": 17193,
+     "lag_median": 2,
+     "lag_p90": 5
+    }
+   },
+   "Marche": {
+    "2025": {
+     "n": 14146,
+     "oct": 1521,
+     "gest_I": 11199,
+     "late": 1400,
+     "late_share_pct": 9.9,
+     "deaths": 25,
+     "sector_nd": 5417,
+     "sector_nd_pct": 38.29,
+     "tariff_nd": 5034,
+     "tariff_nd_pct": 35.59,
+     "group_nd": 5658,
+     "group_nd_pct": 40.0,
+     "sector_nd_I_pct": 22.06,
+     "tariff_nd_I_pct": 18.64,
+     "group_nd_I_pct": 24.21,
+     "female": 4867,
+     "male": 9279,
+     "female_share_pct": 34.41,
+     "mode_N": 11854,
+     "mode_S": 2292,
+     "lag_median": 2,
+     "lag_p90": 6
+    },
+    "2026": {
+     "n": 14253,
+     "oct": 1426,
+     "gest_I": 11356,
+     "late": 1635,
+     "late_share_pct": 11.47,
+     "deaths": 21,
+     "sector_nd": 5090,
+     "sector_nd_pct": 35.71,
+     "tariff_nd": 5011,
+     "tariff_nd_pct": 35.16,
+     "group_nd": 5687,
+     "group_nd_pct": 39.9,
+     "sector_nd_I_pct": 19.31,
+     "tariff_nd_I_pct": 18.62,
+     "group_nd_I_pct": 24.57,
+     "female": 4951,
+     "male": 9302,
+     "female_share_pct": 34.74,
+     "mode_N": 11880,
+     "mode_S": 2373,
+     "lag_median": 3,
+     "lag_p90": 7
+    }
+   },
+   "Molise": {
+    "2025": {
+     "n": 1472,
+     "oct": 173,
+     "gest_I": 972,
+     "late": 124,
+     "late_share_pct": 8.42,
+     "deaths": 4,
+     "sector_nd": 692,
+     "sector_nd_pct": 47.01,
+     "tariff_nd": 683,
+     "tariff_nd_pct": 46.4,
+     "group_nd": 707,
+     "group_nd_pct": 48.03,
+     "sector_nd_I_pct": 19.75,
+     "tariff_nd_I_pct": 18.83,
+     "group_nd_I_pct": 21.3,
+     "female": 559,
+     "male": 913,
+     "female_share_pct": 37.98,
+     "mode_N": 1307,
+     "mode_S": 165,
+     "lag_median": 2,
+     "lag_p90": 5
+    },
+    "2026": {
+     "n": 1529,
+     "oct": 156,
+     "gest_I": 1009,
+     "late": 141,
+     "late_share_pct": 9.22,
+     "deaths": 4,
+     "sector_nd": 682,
+     "sector_nd_pct": 44.6,
+     "tariff_nd": 675,
+     "tariff_nd_pct": 44.15,
+     "group_nd": 722,
+     "group_nd_pct": 47.22,
+     "sector_nd_I_pct": 16.06,
+     "tariff_nd_I_pct": 15.36,
+     "group_nd_I_pct": 20.02,
+     "female": 543,
+     "male": 986,
+     "female_share_pct": 35.51,
+     "mode_N": 1326,
+     "mode_S": 203,
+     "lag_median": 2,
+     "lag_p90": 6
+    }
+   },
+   "Piemonte": {
+    "2025": {
+     "n": 36289,
+     "oct": 4223,
+     "gest_I": 26892,
+     "late": 2730,
+     "late_share_pct": 7.52,
+     "deaths": 73,
+     "sector_nd": 14004,
+     "sector_nd_pct": 38.59,
+     "tariff_nd": 14118,
+     "tariff_nd_pct": 38.9,
+     "group_nd": 15615,
+     "group_nd_pct": 43.03,
+     "sector_nd_I_pct": 17.13,
+     "tariff_nd_I_pct": 17.56,
+     "group_nd_I_pct": 23.12,
+     "female": 14383,
+     "male": 21906,
+     "female_share_pct": 39.63,
+     "mode_N": 29408,
+     "mode_S": 6881,
+     "lag_median": 2,
+     "lag_p90": 5
+    },
+    "2026": {
+     "n": 38084,
+     "oct": 4251,
+     "gest_I": 28499,
+     "late": 2853,
+     "late_share_pct": 7.49,
+     "deaths": 83,
+     "sector_nd": 14871,
+     "sector_nd_pct": 39.05,
+     "tariff_nd": 14969,
+     "tariff_nd_pct": 39.31,
+     "group_nd": 16638,
+     "group_nd_pct": 43.69,
+     "sector_nd_I_pct": 18.55,
+     "tariff_nd_I_pct": 18.89,
+     "group_nd_I_pct": 24.75,
+     "female": 15126,
+     "male": 22958,
+     "female_share_pct": 39.72,
+     "mode_N": 30825,
+     "mode_S": 7259,
+     "lag_median": 2,
+     "lag_p90": 5
+    }
+   },
+   "Puglia": {
+    "2025": {
+     "n": 23404,
+     "oct": 2552,
+     "gest_I": 17174,
+     "late": 1804,
+     "late_share_pct": 7.71,
+     "deaths": 56,
+     "sector_nd": 9972,
+     "sector_nd_pct": 42.61,
+     "tariff_nd": 9840,
+     "tariff_nd_pct": 42.04,
+     "group_nd": 10249,
+     "group_nd_pct": 43.79,
+     "sector_nd_I_pct": 21.79,
+     "tariff_nd_I_pct": 21.02,
+     "group_nd_I_pct": 23.4,
+     "female": 8111,
+     "male": 15293,
+     "female_share_pct": 34.66,
+     "mode_N": 19871,
+     "mode_S": 3533,
+     "lag_median": 2,
+     "lag_p90": 5
+    },
+    "2026": {
+     "n": 24371,
+     "oct": 2602,
+     "gest_I": 17967,
+     "late": 1771,
+     "late_share_pct": 7.27,
+     "deaths": 61,
+     "sector_nd": 10683,
+     "sector_nd_pct": 43.83,
+     "tariff_nd": 10476,
+     "tariff_nd_pct": 42.99,
+     "group_nd": 11027,
+     "group_nd_pct": 45.25,
+     "sector_nd_I_pct": 23.82,
+     "tariff_nd_I_pct": 22.66,
+     "group_nd_I_pct": 25.73,
+     "female": 8799,
+     "male": 15572,
+     "female_share_pct": 36.1,
+     "mode_N": 20635,
+     "mode_S": 3736,
+     "lag_median": 1,
+     "lag_p90": 5
+    }
+   },
+   "Sardegna": {
+    "2025": {
+     "n": 10258,
+     "oct": 1033,
+     "gest_I": 7744,
+     "late": 1058,
+     "late_share_pct": 10.31,
+     "deaths": 21,
+     "sector_nd": 5193,
+     "sector_nd_pct": 50.62,
+     "tariff_nd": 4821,
+     "tariff_nd_pct": 47.0,
+     "group_nd": 5063,
+     "group_nd_pct": 49.36,
+     "sector_nd_I_pct": 34.59,
+     "tariff_nd_I_pct": 29.79,
+     "group_nd_I_pct": 32.92,
+     "female": 3787,
+     "male": 6471,
+     "female_share_pct": 36.92,
+     "mode_N": 8844,
+     "mode_S": 1414,
+     "lag_median": 2,
+     "lag_p90": 7
+    },
+    "2026": {
+     "n": 10864,
+     "oct": 1061,
+     "gest_I": 8337,
+     "late": 1002,
+     "late_share_pct": 9.22,
+     "deaths": 21,
+     "sector_nd": 4794,
+     "sector_nd_pct": 44.13,
+     "tariff_nd": 4630,
+     "tariff_nd_pct": 42.62,
+     "group_nd": 4844,
+     "group_nd_pct": 44.59,
+     "sector_nd_I_pct": 27.19,
+     "tariff_nd_I_pct": 25.22,
+     "group_nd_I_pct": 27.79,
+     "female": 3944,
+     "male": 6920,
+     "female_share_pct": 36.3,
+     "mode_N": 9426,
+     "mode_S": 1438,
+     "lag_median": 2,
+     "lag_p90": 6
+    }
+   },
+   "Sicilia": {
+    "2025": {
+     "n": 22659,
+     "oct": 2681,
+     "gest_I": 16636,
+     "late": 2142,
+     "late_share_pct": 9.45,
+     "deaths": 77,
+     "sector_nd": 8858,
+     "sector_nd_pct": 39.09,
+     "tariff_nd": 8733,
+     "tariff_nd_pct": 38.54,
+     "group_nd": 9375,
+     "group_nd_pct": 41.37,
+     "sector_nd_I_pct": 17.04,
+     "tariff_nd_I_pct": 16.29,
+     "group_nd_I_pct": 20.15,
+     "female": 7686,
+     "male": 14973,
+     "female_share_pct": 33.92,
+     "mode_N": 18622,
+     "mode_S": 4037,
+     "lag_median": 2,
+     "lag_p90": 6
+    },
+    "2026": {
+     "n": 24350,
+     "oct": 2710,
+     "gest_I": 17962,
+     "late": 2170,
+     "late_share_pct": 8.91,
+     "deaths": 92,
+     "sector_nd": 9959,
+     "sector_nd_pct": 40.9,
+     "tariff_nd": 9753,
+     "tariff_nd_pct": 40.05,
+     "group_nd": 10381,
+     "group_nd_pct": 42.63,
+     "sector_nd_I_pct": 19.88,
+     "tariff_nd_I_pct": 18.73,
+     "group_nd_I_pct": 22.23,
+     "female": 8260,
+     "male": 16090,
+     "female_share_pct": 33.92,
+     "mode_N": 19843,
+     "mode_S": 4507,
+     "lag_median": 2,
+     "lag_p90": 6
+    }
+   },
+   "Toscana": {
+    "2025": {
+     "n": 39139,
+     "oct": 4249,
+     "gest_I": 31928,
+     "late": 3268,
+     "late_share_pct": 8.35,
+     "deaths": 54,
+     "sector_nd": 12947,
+     "sector_nd_pct": 33.08,
+     "tariff_nd": 12682,
+     "tariff_nd_pct": 32.4,
+     "group_nd": 13791,
+     "group_nd_pct": 35.24,
+     "sector_nd_I_pct": 17.97,
+     "tariff_nd_I_pct": 17.14,
+     "group_nd_I_pct": 20.61,
+     "female": 14428,
+     "male": 24711,
+     "female_share_pct": 36.86,
+     "mode_N": 32055,
+     "mode_S": 7084,
+     "lag_median": 2,
+     "lag_p90": 6
+    },
+    "2026": {
+     "n": 40513,
+     "oct": 4212,
+     "gest_I": 32791,
+     "late": 3446,
+     "late_share_pct": 8.51,
+     "deaths": 60,
+     "sector_nd": 13906,
+     "sector_nd_pct": 34.32,
+     "tariff_nd": 13651,
+     "tariff_nd_pct": 33.7,
+     "group_nd": 14825,
+     "group_nd_pct": 36.59,
+     "sector_nd_I_pct": 18.86,
+     "tariff_nd_I_pct": 18.08,
+     "group_nd_I_pct": 21.66,
+     "female": 15140,
+     "male": 25373,
+     "female_share_pct": 37.37,
+     "mode_N": 33273,
+     "mode_S": 7240,
+     "lag_median": 2,
+     "lag_p90": 6
+    }
+   },
+   "Trentino Alto Adige": {
+    "2025": {
+     "n": 20683,
+     "oct": 2254,
+     "gest_I": 17060,
+     "late": 1672,
+     "late_share_pct": 8.08,
+     "deaths": 20,
+     "sector_nd": 9690,
+     "sector_nd_pct": 46.85,
+     "tariff_nd": 10365,
+     "tariff_nd_pct": 50.11,
+     "group_nd": 10859,
+     "group_nd_pct": 52.5,
+     "sector_nd_I_pct": 35.56,
+     "tariff_nd_I_pct": 39.52,
+     "group_nd_I_pct": 42.42,
+     "female": 6593,
+     "male": 14090,
+     "female_share_pct": 31.88,
+     "mode_N": 19006,
+     "mode_S": 1677,
+     "lag_median": 2,
+     "lag_p90": 5
+    },
+    "2026": {
+     "n": 20413,
+     "oct": 2168,
+     "gest_I": 17116,
+     "late": 1848,
+     "late_share_pct": 9.05,
+     "deaths": 16,
+     "sector_nd": 9437,
+     "sector_nd_pct": 46.23,
+     "tariff_nd": 10078,
+     "tariff_nd_pct": 49.37,
+     "group_nd": 10637,
+     "group_nd_pct": 52.11,
+     "sector_nd_I_pct": 35.87,
+     "tariff_nd_I_pct": 39.62,
+     "group_nd_I_pct": 42.88,
+     "female": 6667,
+     "male": 13746,
+     "female_share_pct": 32.66,
+     "mode_N": 18759,
+     "mode_S": 1654,
+     "lag_median": 2,
+     "lag_p90": 5
+    }
+   },
+   "Umbria": {
+    "2025": {
+     "n": 8559,
+     "oct": 954,
+     "gest_I": 6230,
+     "late": 753,
+     "late_share_pct": 8.8,
+     "deaths": 17,
+     "sector_nd": 3733,
+     "sector_nd_pct": 43.61,
+     "tariff_nd": 3713,
+     "tariff_nd_pct": 43.38,
+     "group_nd": 4004,
+     "group_nd_pct": 46.78,
+     "sector_nd_I_pct": 22.54,
+     "tariff_nd_I_pct": 22.22,
+     "group_nd_I_pct": 26.89,
+     "female": 3113,
+     "male": 5446,
+     "female_share_pct": 36.37,
+     "mode_N": 7560,
+     "mode_S": 999,
+     "lag_median": 2,
+     "lag_p90": 6
+    },
+    "2026": {
+     "n": 8986,
+     "oct": 943,
+     "gest_I": 6628,
+     "late": 872,
+     "late_share_pct": 9.7,
+     "deaths": 14,
+     "sector_nd": 3941,
+     "sector_nd_pct": 43.86,
+     "tariff_nd": 3909,
+     "tariff_nd_pct": 43.5,
+     "group_nd": 4325,
+     "group_nd_pct": 48.13,
+     "sector_nd_I_pct": 23.88,
+     "tariff_nd_I_pct": 23.4,
+     "group_nd_I_pct": 29.68,
+     "female": 3226,
+     "male": 5760,
+     "female_share_pct": 35.9,
+     "mode_N": 7909,
+     "mode_S": 1077,
+     "lag_median": 2,
+     "lag_p90": 6
+    }
+   },
+   "Valle D'Aosta": {
+    "2025": {
+     "n": 1174,
+     "oct": 111,
+     "gest_I": 1054,
+     "late": 109,
+     "late_share_pct": 9.28,
+     "deaths": 1,
+     "sector_nd": 287,
+     "sector_nd_pct": 24.45,
+     "tariff_nd": 413,
+     "tariff_nd_pct": 35.18,
+     "group_nd": 441,
+     "group_nd_pct": 37.56,
+     "sector_nd_I_pct": 15.84,
+     "tariff_nd_I_pct": 27.8,
+     "group_nd_I_pct": 30.46,
+     "female": 404,
+     "male": 770,
+     "female_share_pct": 34.41,
+     "mode_N": 1022,
+     "mode_S": 152,
+     "lag_median": 2,
+     "lag_p90": 5
+    },
+    "2026": {
+     "n": 1235,
+     "oct": 101,
+     "gest_I": 1121,
+     "late": 111,
+     "late_share_pct": 8.99,
+     "deaths": 2,
+     "sector_nd": 313,
+     "sector_nd_pct": 25.34,
+     "tariff_nd": 443,
+     "tariff_nd_pct": 35.87,
+     "group_nd": 506,
+     "group_nd_pct": 40.97,
+     "sector_nd_I_pct": 17.75,
+     "tariff_nd_I_pct": 29.35,
+     "group_nd_I_pct": 34.97,
+     "female": 482,
+     "male": 753,
+     "female_share_pct": 39.03,
+     "mode_N": 1058,
+     "mode_S": 177,
+     "lag_median": 2,
+     "lag_p90": 6
+    }
+   },
+   "Veneto": {
+    "2025": {
+     "n": 60052,
+     "oct": 6679,
+     "gest_I": 48832,
+     "late": 5451,
+     "late_share_pct": 9.08,
+     "deaths": 100,
+     "sector_nd": 20977,
+     "sector_nd_pct": 34.93,
+     "tariff_nd": 21316,
+     "tariff_nd_pct": 35.5,
+     "group_nd": 24214,
+     "group_nd_pct": 40.32,
+     "sector_nd_I_pct": 19.98,
+     "tariff_nd_I_pct": 20.67,
+     "group_nd_I_pct": 26.61,
+     "female": 20251,
+     "male": 39801,
+     "female_share_pct": 33.72,
+     "mode_N": 50429,
+     "mode_S": 9623,
+     "lag_median": 2,
+     "lag_p90": 6
+    },
+    "2026": {
+     "n": 61149,
+     "oct": 6534,
+     "gest_I": 49610,
+     "late": 6197,
+     "late_share_pct": 10.13,
+     "deaths": 98,
+     "sector_nd": 22070,
+     "sector_nd_pct": 36.09,
+     "tariff_nd": 22328,
+     "tariff_nd_pct": 36.51,
+     "group_nd": 25483,
+     "group_nd_pct": 41.67,
+     "sector_nd_I_pct": 21.23,
+     "tariff_nd_I_pct": 21.75,
+     "group_nd_I_pct": 28.11,
+     "female": 20588,
+     "male": 40561,
+     "female_share_pct": 33.67,
+     "mode_N": 51371,
+     "mode_S": 9778,
+     "lag_median": 2,
+     "lag_p90": 6
+    }
+   }
+  },
+  "industry_first_char": {
+   "2025": {
+    "A": {
+     "n": 1095,
+     "nd_tariff": 12,
+     "nd_group": 62
+    },
+    "B": {
+     "n": 296,
+     "nd_tariff": 0,
+     "nd_group": 6
+    },
+    "C": {
+     "n": 71115,
+     "nd_tariff": 0,
+     "nd_group": 6185
+    },
+    "D": {
+     "n": 693,
+     "nd_tariff": 0,
+     "nd_group": 44
+    },
+    "E": {
+     "n": 10410,
+     "nd_tariff": 0,
+     "nd_group": 525
+    },
+    "F": {
+     "n": 35767,
+     "nd_tariff": 0,
+     "nd_group": 1319
+    },
+    "G": {
+     "n": 37187,
+     "nd_tariff": 2,
+     "nd_group": 2042
+    },
+    "H": {
+     "n": 34262,
+     "nd_tariff": 0,
+     "nd_group": 2399
+    },
+    "I": {
+     "n": 24199,
+     "nd_tariff": 15,
+     "nd_group": 1051
+    },
+    "J": {
+     "n": 3330,
+     "nd_tariff": 2,
+     "nd_group": 244
+    },
+    "K": {
+     "n": 2376,
+     "nd_tariff": 0,
+     "nd_group": 165
+    },
+    "L": {
+     "n": 1048,
+     "nd_tariff": 0,
+     "nd_group": 65
+    },
+    "M": {
+     "n": 4633,
+     "nd_tariff": 12,
+     "nd_group": 364
+    },
+    "N": {
+     "n": 23458,
+     "nd_tariff": 2,
+     "nd_group": 3008
+    },
+    "ND": {
+     "n": 184460,
+     "nd_tariff": 180266,
+     "nd_group": 180472
+    },
+    "O": {
+     "n": 8875,
+     "nd_tariff": 1085,
+     "nd_group": 1541
+    },
+    "P": {
+     "n": 5982,
+     "nd_tariff": 2827,
+     "nd_group": 4052
+    },
+    "Q": {
+     "n": 40294,
+     "nd_tariff": 213,
+     "nd_group": 1551
+    },
+    "R": {
+     "n": 4003,
+     "nd_tariff": 7,
+     "nd_group": 161
+    },
+    "S": {
+     "n": 3785,
+     "nd_tariff": 15,
+     "nd_group": 217
+    },
+    "T": {
+     "n": 12,
+     "nd_tariff": 0,
+     "nd_group": 0
+    },
+    "U": {
+     "n": 61,
+     "nd_tariff": 7,
+     "nd_group": 7
+    }
+   },
+   "2026": {
+    "A": {
+     "n": 1047,
+     "nd_tariff": 16,
+     "nd_group": 76
+    },
+    "B": {
+     "n": 345,
+     "nd_tariff": 0,
+     "nd_group": 10
+    },
+    "C": {
+     "n": 73161,
+     "nd_tariff": 1,
+     "nd_group": 6915
+    },
+    "D": {
+     "n": 685,
+     "nd_tariff": 0,
+     "nd_group": 26
+    },
+    "E": {
+     "n": 10924,
+     "nd_tariff": 0,
+     "nd_group": 685
+    },
+    "F": {
+     "n": 35796,
+     "nd_tariff": 0,
+     "nd_group": 1334
+    },
+    "G": {
+     "n": 38179,
+     "nd_tariff": 4,
+     "nd_group": 2157
+    },
+    "H": {
+     "n": 35086,
+     "nd_tariff": 1,
+     "nd_group": 2585
+    },
+    "I": {
+     "n": 25083,
+     "nd_tariff": 2,
+     "nd_group": 1186
+    },
+    "J": {
+     "n": 3319,
+     "nd_tariff": 3,
+     "nd_group": 219
+    },
+    "K": {
+     "n": 2322,
+     "nd_tariff": 0,
+     "nd_group": 155
+    },
+    "L": {
+     "n": 963,
+     "nd_tariff": 0,
+     "nd_group": 61
+    },
+    "M": {
+     "n": 4464,
+     "nd_tariff": 5,
+     "nd_group": 303
+    },
+    "N": {
+     "n": 24189,
+     "nd_tariff": 0,
+     "nd_group": 3220
+    },
+    "ND": {
+     "n": 196328,
+     "nd_tariff": 191474,
+     "nd_group": 191752
+    },
+    "O": {
+     "n": 9487,
+     "nd_tariff": 1156,
+     "nd_group": 1650
+    },
+    "P": {
+     "n": 6781,
+     "nd_tariff": 3473,
+     "nd_group": 4799
+    },
+    "Q": {
+     "n": 42360,
+     "nd_tariff": 260,
+     "nd_group": 1746
+    },
+    "R": {
+     "n": 4531,
+     "nd_tariff": 6,
+     "nd_group": 193
+    },
+    "S": {
+     "n": 3767,
+     "nd_tariff": 5,
+     "nd_group": 194
+    },
+    "T": {
+     "n": 11,
+     "nd_tariff": 0,
+     "nd_group": 1
+    },
+    "U": {
+     "n": 58,
+     "nd_tariff": 8,
+     "nd_group": 11
+    }
+   }
+  },
+  "gestione": {
+   "2025": {
+    "A": {
+     "n": 21636,
+     "nd_sector": 21636,
+     "nd_tariff": 21636,
+     "nd_group": 21636
+    },
+    "I": {
+     "n": 392395,
+     "nd_sector": 79514,
+     "nd_tariff": 79519,
+     "nd_group": 100534
+    },
+    "S": {
+     "n": 83310,
+     "nd_sector": 83310,
+     "nd_tariff": 83310,
+     "nd_group": 83310
+    }
+   },
+   "2026": {
+    "A": {
+     "n": 21380,
+     "nd_sector": 21380,
+     "nd_tariff": 21380,
+     "nd_group": 21380
+    },
+    "I": {
+     "n": 409937,
+     "nd_sector": 87379,
+     "nd_tariff": 87465,
+     "nd_group": 110329
+    },
+    "S": {
+     "n": 87569,
+     "nd_sector": 87569,
+     "nd_tariff": 87569,
+     "nd_group": 87569
+    }
+   }
+  }
+ },
+ "api": {
+  "Lombardia_2026": {
+   "rows": 10663,
+   "mode_N": 9148,
+   "mode_S": 1515,
+   "sex_F": 4033,
+   "sex_M": 6630,
+   "lag_min": 0,
+   "lag_median": 2,
+   "lag_p90": 5,
+   "lag_max": 28,
+   "deaths": 9,
+   "nd_sector": 6116,
+   "nd_tariff": 6280,
+   "nd_group": 7299
+  },
+  "Veneto_2026": {
+   "rows": 6534,
+   "mode_N": 5650,
+   "mode_S": 884,
+   "sex_F": 2284,
+   "sex_M": 4250,
+   "lag_min": 0,
+   "lag_median": 2,
+   "lag_p90": 5,
+   "lag_max": 26,
+   "deaths": 7,
+   "nd_sector": 3578,
+   "nd_tariff": 3592,
+   "nd_group": 4235
+  },
+  "Campania_2026": {
+   "rows": 1862,
+   "mode_N": 1528,
+   "mode_S": 334,
+   "sex_F": 665,
+   "sex_M": 1197,
+   "lag_min": 0,
+   "lag_median": 3,
+   "lag_p90": 6,
+   "lag_max": 23,
+   "deaths": 5,
+   "nd_sector": 850,
+   "nd_tariff": 828,
+   "nd_group": 1200
+  },
+  "Piemonte_2026": {
+   "rows": 4251,
+   "mode_N": 3535,
+   "mode_S": 716,
+   "sex_F": 1735,
+   "sex_M": 2516,
+   "lag_min": 0,
+   "lag_median": 1,
+   "lag_p90": 4,
+   "lag_max": 24,
+   "deaths": 8,
+   "nd_sector": 2435,
+   "nd_tariff": 2458,
+   "nd_group": 2720
+  },
+  "Lazio_2026": {
+   "rows": 4223,
+   "mode_N": 3483,
+   "mode_S": 740,
+   "sex_F": 1750,
+   "sex_M": 2473,
+   "lag_min": 0,
+   "lag_median": 2,
+   "lag_p90": 5,
+   "lag_max": 27,
+   "deaths": 10,
+   "nd_sector": 2428,
+   "nd_tariff": 2416,
+   "nd_group": 2757
+  },
+  "Lombardia_2025": {
+   "rows": 10982,
+   "mode_N": 9266,
+   "mode_S": 1716,
+   "sex_F": 4141,
+   "sex_M": 6841,
+   "lag_min": 0,
+   "lag_median": 2,
+   "lag_p90": 5,
+   "lag_max": 30,
+   "deaths": 12,
+   "nd_sector": 6091,
+   "nd_tariff": 6201,
+   "nd_group": 7283
+  }
+ },
+ "robustness": {
+  "R1_backfill_two_paths": {
+   "2025": {
+    "snapshot_backfill": 5297,
+    "zip_backfill": 5464,
+    "diff": 167,
+    "sep_diff": 91,
+    "jan_aug_diff": 76
+   },
+   "2026": {
+    "snapshot_backfill": 5877,
+    "zip_backfill": 6064,
+    "diff": 187,
+    "sep_diff": 97,
+    "jan_aug_diff": 90
+   }
+  },
+  "R2_region_stratification": {
+   "R2_2025": {
+    "all_20_sector_nd_pct": {
+     "num": 184460,
+     "den": 497341,
+     "pct": 37.09
+    },
+    "excl_lombardia_sector_nd_pct": {
+     "num": 151655,
+     "den": 405622,
+     "pct": 37.39
+    },
+    "excl_top3_sector_nd_pct": {
+     "num": 107925,
+     "den": 281662,
+     "pct": 38.32
+    },
+    "all_20_tariff_nd_pct": {
+     "num": 184465,
+     "den": 497341,
+     "pct": 37.09
+    },
+    "excl_lombardia_tariff_nd_pct": {
+     "num": 150909,
+     "den": 405622,
+     "pct": 37.2
+    },
+    "median_region_sector_nd_pct": 37.06,
+    "median_region_late_pct": 9.28,
+    "all_20_late_pct": 9.18,
+    "excl_lombardia_late_pct": 9.26,
+    "excl_top3_late_pct": 9.09,
+    "region_sector_nd_min": [
+     24.45,
+     "Valle D'Aosta"
+    ],
+    "region_sector_nd_max": [
+     50.62,
+     "Sardegna"
+    ],
+    "region_tariff_nd_min": [
+     31.61,
+     "Liguria"
+    ],
+    "region_tariff_nd_max": [
+     50.11,
+     "Trentino Alto Adige"
+    ]
+   },
+   "R2_2026": {
+    "all_20_sector_nd_pct": {
+     "num": 196328,
+     "den": 518886,
+     "pct": 37.84
+    },
+    "excl_lombardia_sector_nd_pct": {
+     "num": 160891,
+     "den": 422084,
+     "pct": 38.12
+    },
+    "excl_top3_sector_nd_pct": {
+     "num": 112852,
+     "den": 293029,
+     "pct": 38.51
+    },
+    "all_20_tariff_nd_pct": {
+     "num": 196414,
+     "den": 518886,
+     "pct": 37.85
+    },
+    "excl_lombardia_tariff_nd_pct": {
+     "num": 160019,
+     "den": 422084,
+     "pct": 37.91
+    },
+    "median_region_sector_nd_pct": 37.74,
+    "median_region_late_pct": 9.22,
+    "all_20_late_pct": 9.34,
+    "excl_lombardia_late_pct": 9.43,
+    "excl_top3_late_pct": 9.17,
+    "region_sector_nd_min": [
+     25.34,
+     "Valle D'Aosta"
+    ],
+    "region_sector_nd_max": [
+     48.25,
+     "Basilicata"
+    ],
+    "region_tariff_nd_min": [
+     31.7,
+     "Campania"
+    ],
+    "region_tariff_nd_max": [
+     49.37,
+     "Trentino Alto Adige"
+    ]
+   }
+  },
+  "R3_denominator_definitions": {
+   "2025": {
+    "rows": 497341,
+    "rows_gestione_I": 392395,
+    "sector_nd": 184460,
+    "tariff_nd": 184465,
+    "group_nd": 205480,
+    "sector_nd_I": 79514,
+    "tariff_nd_I": 79519,
+    "group_nd_I": 100534,
+    "sector_nd_pct": 37.09,
+    "tariff_nd_pct": 37.09,
+    "group_nd_pct": 41.32,
+    "sector_nd_I_pct": 20.26,
+    "tariff_nd_I_pct": 20.27,
+    "group_nd_I_pct": 25.62,
+    "table_ND_tariff": 79519,
+    "table_ND_share_pct": 20.27
+   },
+   "2026": {
+    "rows": 518886,
+    "rows_gestione_I": 409937,
+    "sector_nd": 196328,
+    "tariff_nd": 196414,
+    "group_nd": 219278,
+    "sector_nd_I": 87379,
+    "tariff_nd_I": 87465,
+    "group_nd_I": 110329,
+    "sector_nd_pct": 37.84,
+    "tariff_nd_pct": 37.85,
+    "group_nd_pct": 42.26,
+    "sector_nd_I_pct": 21.32,
+    "tariff_nd_I_pct": 21.34,
+    "group_nd_I_pct": 26.91,
+    "table_ND_tariff": 87465,
+    "table_ND_share_pct": 21.34
+   }
+  },
+  "R5_external_esaw": {
+   "ratio_nonfatal": 2.29,
+   "ratio_fatal": 2.54,
+   "nonfatal_change_2008_2024_pct": -47.79,
+   "fatal_change_2008_2024_pct": -38.21,
+   "female_share_2008_2024": [
+    22.54,
+    27.69
+   ]
+  },
+  "R6_date_anomaly_sensitivity": {
+   "2025": {
+    "overall": {
+     "n": 497341,
+     "min": -1389,
+     "median": 2,
+     "p90": 6,
+     "p99": 22,
+     "max": 293,
+     "neg": 6,
+     "zero": 33008,
+     "same_day_share_pct": 6.64,
+     "gt365": 0,
+     "inmonth": 451662,
+     "late": 45675,
+     "inmonth_share_pct": 90.82,
+     "late_share_pct": 9.18
+    },
+    "cleaned_0_365": {
+     "n": 497335,
+     "min": 0,
+     "median": 2,
+     "p90": 6,
+     "p99": 22,
+     "max": 293,
+     "neg": 0,
+     "zero": 33008,
+     "same_day_share_pct": 6.64,
+     "gt365": 0,
+     "late_share_pct": 9.18
+    }
+   },
+   "2026": {
+    "overall": {
+     "n": 518886,
+     "min": -364,
+     "median": 2,
+     "p90": 6,
+     "p99": 22,
+     "max": 296,
+     "neg": 7,
+     "zero": 33522,
+     "same_day_share_pct": 6.46,
+     "gt365": 0,
+     "inmonth": 470398,
+     "late": 48486,
+     "inmonth_share_pct": 90.66,
+     "late_share_pct": 9.34
+    },
+    "cleaned_0_365": {
+     "n": 518879,
+     "min": 0,
+     "median": 2,
+     "p90": 6,
+     "p99": 22,
+     "max": 296,
+     "neg": 0,
+     "zero": 33522,
+     "same_day_share_pct": 6.46,
+     "gt365": 0,
+     "late_share_pct": 9.34
+    }
+   }
+  },
+  "R7_monthly_vs_case_filing": {
+   "2025": {
+    "sep_single_snapshot": 47332,
+    "sep_zip_inmonth": 47241,
+    "sep_diff": 91,
+    "oct_snapshot": 56161,
+    "oct_zip": 56161
+   },
+   "2026": {
+    "sep_single_snapshot": 48874,
+    "sep_zip_inmonth": 48777,
+    "sep_diff": 97,
+    "oct_snapshot": 55130,
+    "oct_zip": 55130
+   }
+  },
+  "R8_death_monthly_vs_semestral": {
+   "deaths_2026_ytd": 951,
+   "deaths_2025_ytd": 896,
+   "semestral_2025_fatal": 1226,
+   "gap_2025": 330
+  },
+  "R4_year_replication": {
+   "monthly_totals_2025": 497341,
+   "monthly_totals_2026": 518886,
+   "nd_sector_pct": [
+    37.09,
+    37.84
+   ],
+   "lag_median": [
+    2,
+    2
+   ],
+   "lag_p90": [
+    6,
+    6
+   ],
+   "region_nd_direction_up_down_same": [
+    13,
+    7,
+    0
+   ]
+  }
+ },
+ "region_rankings": {
+  "sector_nd_2026": [
+   "Basilicata",
+   "Trentino Alto Adige",
+   "Molise",
+   "Sardegna",
+   "Umbria",
+   "Puglia",
+   "Sicilia",
+   "Piemonte",
+   "Emilia Romagna",
+   "Calabria",
+   "Lazio",
+   "Friuli Venezia Giulia",
+   "Lombardia",
+   "Veneto",
+   "Marche",
+   "Abruzzo",
+   "Toscana",
+   "Liguria",
+   "Campania",
+   "Valle D'Aosta"
+  ],
+  "tariff_nd_2026": [
+   "Trentino Alto Adige",
+   "Basilicata",
+   "Molise",
+   "Umbria",
+   "Puglia",
+   "Sardegna",
+   "Sicilia",
+   "Piemonte",
+   "Emilia Romagna",
+   "Lombardia",
+   "Friuli Venezia Giulia",
+   "Calabria",
+   "Lazio",
+   "Veneto",
+   "Valle D'Aosta",
+   "Marche",
+   "Abruzzo",
+   "Toscana",
+   "Liguria",
+   "Campania"
+  ]
+ },
+ "checks": {
+  "total": 841,
+  "passed": 841,
+  "failed": 0
+ }
+}

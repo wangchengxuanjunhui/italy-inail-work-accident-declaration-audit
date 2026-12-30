@@ -1,0 +1,355 @@
+{
+ "generated": "2026-12-30T13:46:52",
+ "project": "round-029 candidate 2 - Italy INAIL monthly reporting measurement audit",
+ "count_stage1": 15,
+ "count_stage2": 21,
+ "bytes_total": 54866348,
+ "files": [
+  {
+   "file": "it_inail_tab_naz_Ott2026.pdf",
+   "stage": "stage1_frozen",
+   "desc": "INAIL national monthly table, data as of 31 Oct 2026",
+   "bytes": 492775,
+   "sha256": "f2f201e610031394c1401372b894f06e41ba25f39324d0c7f3f4cdd323bc43d9",
+   "sha256_matches_stage1_manifest": true,
+   "path": "../_src/round029_italy/stage1/_cache/it_inail_tab_naz_Ott2026.pdf"
+  },
+  {
+   "file": "it_inail_tab_reg_Lombardia_Ott2026.pdf",
+   "stage": "stage1_frozen",
+   "desc": "INAIL Lombardia regional monthly table, data as of 31 Oct 2026",
+   "bytes": 547185,
+   "sha256": "cd91d3958e27837740a3cf026ee74052457138d0805ae6445c6977c73ad69adb",
+   "sha256_matches_stage1_manifest": true,
+   "path": "../_src/round029_italy/stage1/_cache/it_inail_tab_reg_Lombardia_Ott2026.pdf"
+  },
+  {
+   "file": "it_sem_nazionale.pdf",
+   "stage": "stage1_frozen",
+   "desc": "INAIL national semestral tables by year of occurrence, data as of 31 Oct 2026",
+   "bytes": 1784451,
+   "sha256": "e25943dc0188aacf05b9012a3e39075284b7a6b328a807c1f3d16c5484521794",
+   "sha256_matches_stage1_manifest": true,
+   "path": "../_src/round029_italy/stage1/_cache/it_sem_nazionale.pdf"
+  },
+  {
+   "file": "it_sem_indice.pdf",
+   "stage": "stage1_frozen",
+   "desc": "INAIL semestral table index",
+   "bytes": 1092097,
+   "sha256": "4638f69ed18a202e703878dd7692647c2db163965f501337b60a82e2174ebbb4",
+   "sha256_matches_stage1_manifest": true,
+   "path": "../_src/round029_italy/stage1/_cache/it_sem_indice.pdf"
+  },
+  {
+   "file": "it_sem_reg_lombardia.pdf",
+   "stage": "stage1_frozen",
+   "desc": "INAIL Lombardia semestral regional tables",
+   "bytes": 1526382,
+   "sha256": "e515a35aa0bd436b5f20de34599d0f93d8cab3f5bbbfa6e3f88fe224bdca1eec",
+   "sha256_matches_stage1_manifest": true,
+   "path": "../_src/round029_italy/stage1/_cache/it_sem_reg_lombardia.pdf"
+  },
+  {
+   "file": "it_naz_mensile_Set_2026.pdf",
+   "stage": "stage1_frozen",
+   "desc": "INAIL national monthly table, data as of 30 Sep 2026",
+   "bytes": 493808,
+   "sha256": "0adbc0e33eaf995062b4f2a35fc0c418640cb08c3dcc21cd4a115a7a4e6ac61b",
+   "sha256_matches_stage1_manifest": true,
+   "path": "../_src/round029_italy/stage1/_cache/it_naz_mensile_Set_2026.pdf"
+  },
+  {
+   "file": "inail_api_lombardia_2026_10.json",
+   "stage": "stage1_frozen",
+   "desc": "INAIL OpenData API, Regione=Lombardia, AnnoAccadimento=2026, MeseAccadimento=10",
+   "bytes": 6839521,
+   "sha256": "4f9bc9c8739959e6ee791a734ff69f71039f814a562f35e6eaa15652b6b2ef50",
+   "sha256_matches_stage1_manifest": true,
+   "path": "../_src/round029_italy/stage1/_cache/inail_api_lombardia_2026_10.json"
+  },
+  {
+   "file": "lombardia_2025_10.json",
+   "stage": "stage1_frozen",
+   "desc": "INAIL OpenData API, Regione=Lombardia, AnnoAccadimento=2025, MeseAccadimento=10",
+   "bytes": 7046385,
+   "sha256": "be46eee97d9bbfad76e8478043fd2fe0259baf55b4ea71a3b5cbda747feb8f4d",
+   "sha256_matches_stage1_manifest": true,
+   "path": "../_src/round029_italy/stage1/_cache/lombardia_2025_10.json"
+  },
+  {
+   "file": "veneto_2026_10.json",
+   "stage": "stage1_frozen",
+   "desc": "INAIL OpenData API, Regione=Veneto, 2026-10",
+   "bytes": 4192724,
+   "sha256": "678219e41a2e16cc63302f2ba2b0bba2d77cb52ef2341a8c34be5fe8d97b196c",
+   "sha256_matches_stage1_manifest": true,
+   "path": "../_src/round029_italy/stage1/_cache/veneto_2026_10.json"
+  },
+  {
+   "file": "campania_2026_10.json",
+   "stage": "stage1_frozen",
+   "desc": "INAIL OpenData API, Regione=Campania, 2026-10",
+   "bytes": 1199095,
+   "sha256": "805e31e2e43ec0646550342177b6926836fdc95d832ad018cb87b58e6ef69ad3",
+   "sha256_matches_stage1_manifest": true,
+   "path": "../_src/round029_italy/stage1/_cache/campania_2026_10.json"
+  },
+  {
+   "file": "piemonte_2026_10.json",
+   "stage": "stage1_frozen",
+   "desc": "INAIL OpenData API, Regione=Piemonte, 2026-10",
+   "bytes": 2726707,
+   "sha256": "3574ffeeb35a0686ea9511ec712079e222cdb9aaceb471b86c1264a316f4a423",
+   "sha256_matches_stage1_manifest": true,
+   "path": "../_src/round029_italy/stage1/_cache/piemonte_2026_10.json"
+  },
+  {
+   "file": "lazio_2026_10_probe.json",
+   "stage": "stage1_frozen",
+   "desc": "INAIL OpenData API, Regione=Lazio, 2026-10",
+   "bytes": 2713486,
+   "sha256": "db104957d0ea4751ab700d60551796a3d42c6c91bf7c51808058aff295f69721",
+   "sha256_matches_stage1_manifest": true,
+   "path": "../_src/round029_italy/stage1/_cache/lazio_2026_10_probe.json"
+  },
+  {
+   "file": "esaw_hsw_n2_01_it.json",
+   "stage": "stage1_frozen",
+   "desc": "Eurostat ESAW non-fatal accidents by NACE Rev.2 and sex, Italy",
+   "bytes": 188312,
+   "sha256": "cfbe047cf2eb27b7adb03cb1413e194369a44020d09a6fa1a66c0c3b0e9cf0c7",
+   "sha256_matches_stage1_manifest": true,
+   "path": "../_src/round029_italy/stage1/_cache/esaw_hsw_n2_01_it.json"
+  },
+  {
+   "file": "esaw_hsw_n2_02_it.json",
+   "stage": "stage1_frozen",
+   "desc": "Eurostat ESAW fatal accidents by NACE Rev.2, Italy",
+   "bytes": 50220,
+   "sha256": "d2197616f9090222b536fc657bc8e660b10b4fa207b04798f312229ae0997b17",
+   "sha256_matches_stage1_manifest": true,
+   "path": "../_src/round029_italy/stage1/_cache/esaw_hsw_n2_02_it.json"
+  },
+  {
+   "file": "esaw_hsw_mi01_it.json",
+   "stage": "stage1_frozen",
+   "desc": "Eurostat ESAW accidents by sex, age and severity, Italy",
+   "bytes": 56334,
+   "sha256": "1ba8782394683834a1ecb17004659c337deef92e122e1df193cea6575b751515",
+   "sha256_matches_stage1_manifest": true,
+   "path": "../_src/round029_italy/stage1/_cache/esaw_hsw_mi01_it.json"
+  },
+  {
+   "file": "DatiConCadenzaMensileInfortuniAbruzzo_csv.zip",
+   "stage": "stage2_expanded",
+   "desc": "INAIL monthly dataset CSV ZIP, region=Abruzzo, coverage 2025-2026, data as of 31/10/2026",
+   "bytes": 482515,
+   "sha256": "15208fce61cae5c5ed59ea48e96d56aac508424248c9002c5721535c1283be0e",
+   "url": "https://dati.inail.it/opendata/downloads/daticoncadenzamensileinfortuni/zip/DatiConCadenzaMensileInfortuniAbruzzo_csv.zip",
+   "region_slug": "Abruzzo",
+   "path": "../_src/round029_italy/stage2/_cache_zip/DatiConCadenzaMensileInfortuniAbruzzo_csv.zip"
+  },
+  {
+   "file": "DatiConCadenzaMensileInfortuniAltro_csv.zip",
+   "stage": "stage2_expanded",
+   "desc": "INAIL monthly dataset CSV ZIP, region=Altro, coverage 2025-2026, data as of 31/10/2026",
+   "bytes": 378,
+   "sha256": "92c0757ee3be26cb33ebb17e1931a00d0c644388f6dfea12720343c80b4b1020",
+   "url": "https://dati.inail.it/opendata/downloads/daticoncadenzamensileinfortuni/zip/DatiConCadenzaMensileInfortuniAltro_csv.zip",
+   "region_slug": "Altro",
+   "path": "../_src/round029_italy/stage2/_cache_zip/DatiConCadenzaMensileInfortuniAltro_csv.zip"
+  },
+  {
+   "file": "DatiConCadenzaMensileInfortuniBasilicata_csv.zip",
+   "stage": "stage2_expanded",
+   "desc": "INAIL monthly dataset CSV ZIP, region=Basilicata, coverage 2025-2026, data as of 31/10/2026",
+   "bytes": 143429,
+   "sha256": "1ec7c8bd76a62b33997a69d53316da7fd59b21362b5ffbe505939fc9e7a56c7f",
+   "url": "https://dati.inail.it/opendata/downloads/daticoncadenzamensileinfortuni/zip/DatiConCadenzaMensileInfortuniBasilicata_csv.zip",
+   "region_slug": "Basilicata",
+   "path": "../_src/round029_italy/stage2/_cache_zip/DatiConCadenzaMensileInfortuniBasilicata_csv.zip"
+  },
+  {
+   "file": "DatiConCadenzaMensileInfortuniCalabria_csv.zip",
+   "stage": "stage2_expanded",
+   "desc": "INAIL monthly dataset CSV ZIP, region=Calabria, coverage 2025-2026, data as of 31/10/2026",
+   "bytes": 344883,
+   "sha256": "9c44805efcf72235b35aed944db16a28ff71e7cca120d99bb2c688222324dc8c",
+   "url": "https://dati.inail.it/opendata/downloads/daticoncadenzamensileinfortuni/zip/DatiConCadenzaMensileInfortuniCalabria_csv.zip",
+   "region_slug": "Calabria",
+   "path": "../_src/round029_italy/stage2/_cache_zip/DatiConCadenzaMensileInfortuniCalabria_csv.zip"
+  },
+  {
+   "file": "DatiConCadenzaMensileInfortuniCampania_csv.zip",
+   "stage": "stage2_expanded",
+   "desc": "INAIL monthly dataset CSV ZIP, region=Campania, coverage 2025-2026, data as of 31/10/2026",
+   "bytes": 834492,
+   "sha256": "11deb989d287109b2909a593de7c1f3f5a94011be7f2de5bea4ce36915fe736f",
+   "url": "https://dati.inail.it/opendata/downloads/daticoncadenzamensileinfortuni/zip/DatiConCadenzaMensileInfortuniCampania_csv.zip",
+   "region_slug": "Campania",
+   "path": "../_src/round029_italy/stage2/_cache_zip/DatiConCadenzaMensileInfortuniCampania_csv.zip"
+  },
+  {
+   "file": "DatiConCadenzaMensileInfortuniEmiliaRomagna_csv.zip",
+   "stage": "stage2_expanded",
+   "desc": "INAIL monthly dataset CSV ZIP, region=EmiliaRomagna, coverage 2025-2026, data as of 31/10/2026",
+   "bytes": 3180296,
+   "sha256": "0a2d10be0f1bd191b8411516bb2792200ee81faa5116fdf972d0a86fa063aba5",
+   "url": "https://dati.inail.it/opendata/downloads/daticoncadenzamensileinfortuni/zip/DatiConCadenzaMensileInfortuniEmiliaRomagna_csv.zip",
+   "region_slug": "EmiliaRomagna",
+   "path": "../_src/round029_italy/stage2/_cache_zip/DatiConCadenzaMensileInfortuniEmiliaRomagna_csv.zip"
+  },
+  {
+   "file": "DatiConCadenzaMensileInfortuniFriuliVeneziaGiulia_csv.zip",
+   "stage": "stage2_expanded",
+   "desc": "INAIL monthly dataset CSV ZIP, region=FriuliVeneziaGiulia, coverage 2025-2026, data as of 31/10/2026",
+   "bytes": 620187,
+   "sha256": "7ec1453b8c1a356ca2ddb6253ad4c67dd7dc027446456210fb1289aef2a9c1d6",
+   "url": "https://dati.inail.it/opendata/downloads/daticoncadenzamensileinfortuni/zip/DatiConCadenzaMensileInfortuniFriuliVeneziaGiulia_csv.zip",
+   "region_slug": "FriuliVeneziaGiulia",
+   "path": "../_src/round029_italy/stage2/_cache_zip/DatiConCadenzaMensileInfortuniFriuliVeneziaGiulia_csv.zip"
+  },
+  {
+   "file": "DatiConCadenzaMensileInfortuniLazio_csv.zip",
+   "stage": "stage2_expanded",
+   "desc": "INAIL monthly dataset CSV ZIP, region=Lazio, coverage 2025-2026, data as of 31/10/2026",
+   "bytes": 1738629,
+   "sha256": "8ae37d5346fa42e3d41a5e57501e09ff7c8fa8528ed27e925c15196e5d161a41",
+   "url": "https://dati.inail.it/opendata/downloads/daticoncadenzamensileinfortuni/zip/DatiConCadenzaMensileInfortuniLazio_csv.zip",
+   "region_slug": "Lazio",
+   "path": "../_src/round029_italy/stage2/_cache_zip/DatiConCadenzaMensileInfortuniLazio_csv.zip"
+  },
+  {
+   "file": "DatiConCadenzaMensileInfortuniLiguria_csv.zip",
+   "stage": "stage2_expanded",
+   "desc": "INAIL monthly dataset CSV ZIP, region=Liguria, coverage 2025-2026, data as of 31/10/2026",
+   "bytes": 756291,
+   "sha256": "cf92683e4bd85ff73bc5a2daa78508207eb7a6f7eb3773c90518cb59a7f48bdf",
+   "url": "https://dati.inail.it/opendata/downloads/daticoncadenzamensileinfortuni/zip/DatiConCadenzaMensileInfortuniLiguria_csv.zip",
+   "region_slug": "Liguria",
+   "path": "../_src/round029_italy/stage2/_cache_zip/DatiConCadenzaMensileInfortuniLiguria_csv.zip"
+  },
+  {
+   "file": "DatiConCadenzaMensileInfortuniLombardia_csv.zip",
+   "stage": "stage2_expanded",
+   "desc": "INAIL monthly dataset CSV ZIP, region=Lombardia, coverage 2025-2026, data as of 31/10/2026",
+   "bytes": 4510222,
+   "sha256": "cc2c6c24a9589c89679dcea4e13e774a3fd0131e8b84886e1c0b00956c1db92b",
+   "url": "https://dati.inail.it/opendata/downloads/daticoncadenzamensileinfortuni/zip/DatiConCadenzaMensileInfortuniLombardia_csv.zip",
+   "region_slug": "Lombardia",
+   "path": "../_src/round029_italy/stage2/_cache_zip/DatiConCadenzaMensileInfortuniLombardia_csv.zip"
+  },
+  {
+   "file": "DatiConCadenzaMensileInfortuniMarche_csv.zip",
+   "stage": "stage2_expanded",
+   "desc": "INAIL monthly dataset CSV ZIP, region=Marche, coverage 2025-2026, data as of 31/10/2026",
+   "bytes": 683825,
+   "sha256": "e6e32837b8b11da809817c8e860e9883eceaf6a72c63941e026e784b919202fa",
+   "url": "https://dati.inail.it/opendata/downloads/daticoncadenzamensileinfortuni/zip/DatiConCadenzaMensileInfortuniMarche_csv.zip",
+   "region_slug": "Marche",
+   "path": "../_src/round029_italy/stage2/_cache_zip/DatiConCadenzaMensileInfortuniMarche_csv.zip"
+  },
+  {
+   "file": "DatiConCadenzaMensileInfortuniMolise_csv.zip",
+   "stage": "stage2_expanded",
+   "desc": "INAIL monthly dataset CSV ZIP, region=Molise, coverage 2025-2026, data as of 31/10/2026",
+   "bytes": 66474,
+   "sha256": "f0fd61d9f1380efef5bf2940b1b5e77f328097ab77ea3bdff5b6d44220523b9e",
+   "url": "https://dati.inail.it/opendata/downloads/daticoncadenzamensileinfortuni/zip/DatiConCadenzaMensileInfortuniMolise_csv.zip",
+   "region_slug": "Molise",
+   "path": "../_src/round029_italy/stage2/_cache_zip/DatiConCadenzaMensileInfortuniMolise_csv.zip"
+  },
+  {
+   "file": "DatiConCadenzaMensileInfortuniPiemonte_csv.zip",
+   "stage": "stage2_expanded",
+   "desc": "INAIL monthly dataset CSV ZIP, region=Piemonte, coverage 2025-2026, data as of 31/10/2026",
+   "bytes": 1736637,
+   "sha256": "ee4da218ec2035ea24c71d8fc931fb3b952d9a2187f5f3476ca10f4ceb4005c2",
+   "url": "https://dati.inail.it/opendata/downloads/daticoncadenzamensileinfortuni/zip/DatiConCadenzaMensileInfortuniPiemonte_csv.zip",
+   "region_slug": "Piemonte",
+   "path": "../_src/round029_italy/stage2/_cache_zip/DatiConCadenzaMensileInfortuniPiemonte_csv.zip"
+  },
+  {
+   "file": "DatiConCadenzaMensileInfortuniPuglia_csv.zip",
+   "stage": "stage2_expanded",
+   "desc": "INAIL monthly dataset CSV ZIP, region=Puglia, coverage 2025-2026, data as of 31/10/2026",
+   "bytes": 1065783,
+   "sha256": "095fac29909616617915027565ad0c9f2cb431c468194779b20a6f54d59c0358",
+   "url": "https://dati.inail.it/opendata/downloads/daticoncadenzamensileinfortuni/zip/DatiConCadenzaMensileInfortuniPuglia_csv.zip",
+   "region_slug": "Puglia",
+   "path": "../_src/round029_italy/stage2/_cache_zip/DatiConCadenzaMensileInfortuniPuglia_csv.zip"
+  },
+  {
+   "file": "DatiConCadenzaMensileInfortuniSardegna_csv.zip",
+   "stage": "stage2_expanded",
+   "desc": "INAIL monthly dataset CSV ZIP, region=Sardegna, coverage 2025-2026, data as of 31/10/2026",
+   "bytes": 478832,
+   "sha256": "c346655be86f5d19eb1526a59b3370359f31d8ee02e51680125517df47329ba5",
+   "url": "https://dati.inail.it/opendata/downloads/daticoncadenzamensileinfortuni/zip/DatiConCadenzaMensileInfortuniSardegna_csv.zip",
+   "region_slug": "Sardegna",
+   "path": "../_src/round029_italy/stage2/_cache_zip/DatiConCadenzaMensileInfortuniSardegna_csv.zip"
+  },
+  {
+   "file": "DatiConCadenzaMensileInfortuniSicilia_csv.zip",
+   "stage": "stage2_expanded",
+   "desc": "INAIL monthly dataset CSV ZIP, region=Sicilia, coverage 2025-2026, data as of 31/10/2026",
+   "bytes": 1066274,
+   "sha256": "64dfe22b78a0f160f5757ecb5549493094930fee8d949cf3986d04c12e1c8896",
+   "url": "https://dati.inail.it/opendata/downloads/daticoncadenzamensileinfortuni/zip/DatiConCadenzaMensileInfortuniSicilia_csv.zip",
+   "region_slug": "Sicilia",
+   "path": "../_src/round029_italy/stage2/_cache_zip/DatiConCadenzaMensileInfortuniSicilia_csv.zip"
+  },
+  {
+   "file": "DatiConCadenzaMensileInfortuniToscana_csv.zip",
+   "stage": "stage2_expanded",
+   "desc": "INAIL monthly dataset CSV ZIP, region=Toscana, coverage 2025-2026, data as of 31/10/2026",
+   "bytes": 1942283,
+   "sha256": "379ce1055248562bc0547a230283e87766e76b1b6f3f8533b25b113245f9b0e0",
+   "url": "https://dati.inail.it/opendata/downloads/daticoncadenzamensileinfortuni/zip/DatiConCadenzaMensileInfortuniToscana_csv.zip",
+   "region_slug": "Toscana",
+   "path": "../_src/round029_italy/stage2/_cache_zip/DatiConCadenzaMensileInfortuniToscana_csv.zip"
+  },
+  {
+   "file": "DatiConCadenzaMensileInfortuniTrentinoAltoAdige_csv.zip",
+   "stage": "stage2_expanded",
+   "desc": "INAIL monthly dataset CSV ZIP, region=TrentinoAltoAdige, coverage 2025-2026, data as of 31/10/2026",
+   "bytes": 900816,
+   "sha256": "b30579077e47fcf6a7672fa7584b3da436cc54e07d9b26228c8959da0d7eb195",
+   "url": "https://dati.inail.it/opendata/downloads/daticoncadenzamensileinfortuni/zip/DatiConCadenzaMensileInfortuniTrentinoAltoAdige_csv.zip",
+   "region_slug": "TrentinoAltoAdige",
+   "path": "../_src/round029_italy/stage2/_cache_zip/DatiConCadenzaMensileInfortuniTrentinoAltoAdige_csv.zip"
+  },
+  {
+   "file": "DatiConCadenzaMensileInfortuniUmbria_csv.zip",
+   "stage": "stage2_expanded",
+   "desc": "INAIL monthly dataset CSV ZIP, region=Umbria, coverage 2025-2026, data as of 31/10/2026",
+   "bytes": 393940,
+   "sha256": "370c30d5594bf7a2f4225b9bc558a938255f315e498e0ce3c52f9e4a313afb7a",
+   "url": "https://dati.inail.it/opendata/downloads/daticoncadenzamensileinfortuni/zip/DatiConCadenzaMensileInfortuniUmbria_csv.zip",
+   "region_slug": "Umbria",
+   "path": "../_src/round029_italy/stage2/_cache_zip/DatiConCadenzaMensileInfortuniUmbria_csv.zip"
+  },
+  {
+   "file": "DatiConCadenzaMensileInfortuniValledAosta_csv.zip",
+   "stage": "stage2_expanded",
+   "desc": "INAIL monthly dataset CSV ZIP, region=ValledAosta, coverage 2025-2026, data as of 31/10/2026",
+   "bytes": 53815,
+   "sha256": "d513f1f47a27df3333f475be33f0ed994795747405c3a8a804dad11055e81b6d",
+   "url": "https://dati.inail.it/opendata/downloads/daticoncadenzamensileinfortuni/zip/DatiConCadenzaMensileInfortuniValledAosta_csv.zip",
+   "region_slug": "ValledAosta",
+   "path": "../_src/round029_italy/stage2/_cache_zip/DatiConCadenzaMensileInfortuniValledAosta_csv.zip"
+  },
+  {
+   "file": "DatiConCadenzaMensileInfortuniVeneto_csv.zip",
+   "stage": "stage2_expanded",
+   "desc": "INAIL monthly dataset CSV ZIP, region=Veneto, coverage 2025-2026, data as of 31/10/2026",
+   "bytes": 2916865,
+   "sha256": "ec2f0957427b4b0ed5ca690e1eb9cefda964716827ef0253578724daef95c10a",
+   "url": "https://dati.inail.it/opendata/downloads/daticoncadenzamensileinfortuni/zip/DatiConCadenzaMensileInfortuniVeneto_csv.zip",
+   "region_slug": "Veneto",
+   "path": "../_src/round029_italy/stage2/_cache_zip/DatiConCadenzaMensileInfortuniVeneto_csv.zip"
+  }
+ ],
+ "stage1_hashes_all_match": true
+}

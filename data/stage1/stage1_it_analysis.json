@@ -1,0 +1,210 @@
+{
+ "generated": "2026-12-30T13:35:20",
+ "monthly_national_oct_2026": {
+  "B1_oct_2025": 56161,
+  "B1_oct_2026": 55130,
+  "B1_ytd_2025": 497341,
+  "B1_ytd_2026": 518886,
+  "ytd_change_pct": 4.33,
+  "oct_change_pct": -1.84,
+  "occ_ytd_2026": 430447,
+  "itinere_ytd_2026": 88439,
+  "serious_events_ytd_2026": 409937,
+  "agricoltura_ytd_2026": 21380,
+  "stato_ytd_2026": 87569,
+  "ND_tariff_ytd_2025": 79519,
+  "ND_tariff_ytd_2026": 87465,
+  "ND_share_ytd_2025": 20.27,
+  "ND_share_ytd_2026": 21.34,
+  "fatal_oct_2025": 70,
+  "fatal_oct_2026": 82,
+  "fatal_ytd_2025": 896,
+  "fatal_ytd_2026": 951,
+  "fatal_share_ytd_2025_pct": 0.18,
+  "fatal_share_ytd_2026_pct": 0.183,
+  "fatal_change_pct": 6.14,
+  "female_ytd_2026": 187981,
+  "male_ytd_2026": 330905,
+  "female_share_ytd_2026_pct": 36.23
+ },
+ "monthly_sep_2026_vs_oct_2026": {
+  "sep_ytd_2026": 457879,
+  "oct_ytd_2026": 518886,
+  "oct_single_2026": 55130,
+  "increment_2026": 61007,
+  "late_added_to_prior_months_2026": 5877,
+  "late_share_of_increment_2026_pct": 9.63,
+  "sep_ytd_2025": 435883,
+  "oct_ytd_2025": 497341,
+  "oct_single_2025": 56161,
+  "increment_2025": 61458,
+  "late_added_to_prior_months_2025": 5297,
+  "late_share_of_increment_2025_pct": 8.62
+ },
+ "semestral_year_of_occurrence_2021_2025": {
+  "total": [
+   564341,
+   703386,
+   590342,
+   593652,
+   600840
+  ],
+  "fatal": [
+   1477,
+   1308,
+   1220,
+   1249,
+   1226
+  ],
+  "itinere_share_2025_pct": 17.82,
+  "definition_2025": {
+   "comunicazione_e_franchigia": 101915,
+   "positivo": 396329,
+   "negativo": 85904,
+   "in_istruttoria": 16692,
+   "total": 600840,
+   "positive_share_pct": 65.96,
+   "comm_share_pct": 16.96,
+   "negative_share_pct": 14.3,
+   "istruttoria_share_pct": 2.78
+  },
+  "fatal_definition_2025": {
+   "positive": 623,
+   "negative": 580,
+   "in_istruttoria": 23,
+   "total": 1226
+  },
+  "positive_2025_impairment": {
+   "no_impairment": 326963,
+   "with_impairment": 68743,
+   "fatal": 623,
+   "total": 396329
+  },
+  "compensated_2025": {
+   "temporary": 285179,
+   "capital": 25099,
+   "direct_annuity": 6021,
+   "survivors_annuity": 487,
+   "total": 316786
+  },
+  "positive_fatal_2021_2025": [
+   842,
+   740,
+   672,
+   665,
+   623
+  ],
+  "mean_temp_disability_days_2025": 35.17,
+  "monthly_ytd_2025_vs_semestral_2025": {
+   "monthly_jan_oct_2025": 497341,
+   "semestral_year_2025": 600840,
+   "diff": 103499,
+   "diff_pct_of_year": 17.23
+  },
+  "monthly_ytd_fatal_2025_vs_semestral_2025": {
+   "monthly_jan_oct_2025": 896,
+   "semestral_year_2025": 1226,
+   "diff": 330,
+   "diff_pct_of_year": 26.92
+  }
+ },
+ "api_lombardia_2026_10": {
+  "rows": 10663,
+  "lag_min": 0,
+  "lag_median": 2,
+  "lag_p90": 5,
+  "lag_max": 28,
+  "lag_zero_share_pct": 8.63,
+  "nd_sector_pct": 57.36,
+  "nd_tariff_pct": 58.9,
+  "nd_group_pct": 68.45,
+  "deaths": 9,
+  "death_share_pct": 0.084,
+  "by_region_month": {
+   "Veneto": {
+    "rows": 6534,
+    "national_table_rows": 6534,
+    "lag_median": 2,
+    "lag_max": 26,
+    "nd_sector_pct": 54.76,
+    "nd_tariff_pct": 54.97,
+    "nd_group_pct": 64.81,
+    "deaths": 7
+   },
+   "Campania": {
+    "rows": 1862,
+    "national_table_rows": 1862,
+    "lag_median": 3,
+    "lag_max": 23,
+    "nd_sector_pct": 45.65,
+    "nd_tariff_pct": 44.47,
+    "nd_group_pct": 64.45,
+    "deaths": 5
+   },
+   "Piemonte": {
+    "rows": 4251,
+    "national_table_rows": 4251,
+    "lag_median": 1,
+    "lag_max": 24,
+    "nd_sector_pct": 57.28,
+    "nd_tariff_pct": 57.82,
+    "nd_group_pct": 63.98,
+    "deaths": 8
+   },
+   "Lazio": {
+    "rows": 4223,
+    "national_table_rows": 4223,
+    "lag_median": 2,
+    "lag_max": 27,
+    "nd_sector_pct": 57.49,
+    "nd_tariff_pct": 57.21,
+    "nd_group_pct": 65.29,
+    "deaths": 10
+   }
+  }
+ },
+ "esaw_italy": {
+  "non_fatal": {
+   "2008": 503431,
+   "2009": 447516,
+   "2010": 437821,
+   "2011": 405888,
+   "2012": 359363,
+   "2013": 329404,
+   "2014": 313312,
+   "2015": 295162,
+   "2016": 295967,
+   "2017": 294161,
+   "2018": 291503,
+   "2019": 289283,
+   "2020": 323683,
+   "2021": 272787,
+   "2022": 330131,
+   "2023": 268197,
+   "2024": 262818
+  },
+  "fatal": {
+   "2008": 780,
+   "2009": 703,
+   "2010": 718,
+   "2011": 621,
+   "2012": 604,
+   "2013": 517,
+   "2014": 522,
+   "2015": 543,
+   "2016": 481,
+   "2017": 484,
+   "2018": 523,
+   "2019": 491,
+   "2020": 776,
+   "2021": 601,
+   "2022": 469,
+   "2023": 473,
+   "2024": 482
+  },
+  "updated_non_fatal": "2026-10-21T23:00:00+0200",
+  "updated_fatal": "2026-10-21T23:00:00+0200",
+  "ratio_ina_2025_denunce_to_esaw_2024_nonfatal": 2.29,
+  "ratio_ina_2025_fatal_to_esaw_2024_fatal": 2.54
+ }
+}
