@@ -41,7 +41,7 @@ the Eurostat ESAW series for Italy, 2008-2024.
   data dictionary, analysis plan, results, verification and source manifest.
 - `figures/`: two 600 dpi figures (PNG and LZW TIFF), their source CSVs, figure
   captions and the figure source manifest.
-- `docs/`: STROBE checklist versions, supplementary tables S1-S7, number
+- `docs/`: STROBE checklist versions, supplementary tables S1-S9, number
   traceability tables, Gate B review records and stage records.
 - `gates/`: quality gate report, numbers reconciliation JSON files, doc and
   Gate B metadata, figure verification outputs.
@@ -52,7 +52,7 @@ the Eurostat ESAW series for Italy, 2008-2024.
 ## Reproduction notes
 
 All values derive from the frozen official files listed in Supplementary Table
-S7; no value is imputed. The stage 2 build script ran 841 assertions and an
+S8; no value is imputed. The stage 2 build script ran 841 assertions and an
 independent second parser checked 60 conditions and 1,934 cells without failure
 (`scripts/stage2/verify_it_stage2.py`). The stage 3 reconciliation scripts
 check the manuscript numbers against the panels; `scripts/stage3/`
@@ -66,3 +66,19 @@ with PyMuPDF, matplotlib and Pillow is used.
   series; it makes no causal claim and reports no incidence rates.
 - Counts are published values; comparisons with ESAW 2024 and archive backfill
   estimates are stated as order-of-magnitude or assumption-conditional checks.
+
+## Revision v0.5 (31 December 2026)
+
+The journal editor returned the manuscript for revision and re-registration
+on 31 December 2026 because split tables are not permitted and each
+individual table must carry a single table number. The 31 December 2026
+revision (v0.5) therefore presents five single-numbered tables in the main
+text: Table 1 monthly declarations, Table 2 snapshot revision decomposition,
+Table 3 reporting lag distribution, Table 4 non-determinate shares by
+management branch, Table 5 semestral approval funnel. The former regional
+distribution summary is Supplementary Table S9, and the former selected-year
+Eurostat panel is covered by Supplementary Table S6 (full 2008-2024 series).
+The tables and figures total 7, within the journal limit. No number,
+analysis or conclusion changed. v0.5 documents (`STROBE_checklist_en_v5_Italy.md`,
+`Supplementary_Tables_S1_S9_Italy.md`, `Numbers_traceability_stage3_v05_Italy.md`),
+gate records and scripts are included in `docs/`, `gates/` and `scripts/stage3/`.

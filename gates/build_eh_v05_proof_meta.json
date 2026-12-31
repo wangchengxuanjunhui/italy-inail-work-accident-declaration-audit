@@ -1,0 +1,368 @@
+{
+  "generated": "2026-12-31 10:08:56",
+  "journal": "Epidemiology and Health (Korean Society of Epidemiology)",
+  "article_type": "Original Article (methods paper)",
+  "sources": {
+    "manuscript": {
+      "file": "Manuscript_draft_v0.5.md",
+      "sha256": "0ade584b429ef8af200d15147d76eccb009163c46c76166d2dbdf8880d5052fb"
+    },
+    "strobe": {
+      "file": "STROBE_checklist_en_v5_Italy.md",
+      "sha256": "88f0f9ed314bf890296f223156cd3034bfe77ca942632054b4f484250b838e38"
+    },
+    "supp": {
+      "file": "Supplementary_Tables_S1_S9_Italy.md",
+      "sha256": "c77f71e2f376f3e1a8f256b6fdd022c243b0a865b1d09d6a270ff8f6aa2fbaf0"
+    },
+    "cover": {
+      "file": "Cover_Letter_EH_v0.5.md",
+      "sha256": "1a23f62d9e3d16cdb426beb1cc8cd19b2a98066dc3fa13884c1b94f781d5ffcf"
+    },
+    "title": {
+      "file": "Title_Page_EH_v0.6.md",
+      "sha256": "2db01b222ebdd202f3ff957d623f1b5e8240e433a0fc5775c5210ef01713f0aa"
+    }
+  },
+  "outputs": {
+    "manuscript": {
+      "docx": "Manuscript_EH_v0.5_门A校样.docx",
+      "pdf": "Manuscript_EH_v0.5_门A校样.pdf",
+      "docx_bytes": 50396,
+      "pdf_bytes": 169680,
+      "docx_sha256": "e79f90cc931780ae0a75cd0e2c57ade314e7bc4c1d2a6134eab89ae52f20233e",
+      "pdf_sha256": "c48ce321be2a25225b1cb6ba5f98beb0c2eaf354a1c0e7ae5d805d3735aa2e73",
+      "pages": 19,
+      "words": 5035,
+      "counts": {
+        "title": 1,
+        "h1": 13,
+        "p": 49,
+        "h2": 10,
+        "numitem": 23,
+        "image": 2,
+        "reference_entries": 23,
+        "table_sections": 5
+      }
+    },
+    "table1": {
+      "docx": "Table_1_EH_v0.5_门A校样.docx",
+      "pdf": "Table_1_EH_v0.5_门A校样.pdf",
+      "docx_bytes": 37937,
+      "pdf_bytes": 99400,
+      "docx_sha256": "9c9b5ef189ffea554f2798249e5d6e21f3b55770995113161122ca775defc7cc",
+      "pdf_sha256": "dfe7306449d4a9229d1ff146fcdd3f9668c9a3401718a6b04b1d402fc3253a81",
+      "pages": 1,
+      "words": 200,
+      "counts": {
+        "table": 1,
+        "p": 1,
+        "h2": 0
+      }
+    },
+    "table2": {
+      "docx": "Table_2_EH_v0.5_门A校样.docx",
+      "pdf": "Table_2_EH_v0.5_门A校样.pdf",
+      "docx_bytes": 37309,
+      "pdf_bytes": 85452,
+      "docx_sha256": "658a32a5e7da82a3415cbd83a741f51c356aee36c4fdff83ed62d43efbf2c88b",
+      "pdf_sha256": "739d6bc326d705e80c1110a4cbb0bce931cf14da6b984582b2eda0fb72605fa7",
+      "pages": 1,
+      "words": 188,
+      "counts": {
+        "table": 1,
+        "p": 1,
+        "h2": 0
+      }
+    },
+    "table3": {
+      "docx": "Table_3_EH_v0.5_门A校样.docx",
+      "pdf": "Table_3_EH_v0.5_门A校样.pdf",
+      "docx_bytes": 36988,
+      "pdf_bytes": 78906,
+      "docx_sha256": "32392b9e101c85ce3ea69e551d6eb4ac4c884fb1005ff3f67113f54457db0e45",
+      "pdf_sha256": "4b79c0729f1930494fc4a12cfb168804e1b393e0826ae15d6150420e8789b7ca",
+      "pages": 1,
+      "words": 78,
+      "counts": {
+        "table": 1,
+        "p": 1,
+        "h2": 0
+      }
+    },
+    "table4": {
+      "docx": "Table_4_EH_v0.5_门A校样.docx",
+      "pdf": "Table_4_EH_v0.5_门A校样.pdf",
+      "docx_bytes": 37434,
+      "pdf_bytes": 92358,
+      "docx_sha256": "65b5a89224604cd3694294a2e11935c6ca48a04bfd46c74c980dd719472ea48e",
+      "pdf_sha256": "6282442012e8ea58736e2f281bbc0b54dc3b02f6c38c6e476920a0b49d19d05b",
+      "pages": 1,
+      "words": 171,
+      "counts": {
+        "table": 1,
+        "p": 1,
+        "h2": 0
+      }
+    },
+    "table5": {
+      "docx": "Table_5_EH_v0.5_门A校样.docx",
+      "pdf": "Table_5_EH_v0.5_门A校样.pdf",
+      "docx_bytes": 37483,
+      "pdf_bytes": 92487,
+      "docx_sha256": "92e62d9fd8c73544d3f7bd741363d12bbe3016df2da6e1c75ecdd0aa36748d00",
+      "pdf_sha256": "deea66ba4c7579c06637a646a08c459f9b2dec175ec2efb1a67cd82744fe5017",
+      "pages": 1,
+      "words": 147,
+      "counts": {
+        "table": 1,
+        "p": 1,
+        "h2": 0
+      }
+    },
+    "strobe": {
+      "docx": "STROBE_v5_EH_门A校样.docx",
+      "pdf": "STROBE_v5_EH_门A校样.pdf",
+      "docx_bytes": 40756,
+      "pdf_bytes": 128199,
+      "docx_sha256": "d51fb0dec57a12c10356ed64bf41a50465ca6a3c9e23aa34002eb46b04dcd4c2",
+      "pdf_sha256": "9e2d1835b9e553189028db8a03a1f61d704fd35777e95d1b07d20c3530a6b0c3",
+      "pages": 1,
+      "words": 805,
+      "counts": {
+        "title": 1,
+        "quote": 1,
+        "table": 1,
+        "h1": 1,
+        "bullet": 6,
+        "p": 1
+      }
+    },
+    "supp": {
+      "docx": "Supplementary_Tables_S1_S9_EH_v0.5_门A校样.docx",
+      "pdf": "Supplementary_Tables_S1_S9_EH_v0.5_门A校样.pdf",
+      "docx_bytes": 76589,
+      "pdf_bytes": 755243,
+      "docx_sha256": "6961f7492c763f5789c42fa4081a9afeabbe9bb4540b4d07300b45b2ba194bfe",
+      "pdf_sha256": "e51d69607f98745b153a368e90b8d4b462ab83e98b982f4471e11a032d7f9ba7",
+      "pages": 9,
+      "words": 4386,
+      "counts": {
+        "title": 1,
+        "quote": 1,
+        "h1": 9,
+        "table": 9,
+        "p": 4
+      }
+    },
+    "cover": {
+      "docx": "Cover_Letter_EH_v0.5.docx",
+      "pdf": "Cover_Letter_EH_v0.5.pdf",
+      "docx_bytes": 39972,
+      "pdf_bytes": 110485,
+      "docx_sha256": "eda72b595c281228bc44579cc751335b325c795d1a555dff88522e313c169399",
+      "pdf_sha256": "de6f4e9e6b9ad7174d57c607ee0b501996bf8542df7b5cb73584700f6b6f273c",
+      "pages": 3,
+      "words": 1231,
+      "counts": {}
+    },
+    "title": {
+      "docx": "Title_Page_EH_v0.6.docx",
+      "pdf": "Title_Page_EH_v0.6.pdf",
+      "docx_bytes": 37775,
+      "pdf_bytes": 97546,
+      "docx_sha256": "79966627c6c29804f768287de336798ec2a9177f543276610aaac73e0224143e",
+      "pdf_sha256": "4680a40f5f8005c00cd4b8af29c10d98bd28d7440a9010ca1e5e0823eda640a9",
+      "pages": 1,
+      "words": 391,
+      "counts": {}
+    }
+  },
+  "checks": {
+    "manuscript": {
+      "docx_paras": 96,
+      "docx_tables": 0,
+      "pdf_pages": 19,
+      "docx_chars": 35027,
+      "pdf_chars": 35767,
+      "no_placeholder": true,
+      "paras_missing_in_pdf": 0,
+      "paras_missing_sample": [],
+      "table_cells_missing_in_pdf": 0,
+      "table_cells_missing_sample": [],
+      "has_page_field_header": true,
+      "has_line_numbers": false,
+      "embedded_media": 0,
+      "blinded": {
+        "identity_hits_in_main_document": [],
+        "is_blinded": true,
+        "note": "surname Wang occurs only as cited author Wang K in reference 14"
+      },
+      "table_source_count": 5,
+      "table_sections_built": 5,
+      "table_docx_tables": 5,
+      "table_rows_docx": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "table_block_panels_absent": true,
+      "eh_self_cites_in_refs": 5,
+      "repo_url_in_main": false,
+      "repo_url_in_title": true,
+      "repo_url_in_cover": true,
+      "abstract_in_front": true
+    },
+    "table1": {
+      "docx_paras": 3,
+      "docx_tables": 1,
+      "pdf_pages": 1,
+      "docx_chars": 1180,
+      "pdf_chars": 1306,
+      "no_placeholder": true,
+      "paras_missing_in_pdf": 0,
+      "paras_missing_sample": [],
+      "table_cells_missing_in_pdf": 0,
+      "table_cells_missing_sample": [],
+      "has_page_field_header": true,
+      "has_line_numbers": false,
+      "embedded_media": 0
+    },
+    "table2": {
+      "docx_paras": 3,
+      "docx_tables": 1,
+      "pdf_pages": 1,
+      "docx_chars": 1368,
+      "pdf_chars": 1421,
+      "no_placeholder": true,
+      "paras_missing_in_pdf": 0,
+      "paras_missing_sample": [],
+      "table_cells_missing_in_pdf": 0,
+      "table_cells_missing_sample": [],
+      "has_page_field_header": true,
+      "has_line_numbers": false,
+      "embedded_media": 0
+    },
+    "table3": {
+      "docx_paras": 3,
+      "docx_tables": 1,
+      "pdf_pages": 1,
+      "docx_chars": 450,
+      "pdf_chars": 503,
+      "no_placeholder": true,
+      "paras_missing_in_pdf": 0,
+      "paras_missing_sample": [],
+      "table_cells_missing_in_pdf": 0,
+      "table_cells_missing_sample": [],
+      "has_page_field_header": true,
+      "has_line_numbers": false,
+      "embedded_media": 0
+    },
+    "table4": {
+      "docx_paras": 3,
+      "docx_tables": 1,
+      "pdf_pages": 1,
+      "docx_chars": 1125,
+      "pdf_chars": 1209,
+      "no_placeholder": true,
+      "paras_missing_in_pdf": 0,
+      "paras_missing_sample": [],
+      "table_cells_missing_in_pdf": 0,
+      "table_cells_missing_sample": [],
+      "has_page_field_header": true,
+      "has_line_numbers": false,
+      "embedded_media": 0
+    },
+    "table5": {
+      "docx_paras": 3,
+      "docx_tables": 1,
+      "pdf_pages": 1,
+      "docx_chars": 1098,
+      "pdf_chars": 1171,
+      "no_placeholder": true,
+      "paras_missing_in_pdf": 0,
+      "paras_missing_sample": [],
+      "table_cells_missing_in_pdf": 0,
+      "table_cells_missing_sample": [],
+      "has_page_field_header": true,
+      "has_line_numbers": false,
+      "embedded_media": 0
+    },
+    "strobe": {
+      "docx_paras": 5,
+      "docx_tables": 1,
+      "pdf_pages": 1,
+      "docx_chars": 5985,
+      "pdf_chars": 6186,
+      "no_placeholder": true,
+      "paras_missing_in_pdf": 0,
+      "paras_missing_sample": [],
+      "table_cells_missing_in_pdf": 0,
+      "table_cells_missing_sample": [],
+      "has_page_field_header": true,
+      "has_line_numbers": false,
+      "embedded_media": 0
+    },
+    "supp": {
+      "docx_paras": 23,
+      "docx_tables": 9,
+      "pdf_pages": 9,
+      "docx_chars": 35251,
+      "pdf_chars": 39305,
+      "no_placeholder": true,
+      "paras_missing_in_pdf": 0,
+      "paras_missing_sample": [],
+      "table_cells_missing_in_pdf": 0,
+      "table_cells_missing_sample": [],
+      "has_page_field_header": true,
+      "has_line_numbers": false,
+      "embedded_media": 0
+    },
+    "cover": {
+      "docx_paras": 18,
+      "docx_tables": 0,
+      "pdf_pages": 3,
+      "docx_chars": 8673,
+      "pdf_chars": 8820,
+      "no_placeholder": true,
+      "paras_missing_in_pdf": 0,
+      "paras_missing_sample": [],
+      "table_cells_missing_in_pdf": 0,
+      "table_cells_missing_sample": [],
+      "has_page_field_header": true,
+      "has_line_numbers": false,
+      "embedded_media": 0
+    },
+    "title": {
+      "docx_paras": 18,
+      "docx_tables": 0,
+      "pdf_pages": 1,
+      "docx_chars": 3048,
+      "pdf_chars": 3105,
+      "no_placeholder": true,
+      "paras_missing_in_pdf": 0,
+      "paras_missing_sample": [],
+      "table_cells_missing_in_pdf": 0,
+      "table_cells_missing_sample": [],
+      "has_page_field_header": true,
+      "has_line_numbers": false,
+      "embedded_media": 0
+    }
+  },
+  "format": {
+    "page": "A4",
+    "font": "Times New Roman",
+    "body_pt": 12,
+    "line_spacing_body": 2.0,
+    "page_numbers": "upper right-hand corner (Page X of Y in header)",
+    "margins_cm": {
+      "manuscript": 2.54,
+      "strobe_tables_supp_landscape": "1.0-1.5"
+    },
+    "tables": "three-line tables uploaded separately (landscape)",
+    "figures": "uploaded separately as 600 dpi TIFF and PNG",
+    "rule": "E&H Original Article: structured abstract <=250 words (Objectives, Methods, Results, Conclusions), <=3500 words, <=7 tables/figures, <=50 references, 3-6 MeSH keywords, Key Message <=100 words, double-blind anonymous main manuscript, STROBE checklist, 600 dpi figures"
+  }
+}
